@@ -8,7 +8,7 @@ authors: Raisz Olivér
 
 # A kód csak a _mit_, nem a _miért_
 
-Az Anthropic az elmúlt fél évben olyan hihetetlen sebességnövekedést ért el a bemergelt változtatások számát illetően, hogy az eddig kis túlzással vetélytárs nélküli gitről egy saját feljesztésű verziókezelő rendszerre kellett átállniuk [[1]].
+Az Anthropic az elmúlt fél évben olyan hihetetlen sebességnövekedést ért el a bemergelt változtatások számát illetően, hogy az eddig kis túlzással vetélytárs nélküli gitről egy saját feljesztésű verziókezelő rendszerre kellett átállniuk.[^1]
 
 ![Naponta mergelt változtatások az Anthropicnál](image/image.png)
 
@@ -38,11 +38,11 @@ De vajon miért érdekel minket egy döntés oka, ha egyszer már meg lett hozva
 
 # Döntéskontextus
 
-Ha bemegy valaki egy kaszinóba, majd felteszi a teljes vagyonát a piros 12-esre, a legtöbben azt mondanánk rá, rossz döntést hoz, hisz annak az esélye, hogy nyerjen, csupán 1 a 37-hez [[2]], minden más esetben pedig földönfutóvá válik.
+Ha bemegy valaki egy kaszinóba, majd felteszi a teljes vagyonát a piros 12-esre, a legtöbben azt mondanánk rá, rossz döntést hoz, hisz annak az esélye, hogy nyerjen, csupán 1 a 37-hez[^2], minden más esetben pedig földönfutóvá válik.
 
 Hibás volt-e a véleményünk, ha véletlenül pont a 12-es szám jön ki, majdnem megnegyvenszerezve ezzel emberünk pénzét?
 
-Nem [[3]].
+**Nem.**[^3]
 
 Egy döntés helyességét az adott pillanatban rendelkezésre álló kontextus, illetve annak megismerésére fordított energia alapján lehet eldönteni. A (csalásmentes) rulettkeréknél nincsenek előre megismerhető körülmények, így a döntés nem lesz utólag jobb attól, ha mégis szerencséje lett valakinek.
 
@@ -58,15 +58,13 @@ Az egyik friss projektem, egy app központi része egy háttérkép generálása
 
 Felmerült azonban, hogy a felhasználónak kéne tudnia saját képet is feltöltenie. Ezt technikailag egyszerű feature, viszont a szerveroldali renderelés miatt muszáj az appnak elküldenie ezt a képet is a backendnek. Ez felvet GDPR- és bizalmi aggályokat is – miért kell feltöltenem egy ismeretlen szerverre a privát képemet, ha mindezt meg lehetne csinálni lokálisan is?
 
-Arra kellett rájönnöm, hogy _nem tudom a választ_ [[4]]. Látszólag ki lehetne szervezni kliensoldalra is a renderelést, megoldódna ezzel a privát képek feltöltésének problémája is – de vajon nem török el ezzel valamit, ami alapján eredetileg meghoztam ezt a döntést, most viszont csak nem jut eszembe? Ezt szinte lehetetlen kiolvasni pusztán a kódból. A kód csak a _mit_, nem a _miért_.
+Arra kellett rájönnöm, hogy _nem tudom a választ_[^4]. Látszólag ki lehetne szervezni kliensoldalra is a renderelést, megoldódna ezzel a privát képek feltöltésének problémája is – de vajon nem török el ezzel valamit, ami alapján eredetileg meghoztam ezt a döntést, most viszont csak nem jut eszembe? Ezt szinte lehetetlen kiolvasni pusztán a kódból. A kód csak a _mit_, nem a _miért_.
 
 Végül úgy döntöttem, felülírom a múltbeli döntésemet, és az adatvédelem jegyében kliensoldalra hozom a képgenerálást. Az idő próbája megmutatja majd, jól tettem-e ezt, vagy beleestem a múltbeli énem által akaratlanul felállított csapdába.
 
 A két feature között nem telt el sok idő, nem került az alkalmazásba túl sok feature, illetve csak én dolgoztam rajta egyedül, de még így is kihívást jelentett felülbírálnom egy döntést, mert nem volt módom visszakeresni az eredeti döntés körülményeit.
 
 # Hogy kerüljük el mindezt?
-
-    WIP legyen vmi log a döntéseinkről, lehetőleg a látható és láthatatlanokról is, ha llm-ekkel dolgozunk. A fontosabb dolgokról jó, ha van explicit dokumentáció, a kevésbé fontosaknál viszont nem reális, hogy ezt megtegyük, pláne nem a munkatempó lelassulása nélkül. Itt jön képbe az Entire.
 
 Ahhoz, hogy ne essünk a korábbi döntésünk által ásott virtuális gödörbe, tudnunk kell a kontextust, amiben az megszületett. Így ha később ezek a feltételek megváltoznak, magabiztosan bírálhatunk felül egy döntést.
 
@@ -101,13 +99,13 @@ Ha pedig vissza akarunk keresni egy commithoz tartozó beszélgetést, csak megf
 - Historikus kontextus nélkül nem lehet meghatározni egy döntésről, hogy helyes volt-e, sőt, azt is nagyon nehéz, hogy még mindig ez-e a jó döntés.
 - A döntések újraértékelésekor felmerülő problémát a legkönnyebb az LLM-beszélgetés a kódhoz való rendelésével elkerülni, erről azonban előre kell gondoskodnunk.
 
-## Források
-- [[1]] Anthropic: Redesigning source control at Anthropic.
-- [[2]] Egy európai rulettkeréken. Lásd a rulett esélytáblázatát.
-- <a id="megjegyzes-3"></a>[[3]] Feltéve persze, ha nem történt csalás, amit tudott előre emberünk. Ha mégis történt, akkor gazdasági szempontból kiváló döntés volt, etikailag persze legalábbis kérdéses.
-- <a id="megjegyzes-4"></a>[[4]] Persze tudok előnyöket a szerveroldali rendereléshez, pl. egységes végeredmény, kliensoldali frissítés nélküli módosítások, de azt nem tudtam, eredetileg mi volt az ok.
 
-[1]: https://www.anthropic.com/research/redesigning-source-control "Redesigning source control at Anthropic"
-[2]: https://en.wikipedia.org/wiki/Roulette#Bet_odds_table "Roulette: Bet odds table"
-[3]: #megjegyzes-3
-[4]: #megjegyzes-4
+### Lábjegyzet
+
+[^1]: Anthropic: [Redesigning source control at Anthropic](https://www.anthropic.com/research/redesigning-source-control).
+
+[^2]: Egy európai rulettkeréken. Az amerikai kiosztáson eggyel több szám szerepel, a 00. https://en.wikipedia.org/wiki/Roulette
+
+[^3]: Feltéve persze, ha nem történt csalás, amit tudott előre az illető. Ha mégis történt, akkor gazdasági szempontból kiváló döntés volt, etikailag persze legalábbis kérdéses.
+
+[^4]: Persze tudok előnyöket a szerveroldali rendereléshez, pl. egységes végeredmény, kliensoldali frissítés nélküli módosítások, de azt nem tudtam, eredetileg mi volt az ok.
