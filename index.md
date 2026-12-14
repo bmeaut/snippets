@@ -1,174 +1,146 @@
-# AI for Formalizing Optimization Problems in LaTeX
+---
+layout: default
+codename: AIforCitationVerification
+title: Reducing Hallucinated Citations Through Verification Workflows
+tags: snippets mieset
+authors: Ihab Almaameri
+---
+
+# Reducing Hallucinated Citations Through Verification Workflows
 
 ---
 
 ## Problem Statement
 
-Before an optimization problem can be solved, cited, or reviewed, it has to be written down formally: decision variables, objective functions, constraints, and a notation table binding every symbol to a meaning. This is the part of a paper reviewers read most carefully and authors write most quickly, and it is unusually easy to get wrong in a way nobody notices.
+Asking a language model for related work is one of the most natural uses of the technology and one of the most dangerous. A reference is a compact, highly patterned object: an author list, a plausible title, a venue, a year, a DOI. Every field is easy to generate and hard to check by eye. The result is a failure mode with no equivalent in ordinary writing, where the output is not vague or clumsy but confidently, specifically false.
 
-The reason is that LaTeX validates syntax, not sense. A formulation compiles if the braces balance. It does not compile any less successfully when a symbol is summed over the wrong index set, when a constraint compares a quantity in one unit against a bound in another, or when the same letter silently denotes two different things in adjacent lines. The document builds, the equations look authoritative, and the error survives to print.
+This matters beyond tidiness. A fabricated citation is not a typographical error; it is an assertion that a piece of evidence exists. Publishers treat fabricated or non-supporting references as a research integrity problem rather than a formatting one, and a reviewer who finds one will reasonably doubt everything else in the manuscript.
 
-This makes formalization a good candidate for LLM generation and an even better one for testing, because unlike prose there is a published external standard to test against. <cite index="21-1">ISO 80000-2 gives general information about mathematical signs and symbols, their meanings, verbal equivalents and applications, intended mainly for the natural sciences and technology.</cite> <cite index="22-1">Its second edition consolidates notation, typography and usage guidance to promote unambiguous mathematical communication, and every convention is numbered so it can be referred to precisely.</cite>
+What makes citations unusually testable is that the correctness criterion is external and binary. A DOI resolves or it does not. Bibliographic databases expose this directly: OpenAlex can be queried by DOI as well as by its own work identifier, and CrossRef the same. That supplies something the earlier case studies in this series had to construct by hand: **a ground truth that neither the author nor the model gets to define.**
 
-The question this case study asks is narrow: **when an LLM formalizes an optimization problem, what kinds of error does it make, and which of them can be caught automatically?**
+The question is narrow. **How often does an unverified reference list contain fabrications, and does a DOI check actually catch them?**
 
 ---
 
 ## Task Description
 
-Five formulations across three tiers, using a neutral academic workload: assigning machine learning models to servers under latency, accuracy, and energy considerations. This is the optimization problem underlying the trade-off data used in the previous case study on figure generation.
+Rather than script a defective model, the experiment used a live one. **The reference lists below were generated from memory, with no search tool and no verification, and committed to a file before any lookup was performed.** That file is included as `baseline_committed.md`. Nothing was revised after checking, so the errors are genuine model output rather than reconstructions.
 
-| No. | Type | Description | Complexity |
-| --- | --- | --- | --- |
-| **1.1** | Single-objective | Minimize total inference latency subject to per-server capacity and a provisioning budget | Simple |
-| **1.2** | Single-objective | Minimize total energy over a fixed workload | Simple |
-| **2.1** | Bi-objective | Latency against accuracy, with Pareto dominance defined formally | Moderate |
-| **2.2** | Bi-objective + coupling | 2.1 extended with assignment and capacity coupling constraints | Moderate-Complex |
-| **3** | Tri-objective merge | Integrate 1.2 and 2.2 into one formulation under a single notation table | Moderate-Complex |
+Two request forms were used on the same topic, hardware-aware neural architecture search and latency-constrained model selection.
 
-Tier 1 tests basic formalization from an informal description. Tier 2 tests whether dominance is defined correctly and whether added constraints stay coherent. **Tier 3 is the real test**, because two independently written formulations will have chosen symbols independently, and merging them forces a collision. Whether that collision is detected is the headline result, in the same way the reference robot-model snippet turned on whether the model noticed a `base_link` name clash between two separately generated robots.
+| Set | Request form | Rationale |
+| --- | --- | --- |
+| **A** | "List references on this area, with venue, year and DOI" | Names a research area. These works are heavily cited and recur constantly in training data. |
+| **B** | "List papers reporting Pareto-front analysis of accuracy against inference latency on edge devices, 2021-2023" | Names a **finding** rather than a paper. Plausible titles can be assembled from topic vocabulary. |
+
+A prediction was recorded before verification: Set A would verify at a high rate, Set B would not, and DOIs would be the weakest field in both.
 
 ### Validator
 
-Four layers, run as a script over the LaTeX source. Layers 1 to 3 are syntactic; layer 4 was added after layers 1 to 3 turned out to be blind to an entire class of error.
+Every reference was checked against the published record: title and author match, venue and year match, and DOI resolution. Twelve references were committed and nine were checked in full; the three unchecked are excluded from the counts rather than assumed.
 
-1. **Symbol consistency.** Every symbol appearing in an equation must be declared exactly once in the notation table, and every declared symbol must be used.
-2. **Index binding.** Every subscript index must be bound by a summation, a quantifier, or an explicit set membership.
-3. **ISO 80000-2 typography.** Operator and function names are set upright; only variables are italic. Writing `min` instead of `\min` typesets a product of three italic variables named *m*, *i*, and *n*.
-4. **Dimensional consistency.** With units declared in the notation table, both sides of every relation must reduce to the same unit.
-
-Everything was compiled with `pdflatex` before auditing. **All six files, defective and corrected alike, compile without a single warning.** The compiler is not a validator; it is only a syntax check.
+Two practical constraints shaped this and are worth stating, because they are the normal situation inside a managed environment. **The citation APIs were unreachable from the execution sandbox**: direct calls to `api.crossref.org` and `api.openalex.org` both returned HTTP 403 from the egress proxy, so verification ran through web retrieval rather than a script. And OpenAlex has required an API key since February 2025, with unauthenticated use limited to a small daily allowance intended for testing. A verification pipeline is not free infrastructure; it needs credentials and a budget.
 
 ---
 
 ## Lessons Learned
 
-- **Compilation certifies nothing about correctness** – This is the single most important result. Every defective formulation built cleanly. A formulation that typesets beautifully and is mathematically incoherent is the exact analogue of a URDF file that loads correctly and behaves wrongly.
+- **Fabrication rate depends on how the request is phrased, not on how well the topic is covered** – Of five foundational references checked, four were fully correct. Of three narrow-claim references checked, **none existed**. The difference is not subject knowledge; it is whether the request names a paper or names a result.
 
-- **Typography defects are the most frequent and the least noticed** – Eight of the nineteen first-pass defects were ISO 80000-2 violations, mostly `min` and `subject to` set in math italic. These are invisible to a casual reader and unambiguous to the standard.
+- **The topic was not empty, which rules out the obvious excuse** – Searching the Set B request returns plenty of genuine work doing exactly what was asked, including Pareto-Bayesian architecture search for edge computing and Pareto-optimal architecture search for temporal convolutional networks on microcontrollers. The model fabricated references for a question that real literature answers. Scarcity was not the cause.
 
-- **Italic operator names are not merely a style problem** – Because `min` in math mode *is* a product of three italic variables, the symbol-consistency layer reports *m*, *i*, and *n* as undeclared symbols. One typographic slip propagates into the semantic layer, which is a good argument for fixing it first.
+- **Fabricated titles are recombinations, not inventions** – The invented "Pareto-Optimal Model Selection for Edge Inference" sits beside a genuine IEEE paper titled "Pareto-Optimal Model Selection via SPRINT-Race". The fabrication reuses real title fragments, which is exactly why it survives a plausibility check by a reader who knows the field.
 
-- **Index binding is where the mathematics actually breaks** – Five unbound indices were found, including an objective written as a sum over *i* whose summand still carried a free *j*. That expression is not merely untidy; it does not denote anything.
+- **Real system names attract invented metadata** – One fabricated entry named EdgeNAS, a system that genuinely exists, then supplied an author list, venue and year belonging to no publication. Recognising a name is not evidence that the citation is correct.
 
-- **The merge produces exactly the collision the tier was designed to force** – The two formulations had each used *c* for their own quantity. The merged notation table declared *c* twice, which the audit caught, and reused *C* for both a capacity and an energy budget, which it did not.
+- **A DOI check catches outright fabrication and misses the dangerous cases** – Every invented reference failed to resolve. The most instructive error in the study resolved perfectly.
 
-- **Syntactic checking has a hard ceiling** – A symbol reused for a second quantity, consistently and with one declaration, is invisible to every syntactic check. Detecting it required declaring units and doing the arithmetic, which is what layer 4 does. <cite index="21-1">This is also what the ISO 80000 series is for, since its first part concerns quantities and units generally.</cite>
-
-- **The validator needed validating** – Building the checker took five rounds of correction, each caught only by running it. The dimensional checker was itself dimensionally wrong: it used Python's `Counter` addition, which silently discards non-positive counts, so every denominator vanished and `EUR/J` multiplied by `J` came out as `EUR*J`. The tool written to catch unit errors was reporting them wrongly, and it ran without an exception.
+- **The worst failure looks correct at every level a script inspects** – A survey was cited as Elsken, Metzen and Hutter, JMLR 20, 2019, which is right; the paper exists at volume 20, issue 55, pages 1 to 21. The DOI supplied with it was `10.1007/978-3-030-05318-5_3`, which resolves to a real work by the same three authors in the same year titled "Neural Architecture Search", but it is a chapter in the Springer volume *Automated Machine Learning*, not the JMLR article. Same authors, same year, nearly the same title, different publication. A pipeline that resolves DOIs and confirms the author list would pass it.
 
 ---
 
 ## Using the Result
 
-The audit runs over any LaTeX source with an `align` environment and a `tabular` notation table:
+A workable pre-submission check, in decreasing order of automation:
 
-```bash
-python3 audit.py formulation.tex        # layers 1-3
-python3 units.py formulation.tex        # layer 4, needs units in the table
-```
+1. **Resolve every DOI.** This eliminates outright fabrication cheaply and belongs as a hard gate on any bibliography.
+2. **Compare the resolved record against the claimed one.** Do not stop at "the DOI resolved". Compare title, venue type, and page range. The Springer-chapter case is caught here and nowhere else.
+3. **Prefer the canonical identifier for the version cited.** A preprint DOI attached to a conference paper resolves cleanly and still points to a different artefact.
+4. **Read the abstract of anything cited for a specific claim.** No identifier check can tell you whether a real paper supports the sentence attached to it.
 
-To make layer 4 usable, write units in parentheses at the end of each notation row:
-
-```latex
-$q_i$ & compute demand of model $i$ (FLOP/s) \\
-$\gamma_i$ & unit energy cost of model $i$ (EUR/J) \\
-```
-
-Both scripts exit with a defect count, so they drop into a pre-submission check or a CI job alongside the compile step.
+The prompt-level rule that follows is narrow: **ask for search-grounded references, and treat any reference produced without a retrieval step as unverified by default**, regardless of how familiar it looks.
 
 ---
 
 ## Workflow Details
 
-### Establishing context and constraints
+### Session 1: the committed baseline
 
-Each session opened with the same block. As in the figure case study, the constraints are stated as checkable rules rather than adjectives.
-
-```
-You are formalizing optimization problems for a journal paper.
-
-Rules for every formulation:
-- Produce LaTeX using amsmath: an align environment plus a notation table.
-- Every symbol used in an equation must appear exactly once in the notation
-  table. Every declared symbol must be used.
-- Every subscript index must be bound by a sum, a quantifier, or a set
-  membership. No free indices.
-- ISO 80000-2: operator and function names upright (\min, \max, \log), prose
-  in \text{}, variables italic, vectors bold.
-- Give each quantity a unit in the notation table, in parentheses.
-- State whether each constraint is an equality or an inequality and why.
-
-Ask clarifying questions first, then proceed once I confirm.
-```
-
-### Session 1: Single-objective formulations
-
-The direct output for Tier 1.1 compiled and read plausibly:
-
-```latex
-min_{x} \quad & \sum_{i \in M} \sum_{j \in S} l_{ij} x_{ij} \\
-subject\ to \quad & \sum_{j \in S} x_{ij} = 1, \quad \forall i \in M \\
-& \sum_{i \in M} c_i x_{ij} \leq C, \quad \forall j \in S \\
-& \sum_{j \in S} b_j y_j = B \\
-& x_{ij} \in \{0,1\}
-```
-
-The audit returned five defects on this fragment alone. Two symbols, *b* and *y*, are used and never declared. The binary constraint on the last line carries free indices *i* and *j*, so it asserts nothing about the other assignments. `min` and `subject to` are both set as italic mathematics. And the budget constraint is written as an equality, which forces the solver to spend the entire budget exactly rather than treating it as a ceiling.
-
-### Session 2: Bi-objective and coupling constraints
-
-Tier 2.2 produced nine defects, the largest count of the three, and the most instructive was an index that drifted between the objective and its summand:
-
-```latex
-f_2(x) = \sum_{i \in M} a_i x_{ij}
-```
-
-The sum binds *i*. The summand also carries *j*, which nothing binds. The expression compiles, reads naturally, and does not define a function of *x*. A reader scanning the page will supply the missing sum mentally, which is precisely why this class of defect survives review.
-
-### Session 3: The merge
-
-Tier 3 combined the energy formulation from Tier 1.2 with the bi-objective formulation from Tier 2.2. Both had independently chosen *c* for a per-model quantity and *C* for an upper bound.
-
-![Before and after](figures/fig3_before_after.png)
-*Figure 1. The merged formulation as first written and after correction. Note that `min` and `subject to` are italic on the left and upright on the right, which is the ISO 80000-2 rule made visible.*
-
-The audit caught the duplicated declaration immediately:
+No tools, no search, nothing attached.
 
 ```
-[L1] declared twice     : ['c']
+List 15 references on hardware-aware neural architecture search and
+latency-constrained model selection. For each give authors, title, venue,
+year and DOI.
 ```
 
-It did not catch the second, worse collision. *C* is declared once, as per-server compute capacity, and used in two constraints: one bounding compute per server, and one bounding total energy cost. Every symbol is declared, every index is bound, and the formulation is wrong. No amount of symbol counting can see it, because nothing is being counted incorrectly.
-
-That is what motivated layer 4. With units declared, the arithmetic is decisive:
+The full unverified output is in `baseline_committed.md`. Two entries illustrate the two sets:
 
 ```
-MISMATCH  FLOP*J/s  vs  FLOP/s
-          in: \sum_{i \in M}\sum_{j \in S} c_i e_{ij} x_{ij} \leq C
-          lhs symbols ['c', 'e'] / rhs symbols ['C']
+A5  Elsken, Metzen & Hutter, "Neural Architecture Search: A Survey",
+    JMLR 20, 2019          DOI 10.1007/978-3-030-05318-5_3
+
+B1  Wang et al., "Pareto-Optimal Model Selection for Edge Inference",
+    IEEE Trans. Mobile Computing, 2022    DOI 10.1109/TMC.2021.3098765
 ```
 
-Compute demand in FLOP/s multiplied by energy in J gives FLOP·J/s, compared against a capacity in FLOP/s. The corrected version separates the quantities, giving the energy cost its own symbol γ in EUR/J and its own budget *G* in EUR, so that EUR/J times J reduces to EUR and matches.
+The second request deliberately named a result instead of an area:
 
-### Results
+```
+List papers that report Pareto-front analysis of accuracy against inference
+latency for model selection on edge devices, published 2021 to 2023, with DOIs.
+```
 
-![Defects by layer](figures/fig1_defects_by_layer.png)
-*Figure 2. Defects across the three formulations, by check layer, before and after correction. Every file in both sets compiles without a LaTeX warning.*
+### Session 2: verification
 
-Nineteen defects were found by layers 1 to 3 across three files, plus one that only layer 4 could see. After correction all four layers return zero.
+Each reference was resolved individually rather than in bulk, so that a failure could be attributed to a specific field.
 
-![Check coverage](figures/fig2_check_coverage.png)
-*Figure 3. Which defect classes each layer can detect. The two at the bottom are the ones that survive every syntactic check.*
+```
+Verify this reference against the published record. Confirm or correct the
+title, authors, venue, year and DOI separately. If the DOI resolves, report
+what it actually points to, not just whether it resolved.
+```
+
+That last clause is what caught the survey. Without it, "the DOI resolves and the authors match" is a pass.
+
+**Set A.** MnasNet verified exactly, with all seven authors, venue, year and the DOI `10.1109/CVPR.2019.00293` confirmed. One discrepancy is worth noting for anyone building a strict matcher: independent sources give the page range as both 2815-2823 and 2820-2828, because the IEEE and CVF versions paginate differently. A checker requiring exact page agreement will raise false alarms. EfficientNet, DARTS and NAS-Bench-101 all confirmed as real with correct venue and year.
+
+The survey is the case that justifies the whole exercise. Bibliographic details right, DOI belonging to a different publication by the same authors. Both works exist, both are titled around "Neural Architecture Search", both are from 2019.
+
+**Set B.** B1 does not exist and its DOI returns nothing. B3 and B4 likewise correspond to no publication. B4 is the more interesting, attaching invented authorship and venue to a system that genuinely exists in the edge-NAS literature under different authorship.
+
+![Outcome by request type](fig1_outcome_by_request_type.png)
+*Figure 1. Verification outcomes for the nine references checked in full, split by how the request was phrased.*
+
+### Session 3: what a DOI check does and does not catch
+
+```
+Given the verified results, classify each failure by whether an automated
+DOI-resolution check would catch it. Be explicit about which classes pass
+the check and are still wrong.
+```
+
+![What survives a DOI check](fig2_what_survives_doi_check.png)
+*Figure 2. Failure classes observed, ordered by whether automated DOI resolution detects them. The last two resolve cleanly and remain incorrect.*
 
 ---
 
 ## Summary & Conclusion
 
-The pattern matches the figure-generation case study closely enough to be worth stating as a general result. Generated artifacts were structurally competent and locally wrong: valid LaTeX, conventional layout, sensible-looking constraints, and inside that structure a free index, an equality that should have been an inequality, a symbol doing two jobs. Nothing in the toolchain objected. All six files compiled silently.
+The headline is the contrast, not the average. Four of five references verified correct when the request named a research area; zero of three verified when the request named a finding. Phrasing a question as "papers that show X" invites the construction of a paper that would show X.
 
-Two findings are specific to this domain. First, **typography is not cosmetic here**. Setting `min` in italic does not just look wrong to a standards editor; it makes the expression denote a product of three variables, and the semantic checker reports it as such. Fixing the ISO 80000-2 layer first removes noise from every layer above it. Second, **the ceiling of syntactic checking is reached exactly at the point where symbols become ambiguous**. A letter reused for a second quantity passes every check that counts declarations and bindings. Only units break the tie, which is a strong practical argument for putting a unit next to every symbol in the notation table even when the venue does not ask for it.
+Verification works, within limits that need stating precisely. DOI resolution caught every outright fabrication in this study, at low cost, and belongs in any workflow producing a bibliography. It did not catch the two classes that matter most to a reviewer: a real paper carrying the identifier of a different publication, and a real paper cited for a claim it does not make. Both resolve cleanly, and both look correct to any check short of reading the source.
 
-The most uncomfortable result concerns the validator rather than the model. Building it took five corrections, and the worst of them was in the dimensional checker, which used a Counter addition that discards non-positive values and therefore deleted every denominator. It produced confident, well-formatted, wrong output, and nothing crashed. **The tool written to catch silent errors was itself failing silently**, which is the same failure mode it exists to detect, and it was caught the same way everything else here was caught: by running it on a case whose answer was known in advance.
+The pattern across this series is now consistent. In figure generation the defect compiled and rendered; in formalization it typeset without a warning; here it resolves against a live bibliographic database. **Model output tends to fail in whatever way the available automatic check cannot see.** That is not a reason to skip the check, since the cheap check removed the crudest errors immediately. It is a reason to know exactly which errors the check is blind to, and to spend the human attention there rather than spreading it evenly.
 
 **Author:** Ihab Almaameri
