@@ -3,7 +3,7 @@ layout: default
 codename: GeminiKepgeneralas
 title: Képgenerálás és -szerkesztés Geminivel
 tags: snippets mieset
-authors: Halász István
+authors: Somogyi Norbert
 ---
 
 # Képgenerálás és -szerkesztés Geminivel
