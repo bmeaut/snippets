@@ -1,0 +1,12 @@
+Írj futtatható Python Matplotlib kódot. Hőtérkép: talajnedvesség (térf.%) mélység (sor) és hónap (oszlop) szerint, értékekkel a cellákban.
+Az adatokat pontosan így használd, változtatás nélkül, a kódban a `data` szótárként már adottak:
+data = {"depths": ["10 cm", "30 cm", "50 cm", "70 cm"], "months": ["máj.", "jún.", "júl.", "aug.", "szept."], "soil": [[29.7, 24.7, 16.8, 18.2, 23.4], [32.7, 26.0, 19.0, 21.0, 27.2], [35.3, 29.3, 21.2, 23.3, 30.7], [38.1, 30.0, 25.4, 25.7, 32.6]]}
+Ne definiáld újra a `data` változót. A kép mentése: plt.savefig(OUTPUT). Az OUTPUT változó már adott.
+Kötelező vizuális stílus:
+- színpaletta: #0072B2, #E69F00, #009E73 (hőtérképen: viridis)
+- betűtípus: DejaVu Sans; cím 11 pt félkövér, balra igazítva; tengelyfelirat 9.5 pt; beosztás és jelmagyarázat 8.5 pt
+- vonalvastagság 1.8; jelölőméret 4.5
+- fehér háttér, szöveg és tengely #222222; csak vízszintes rács #D9D9D9; felső és jobb keret nélkül
+- jelmagyarázat bal felül, keret nélkül
+- ábraméret 4.8 x 3.2 hüvelyk, constrained_layout; mentés 200 dpi PNG
+Csak a kódot add vissza.

@@ -1,0 +1,14 @@
+{
+  "palette": ["#0072B2", "#E69F00", "#009E73"],
+  "sequential": "viridis",
+  "font": "DejaVu Sans",
+  "size": {"title": 11, "label": 9.5, "tick": 8.5, "legend": 8.5},
+  "line_width": 1.8,
+  "marker_size": 4.5,
+  "background": "#FFFFFF",
+  "foreground": "#222222",
+  "grid": "#D9D9D9",
+  "figsize": [4.8, 3.2],
+  "dpi": 200,
+  "format": "png"
+}
