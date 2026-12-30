@@ -1,0 +1,19 @@
+valtozat,abra,lefutott,adat_helyes,meret,dpi,cim_pt,tengely_pt,beosztas_pt,betu,hatter,keret_nelkul,palettabol,hiba
+A,1_oszlop,True,True,6.4x4.8,alap,12.0,10.0,10.0,DejaVu Sans,#ffffff,False,False,
+A,2_vonal,True,True,10x6,alap,12.0,10.0,10.0,DejaVu Sans,#ffffff,False,False,
+A,3_pont,True,True,10x6,alap,12.0,10.0,10.0,DejaVu Sans,#ffffff,False,False,
+A,4_hoterkep,True,True,10x6,alap,12.0,10.0,10.0,DejaVu Sans,#ffffff,False,True,
+A,5_doboz,False,,,,,,,,,,,TypeError: boxplot() got an unexpected keyword argument 'labels'
+A,6_folyamat,False,,,,,,,,,,,AttributeError: module 'matplotlib.pyplot' has no attribute 'pi'. Did you mean: 'pie'?
+B,1_oszlop,True,True,4.8x3.2,200,11.0,8.5,8.5,DejaVu Sans,#ffffff,True,True,
+B,2_vonal,False,,,,,,,,,,,AttributeError: 'function' object has no attribute 'set_color'
+B,3_pont,True,True,4.8x3.2,200,11.0,9.5,8.5,DejaVu Sans,#ffffff,True,True,
+B,4_hoterkep,True,False,4.8x3.2,200,11.0,9.5,8.5,DejaVu Sans,#ffffff,True,True,
+B,5_doboz,False,,,,,,,,,,,TypeError: boxplot() got an unexpected keyword argument 'labels'
+B,6_folyamat,False,,,,,,,,,,,AttributeError: Line2D.set() got an unexpected keyword argument 'markerSize'
+C,1_oszlop,True,True,4.8x3.2,200,11.0,9.5,8.5,DejaVu Sans,#ffffff,True,True,
+C,2_vonal,True,True,4.8x3.2,200,11.0,9.5,8.5,DejaVu Sans,#ffffff,True,True,
+C,3_pont,True,True,4.8x3.2,200,11.0,9.5,8.5,DejaVu Sans,#ffffff,True,True,
+C,4_hoterkep,True,True,4.8x3.2,200,11.0,,8.5,DejaVu Sans,#ffffff,True,True,
+C,5_doboz,True,True,4.8x3.2,200,11.0,9.5,8.5,DejaVu Sans,#ffffff,True,True,
+C,6_folyamat,True,True,4.8x3.2,200,11.0,,,DejaVu Sans,#ffffff,,False,

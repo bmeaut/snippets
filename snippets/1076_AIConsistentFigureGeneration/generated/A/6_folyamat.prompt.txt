@@ -1,0 +1,5 @@
+Írj futtatható Python Matplotlib kódot. Folyamatábra: az öntözési ciklus öt lépése nyilakkal, körfolyamatként.
+Az adatokat pontosan így használd, változtatás nélkül, a kódban a `data` szótárként már adottak:
+data = {"workflow": ["Szenzormérés", "Kalibráció", "Vízhiány becslése", "Öntözési döntés", "Visszamérés"]}
+Ne definiáld újra a `data` változót. A kép mentése: plt.savefig(OUTPUT). Az OUTPUT változó már adott.
+Csak a kódot add vissza.

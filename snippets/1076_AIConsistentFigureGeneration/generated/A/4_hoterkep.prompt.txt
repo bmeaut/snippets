@@ -1,0 +1,5 @@
+Írj futtatható Python Matplotlib kódot. Hőtérkép: talajnedvesség (térf.%) mélység (sor) és hónap (oszlop) szerint, értékekkel a cellákban.
+Az adatokat pontosan így használd, változtatás nélkül, a kódban a `data` szótárként már adottak:
+data = {"depths": ["10 cm", "30 cm", "50 cm", "70 cm"], "months": ["máj.", "jún.", "júl.", "aug.", "szept."], "soil": [[29.7, 24.7, 16.8, 18.2, 23.4], [32.7, 26.0, 19.0, 21.0, 27.2], [35.3, 29.3, 21.2, 23.3, 30.7], [38.1, 30.0, 25.4, 25.7, 32.6]]}
+Ne definiáld újra a `data` változót. A kép mentése: plt.savefig(OUTPUT). Az OUTPUT változó már adott.
+Csak a kódot add vissza.

@@ -1,0 +1,5 @@
+Írj futtatható Python Matplotlib kódot. Oszlopdiagram: átlagos hozam (t/ha) kezelésenként, szórás hibasávval.
+Az adatokat pontosan így használd, változtatás nélkül, a kódban a `data` szótárként már adottak:
+data = {"groups": ["Kontroll", "Csepegtető", "Szenzoros"], "yield_mean": [6.1, 7.4, 8.3], "yield_sd": [0.6, 0.5, 0.4]}
+Ne definiáld újra a `data` változót. A kép mentése: plt.savefig(OUTPUT). Az OUTPUT változó már adott.
+Csak a kódot add vissza.
