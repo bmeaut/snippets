@@ -1,0 +1,211 @@
+id,category,label,split,text
+0,egyertelmu_pozitiv,1,val,"A paroxetin-kezelés harmadik napján a betegnél szédülés jelentkezett, amely a szer elhagyása után megszűnt."
+1,egyertelmu_pozitiv,1,val,"A warfarin-kezelés harmadik napján a betegnél bőrkiütés jelentkezett, amely a szer elhagyása után megszűnt."
+2,egyertelmu_pozitiv,1,val,"A amoxicillin-kezelés harmadik napján a betegnél száraz köhögés jelentkezett, amely a szer elhagyása után megszűnt."
+3,egyertelmu_pozitiv,1,test,Esetünkben a lítium mellékhatásaként száraz köhögés alakult ki.
+4,egyertelmu_pozitiv,1,test,Esetünkben a lítium mellékhatásaként szédülés alakult ki.
+5,egyertelmu_pozitiv,1,test,Esetünkben a amiodaron mellékhatásaként szédülés alakult ki.
+6,egyertelmu_pozitiv,1,val,A klozapin szedése mellett száraz köhögés lépett fel; újbóli adáskor a panasz visszatért.
+7,egyertelmu_pozitiv,1,val,A amoxicillin szedése mellett akut veseelégtelenség lépett fel; újbóli adáskor a panasz visszatért.
+8,egyertelmu_pozitiv,1,val,A vankomicin szedése mellett hallásromlás lépett fel; újbóli adáskor a panasz visszatért.
+9,egyertelmu_pozitiv,1,test,Vizsgálatunkban a ibuprofen-ot kapó betegek 12%-ánál hallásromlás volt a leggyakoribb nemkívánatos esemény.
+10,egyertelmu_pozitiv,1,test,Vizsgálatunkban a lítium-ot kapó betegek 12%-ánál hallásromlás volt a leggyakoribb nemkívánatos esemény.
+11,egyertelmu_pozitiv,1,test,Vizsgálatunkban a amoxicillin-ot kapó betegek 12%-ánál száraz köhögés volt a leggyakoribb nemkívánatos esemény.
+12,egyertelmu_pozitiv,1,val,"Depresszió miatt metotrexát-ot indítottunk, majd két héten belül gyógyszer okozta száraz köhögés igazolódott."
+13,egyertelmu_pozitiv,1,val,"Pitvarfibrilláció miatt lítium-ot indítottunk, majd két héten belül gyógyszer okozta májenzim-emelkedés igazolódott."
+14,egyertelmu_pozitiv,1,val,"Tüdőgyulladás miatt ciszplatin-ot indítottunk, majd két héten belül gyógyszer okozta hallásromlás igazolódott."
+15,egyertelmu_pozitiv,1,test,A warfarin dózisának emelését követően májenzim-emelkedés miatt kórházi felvétel vált szükségessé.
+16,egyertelmu_pozitiv,1,test,A warfarin dózisának emelését követően neutropénia miatt kórházi felvétel vált szükségessé.
+17,egyertelmu_pozitiv,1,test,A atorvasztatin dózisának emelését követően bőrkiütés miatt kórházi felvétel vált szükségessé.
+18,egyertelmu_pozitiv,1,val,A beteg a heparin első adagja után órákon belül súlyos reakciót mutatott: száraz köhögés.
+19,egyertelmu_pozitiv,1,val,A beteg a heparin első adagja után órákon belül súlyos reakciót mutatott: hallásromlás.
+20,egyertelmu_pozitiv,1,val,A beteg a lítium első adagja után órákon belül súlyos reakciót mutatott: májenzim-emelkedés.
+21,egyertelmu_pozitiv,1,test,"A metformin toxicitását hallásromlás jelezte, ezért a kezelést felfüggesztettük."
+22,egyertelmu_pozitiv,1,test,"A atorvasztatin toxicitását QT-megnyúlás jelezte, ezért a kezelést felfüggesztettük."
+23,egyertelmu_pozitiv,1,test,"A atorvasztatin toxicitását májenzim-emelkedés jelezte, ezért a kezelést felfüggesztettük."
+24,egyertelmu_pozitiv,1,val,Retrospektív elemzésünk szerint a metformin alkalmazása során hasmenés a betegek ötödénél fordult elő.
+25,egyertelmu_pozitiv,1,val,Retrospektív elemzésünk szerint a amoxicillin alkalmazása során neutropénia a betegek ötödénél fordult elő.
+26,egyertelmu_pozitiv,1,val,Retrospektív elemzésünk szerint a paroxetin alkalmazása során szédülés a betegek ötödénél fordult elő.
+27,egyertelmu_pozitiv,1,test,A enalapril miatt kialakult száraz köhögés szupportív kezelésre rendeződött.
+28,egyertelmu_pozitiv,1,test,A amoxicillin miatt kialakult trombocitopénia szupportív kezelésre rendeződött.
+29,egyertelmu_pozitiv,1,test,A paroxetin miatt kialakult hasmenés szupportív kezelésre rendeződött.
+30,kozvetett_pozitiv,1,val,"A amiodaron bevezetése után a laborértékek romlottak, leállítását követően egy héten belül normalizálódtak."
+31,kozvetett_pozitiv,1,val,"A vankomicin bevezetése után a laborértékek romlottak, leállítását követően egy héten belül normalizálódtak."
+32,kozvetett_pozitiv,1,val,"A klozapin bevezetése után a laborértékek romlottak, leállítását követően egy héten belül normalizálódtak."
+33,kozvetett_pozitiv,1,test,A amiodaron-ot szedő betegnél trombocitopénia miatt a kezelőorvos másik készítményre váltott.
+34,kozvetett_pozitiv,1,test,A metotrexát-ot szedő betegnél trombocitopénia miatt a kezelőorvos másik készítményre váltott.
+35,kozvetett_pozitiv,1,test,A ciszplatin-ot szedő betegnél trombocitopénia miatt a kezelőorvos másik készítményre váltott.
+36,kozvetett_pozitiv,1,val,"Mióta a beteg amiodaron-ot kap, visszatérően neutropénia panaszával jelentkezik; más ok nem igazolódott."
+37,kozvetett_pozitiv,1,val,"Mióta a beteg lítium-ot kap, visszatérően hallásromlás panaszával jelentkezik; más ok nem igazolódott."
+38,kozvetett_pozitiv,1,val,"Mióta a beteg metformin-ot kap, visszatérően hasmenés panaszával jelentkezik; más ok nem igazolódott."
+39,kozvetett_pozitiv,1,test,"A ciszplatin adagját májenzim-emelkedés miatt a felére kellett csökkenteni, ezután a beteg panaszmentes lett."
+40,kozvetett_pozitiv,1,test,"A warfarin adagját bőrkiütés miatt a felére kellett csökkenteni, ezután a beteg panaszmentes lett."
+41,kozvetett_pozitiv,1,test,"A ciszplatin adagját trombocitopénia miatt a felére kellett csökkenteni, ezután a beteg panaszmentes lett."
+42,kozvetett_pozitiv,1,val,"A pitvarfibrilláció kezelése sikeres volt, de a warfarin-ot a beteg rossz tolerálhatóság miatt nem folytatta."
+43,kozvetett_pozitiv,1,val,"A 2-es típusú cukorbetegség kezelése sikeres volt, de a amiodaron-ot a beteg rossz tolerálhatóság miatt nem folytatta."
+44,kozvetett_pozitiv,1,val,"A tüdőgyulladás kezelése sikeres volt, de a metformin-ot a beteg rossz tolerálhatóság miatt nem folytatta."
+45,kozvetett_pozitiv,1,test,"Az hasmenés a paroxetin elhagyásakor elmúlt, visszaadásakor ismét megjelent."
+46,kozvetett_pozitiv,1,test,"Az akut veseelégtelenség a klozapin elhagyásakor elmúlt, visszaadásakor ismét megjelent."
+47,kozvetett_pozitiv,1,test,"Az neutropénia a warfarin elhagyásakor elmúlt, visszaadásakor ismét megjelent."
+48,kozvetett_pozitiv,1,val,"A amiodaron-terápia alatt a beteg állapota váratlanul romlott, az ellátók a gyógyszert tették felelőssé."
+49,kozvetett_pozitiv,1,val,"A metotrexát-terápia alatt a beteg állapota váratlanul romlott, az ellátók a gyógyszert tették felelőssé."
+50,kozvetett_pozitiv,1,val,"A klozapin-terápia alatt a beteg állapota váratlanul romlott, az ellátók a gyógyszert tették felelőssé."
+51,kozvetett_pozitiv,1,test,A ibuprofen-kúra után a betegnek antidotumra és intenzív megfigyelésre volt szüksége.
+52,kozvetett_pozitiv,1,test,A metformin-kúra után a betegnek antidotumra és intenzív megfigyelésre volt szüksége.
+53,kozvetett_pozitiv,1,test,A amiodaron-kúra után a betegnek antidotumra és intenzív megfigyelésre volt szüksége.
+54,kozvetett_pozitiv,1,val,A metformin-ot kapó csoportban a kezelés megszakításának fő oka hallásromlás volt.
+55,kozvetett_pozitiv,1,val,A amiodaron-ot kapó csoportban a kezelés megszakításának fő oka trombocitopénia volt.
+56,kozvetett_pozitiv,1,val,A atorvasztatin-ot kapó csoportban a kezelés megszakításának fő oka hasmenés volt.
+57,kozvetett_pozitiv,1,test,"Nem sokkal a ibuprofen elkezdése után a beteg abbahagyta a szedést, mert elviselhetetlennek érezte."
+58,kozvetett_pozitiv,1,test,"Nem sokkal a lítium elkezdése után a beteg abbahagyta a szedést, mert elviselhetetlennek érezte."
+59,kozvetett_pozitiv,1,test,"Nem sokkal a warfarin elkezdése után a beteg abbahagyta a szedést, mert elviselhetetlennek érezte."
+60,negacio,0,val,A lítium-kezelés során mellékhatást nem észleltünk.
+61,negacio,0,val,A vankomicin-kezelés során mellékhatást nem észleltünk.
+62,negacio,0,val,A lítium-kezelés során mellékhatást nem észleltünk.
+63,negacio,0,test,A warfarin szedése mellett akut veseelégtelenség nem fordult elő.
+64,negacio,0,test,A lítium szedése mellett trombocitopénia nem fordult elő.
+65,negacio,0,test,A metotrexát szedése mellett akut veseelégtelenség nem fordult elő.
+66,negacio,0,val,Hat hónap paroxetin-terápia után sem jelentkezett száraz köhögés.
+67,negacio,0,val,Hat hónap metformin-terápia után sem jelentkezett hasmenés.
+68,negacio,0,val,Hat hónap lítium-terápia után sem jelentkezett száraz köhögés.
+69,negacio,0,test,"A ciszplatin jól tolerálható volt, gyógyszerrel összefüggő panasz nem volt."
+70,negacio,0,test,"A atorvasztatin jól tolerálható volt, gyógyszerrel összefüggő panasz nem volt."
+71,negacio,0,test,"A ciszplatin jól tolerálható volt, gyógyszerrel összefüggő panasz nem volt."
+72,negacio,0,val,"Az észlelt májenzim-emelkedés nem a klozapin következménye, hanem a kezelés előtt is fennállt."
+73,negacio,0,val,"Az észlelt májenzim-emelkedés nem a enalapril következménye, hanem a kezelés előtt is fennállt."
+74,negacio,0,val,"Az észlelt neutropénia nem a ciszplatin következménye, hanem a kezelés előtt is fennállt."
+75,negacio,0,test,A warfarin-ot kapó betegeknél nem találtunk emelkedett kockázatot: QT-megnyúlás nem volt gyakoribb.
+76,negacio,0,test,A klozapin-ot kapó betegeknél nem találtunk emelkedett kockázatot: QT-megnyúlás nem volt gyakoribb.
+77,negacio,0,test,A vankomicin-ot kapó betegeknél nem találtunk emelkedett kockázatot: bőrkiütés nem volt gyakoribb.
+78,negacio,0,val,"A kivizsgálás kizárta, hogy a panaszt a enalapril okozta volna."
+79,negacio,0,val,"A kivizsgálás kizárta, hogy a panaszt a lítium okozta volna."
+80,negacio,0,val,"A kivizsgálás kizárta, hogy a panaszt a atorvasztatin okozta volna."
+81,negacio,0,test,"A ciszplatin mellett sem klinikai, sem laboratóriumi eltérés nem mutatkozott."
+82,negacio,0,test,"A klozapin mellett sem klinikai, sem laboratóriumi eltérés nem mutatkozott."
+83,negacio,0,test,"A vankomicin mellett sem klinikai, sem laboratóriumi eltérés nem mutatkozott."
+84,negacio,0,val,Biztonságossági aggály a heparin alkalmazásával kapcsolatban nem merült fel.
+85,negacio,0,val,Biztonságossági aggály a amoxicillin alkalmazásával kapcsolatban nem merült fel.
+86,negacio,0,val,Biztonságossági aggály a klozapin alkalmazásával kapcsolatban nem merült fel.
+87,negacio,0,test,"A beteg tagadta, hogy a ibuprofen bevétele óta szédülés lépett volna fel."
+88,negacio,0,test,"A beteg tagadta, hogy a amoxicillin bevétele óta neutropénia lépett volna fel."
+89,negacio,0,test,"A beteg tagadta, hogy a paroxetin bevétele óta májenzim-emelkedés lépett volna fel."
+90,hipotetikus,0,val,"A klozapin elméletileg szédülés kialakulásához vezethet, ezt prospektív vizsgálatban tervezzük ellenőrizni."
+91,hipotetikus,0,val,"A amoxicillin elméletileg száraz köhögés kialakulásához vezethet, ezt prospektív vizsgálatban tervezzük ellenőrizni."
+92,hipotetikus,0,val,"A lítium elméletileg bőrkiütés kialakulásához vezethet, ezt prospektív vizsgálatban tervezzük ellenőrizni."
+93,hipotetikus,0,test,"Amennyiben a metformin szedése közben száraz köhögés jelentkezik, a beteg forduljon orvoshoz."
+94,hipotetikus,0,test,"Amennyiben a ciszplatin szedése közben hasmenés jelentkezik, a beteg forduljon orvoshoz."
+95,hipotetikus,0,test,"Amennyiben a amiodaron szedése közben hasmenés jelentkezik, a beteg forduljon orvoshoz."
+96,hipotetikus,0,val,A protokoll szerint a ibuprofen adását akut veseelégtelenség esetén fel kell függeszteni.
+97,hipotetikus,0,val,A protokoll szerint a amiodaron adását hallásromlás esetén fel kell függeszteni.
+98,hipotetikus,0,val,A protokoll szerint a metformin adását szédülés esetén fel kell függeszteni.
+99,hipotetikus,0,test,"Vizsgálatunk célja annak eldöntése, okozhat-e a ibuprofen ilyen tünetet: akut veseelégtelenség."
+100,hipotetikus,0,test,"Vizsgálatunk célja annak eldöntése, okozhat-e a lítium ilyen tünetet: májenzim-emelkedés."
+101,hipotetikus,0,test,"Vizsgálatunk célja annak eldöntése, okozhat-e a metformin ilyen tünetet: száraz köhögés."
+102,hipotetikus,0,val,Állatkísérletek alapján a ciszplatin nagy dózisban károsító lehet; embernél erre nincs adat.
+103,hipotetikus,0,val,Állatkísérletek alapján a metformin nagy dózisban károsító lehet; embernél erre nincs adat.
+104,hipotetikus,0,val,Állatkísérletek alapján a metformin nagy dózisban károsító lehet; embernél erre nincs adat.
+105,hipotetikus,0,test,A lítium felírása előtt mérlegelni kell az trombocitopénia lehetséges kockázatát.
+106,hipotetikus,0,test,A vankomicin felírása előtt mérlegelni kell az bőrkiütés lehetséges kockázatát.
+107,hipotetikus,0,test,A atorvasztatin felírása előtt mérlegelni kell az szédülés lehetséges kockázatát.
+108,hipotetikus,0,val,"Feltételezhető, hogy tartós paroxetin-szedés növelheti a kockázatot, de ez még nem bizonyított."
+109,hipotetikus,0,val,"Feltételezhető, hogy tartós warfarin-szedés növelheti a kockázatot, de ez még nem bizonyított."
+110,hipotetikus,0,val,"Feltételezhető, hogy tartós amiodaron-szedés növelheti a kockázatot, de ez még nem bizonyított."
+111,hipotetikus,0,test,"A betegeket tájékoztattuk, hogy a vankomicin mellett QT-megnyúlás is előfordulhat."
+112,hipotetikus,0,test,"A betegeket tájékoztattuk, hogy a vankomicin mellett hallásromlás is előfordulhat."
+113,hipotetikus,0,test,"A betegeket tájékoztattuk, hogy a klozapin mellett száraz köhögés is előfordulhat."
+114,hipotetikus,0,val,"Ha a metformin és egy másik szer együtt adandó, hallásromlás veszélyével számolni lehetne."
+115,hipotetikus,0,val,"Ha a metotrexát és egy másik szer együtt adandó, trombocitopénia veszélyével számolni lehetne."
+116,hipotetikus,0,val,"Ha a metformin és egy másik szer együtt adandó, QT-megnyúlás veszélyével számolni lehetne."
+117,hipotetikus,0,test,Az irányelv a ibuprofen alkalmazásakor rendszeres ellenőrzést javasol a mellékhatások megelőzésére.
+118,hipotetikus,0,test,Az irányelv a lítium alkalmazásakor rendszeres ellenőrzést javasol a mellékhatások megelőzésére.
+119,hipotetikus,0,test,Az irányelv a warfarin alkalmazásakor rendszeres ellenőrzést javasol a mellékhatások megelőzésére.
+120,gyogyszer_mellekhatas_nelkul,0,val,A ciszplatin hatékonyan csökkentette a tüneteket depresszió esetén.
+121,gyogyszer_mellekhatas_nelkul,0,val,A paroxetin hatékonyan csökkentette a tüneteket pitvarfibrilláció esetén.
+122,gyogyszer_mellekhatas_nelkul,0,val,A enalapril hatékonyan csökkentette a tüneteket tüdődaganat esetén.
+123,gyogyszer_mellekhatas_nelkul,0,test,A magas vérnyomás elsővonalbeli kezelésében a heparin széles körben használt szer.
+124,gyogyszer_mellekhatas_nelkul,0,test,A depresszió elsővonalbeli kezelésében a lítium széles körben használt szer.
+125,gyogyszer_mellekhatas_nelkul,0,test,A pitvarfibrilláció elsővonalbeli kezelésében a amoxicillin széles körben használt szer.
+126,gyogyszer_mellekhatas_nelkul,0,val,A warfarin plazmaszintjét folyadékkromatográfiával határoztuk meg.
+127,gyogyszer_mellekhatas_nelkul,0,val,A vankomicin plazmaszintjét folyadékkromatográfiával határoztuk meg.
+128,gyogyszer_mellekhatas_nelkul,0,val,A vankomicin plazmaszintjét folyadékkromatográfiával határoztuk meg.
+129,gyogyszer_mellekhatas_nelkul,0,test,Vizsgálatunkban a amoxicillin és a placebo hatékonyságát hasonlítottuk össze.
+130,gyogyszer_mellekhatas_nelkul,0,test,Vizsgálatunkban a enalapril és a placebo hatékonyságát hasonlítottuk össze.
+131,gyogyszer_mellekhatas_nelkul,0,test,Vizsgálatunkban a ciszplatin és a placebo hatékonyságát hasonlítottuk össze.
+132,gyogyszer_mellekhatas_nelkul,0,val,"A betegek atorvasztatin-ot kaptak napi két alkalommal, nyolc héten át."
+133,gyogyszer_mellekhatas_nelkul,0,val,"A betegek warfarin-ot kaptak napi két alkalommal, nyolc héten át."
+134,gyogyszer_mellekhatas_nelkul,0,val,"A betegek ciszplatin-ot kaptak napi két alkalommal, nyolc héten át."
+135,gyogyszer_mellekhatas_nelkul,0,test,A paroxetin költséghatékonynak bizonyult a 2-es típusú cukorbetegség ellátásában.
+136,gyogyszer_mellekhatas_nelkul,0,test,A amiodaron költséghatékonynak bizonyult a epilepszia ellátásában.
+137,gyogyszer_mellekhatas_nelkul,0,test,A klozapin költséghatékonynak bizonyult a tüdődaganat ellátásában.
+138,gyogyszer_mellekhatas_nelkul,0,val,"A paroxetin új, nyújtott hatóanyag-leadású formáját fejlesztettük ki."
+139,gyogyszer_mellekhatas_nelkul,0,val,"A amiodaron új, nyújtott hatóanyag-leadású formáját fejlesztettük ki."
+140,gyogyszer_mellekhatas_nelkul,0,val,"A klozapin új, nyújtott hatóanyag-leadású formáját fejlesztettük ki."
+141,gyogyszer_mellekhatas_nelkul,0,test,A ciszplatin-felírások száma az elmúlt öt évben megduplázódott.
+142,gyogyszer_mellekhatas_nelkul,0,test,A amoxicillin-felírások száma az elmúlt öt évben megduplázódott.
+143,gyogyszer_mellekhatas_nelkul,0,test,A paroxetin-felírások száma az elmúlt öt évben megduplázódott.
+144,gyogyszer_mellekhatas_nelkul,0,val,A amiodaron hatásmechanizmusát sejttenyészeten vizsgáltuk.
+145,gyogyszer_mellekhatas_nelkul,0,val,A paroxetin hatásmechanizmusát sejttenyészeten vizsgáltuk.
+146,gyogyszer_mellekhatas_nelkul,0,val,A atorvasztatin hatásmechanizmusát sejttenyészeten vizsgáltuk.
+147,gyogyszer_mellekhatas_nelkul,0,test,A terápiahűség a atorvasztatin esetében 78% volt.
+148,gyogyszer_mellekhatas_nelkul,0,test,A terápiahűség a enalapril esetében 78% volt.
+149,gyogyszer_mellekhatas_nelkul,0,test,A terápiahűség a warfarin esetében 78% volt.
+150,tunet_nem_gyogyszertol,0,val,"A pitvarfibrilláció szövődményeként bőrkiütés alakult ki, mielőtt bármilyen kezelés indult volna."
+151,tunet_nem_gyogyszertol,0,val,"A depresszió szövődményeként trombocitopénia alakult ki, mielőtt bármilyen kezelés indult volna."
+152,tunet_nem_gyogyszertol,0,val,"A pitvarfibrilláció szövődményeként bőrkiütés alakult ki, mielőtt bármilyen kezelés indult volna."
+153,tunet_nem_gyogyszertol,0,test,"A beteg májenzim-emelkedés panasszal jelentkezett, amelynek hátterében vírusfertőzés igazolódott."
+154,tunet_nem_gyogyszertol,0,test,"A beteg QT-megnyúlás panasszal jelentkezett, amelynek hátterében vírusfertőzés igazolódott."
+155,tunet_nem_gyogyszertol,0,test,"A beteg akut veseelégtelenség panasszal jelentkezett, amelynek hátterében vírusfertőzés igazolódott."
+156,tunet_nem_gyogyszertol,0,val,Az száraz köhögés a műtét mechanikai szövődménye volt.
+157,tunet_nem_gyogyszertol,0,val,Az neutropénia a műtét mechanikai szövődménye volt.
+158,tunet_nem_gyogyszertol,0,val,Az hallásromlás a műtét mechanikai szövődménye volt.
+159,tunet_nem_gyogyszertol,0,test,A depresszió természetes lefolyása során gyakori tünet: májenzim-emelkedés.
+160,tunet_nem_gyogyszertol,0,test,A tüdődaganat természetes lefolyása során gyakori tünet: neutropénia.
+161,tunet_nem_gyogyszertol,0,test,A magas vérnyomás természetes lefolyása során gyakori tünet: száraz köhögés.
+162,tunet_nem_gyogyszertol,0,val,Az QT-megnyúlás oka egy eddig fel nem ismert örökletes betegség volt.
+163,tunet_nem_gyogyszertol,0,val,Az QT-megnyúlás oka egy eddig fel nem ismert örökletes betegség volt.
+164,tunet_nem_gyogyszertol,0,val,Az bőrkiütés oka egy eddig fel nem ismert örökletes betegség volt.
+165,tunet_nem_gyogyszertol,0,test,A panasz (száraz köhögés) a warfarin elkezdése előtt két évvel kezdődött.
+166,tunet_nem_gyogyszertol,0,test,A panasz (bőrkiütés) a warfarin elkezdése előtt két évvel kezdődött.
+167,tunet_nem_gyogyszertol,0,test,A panasz (májenzim-emelkedés) a vankomicin elkezdése előtt két évvel kezdődött.
+168,tunet_nem_gyogyszertol,0,val,Toxikus gomba fogyasztása után száraz köhögés lépett fel.
+169,tunet_nem_gyogyszertol,0,val,Toxikus gomba fogyasztása után neutropénia lépett fel.
+170,tunet_nem_gyogyszertol,0,val,Toxikus gomba fogyasztása után bőrkiütés lépett fel.
+171,tunet_nem_gyogyszertol,0,test,A metotrexát-ot a fennálló trombocitopénia kezelésére alkalmaztuk.
+172,tunet_nem_gyogyszertol,0,test,A ibuprofen-ot a fennálló neutropénia kezelésére alkalmaztuk.
+173,tunet_nem_gyogyszertol,0,test,A ciszplatin-ot a fennálló májenzim-emelkedés kezelésére alkalmaztuk.
+174,tunet_nem_gyogyszertol,0,val,Sugárkezelést követően hallásromlás jelentkezett.
+175,tunet_nem_gyogyszertol,0,val,Sugárkezelést követően száraz köhögés jelentkezett.
+176,tunet_nem_gyogyszertol,0,val,Sugárkezelést követően QT-megnyúlás jelentkezett.
+177,tunet_nem_gyogyszertol,0,test,Az intenzív fizikai terhelés után észlelt száraz köhögés pihenésre elmúlt.
+178,tunet_nem_gyogyszertol,0,test,Az intenzív fizikai terhelés után észlelt QT-megnyúlás pihenésre elmúlt.
+179,tunet_nem_gyogyszertol,0,test,Az intenzív fizikai terhelés után észlelt bőrkiütés pihenésre elmúlt.
+180,egyertelmu_negativ,0,val,A pitvarfibrilláció előfordulása a városi lakosság körében magasabb volt.
+181,egyertelmu_negativ,0,val,A epilepszia előfordulása a városi lakosság körében magasabb volt.
+182,egyertelmu_negativ,0,val,A 2-es típusú cukorbetegség előfordulása a városi lakosság körében magasabb volt.
+183,egyertelmu_negativ,0,test,Kérdőíves felmérést végeztünk a depresszió betegek életminőségéről.
+184,egyertelmu_negativ,0,test,Kérdőíves felmérést végeztünk a epilepszia betegek életminőségéről.
+185,egyertelmu_negativ,0,test,Kérdőíves felmérést végeztünk a reumatoid artritisz betegek életminőségéről.
+186,egyertelmu_negativ,0,val,A magas vérnyomás diagnosztikájában a képalkotó eljárások szerepe nőtt.
+187,egyertelmu_negativ,0,val,A 2-es típusú cukorbetegség diagnosztikájában a képalkotó eljárások szerepe nőtt.
+188,egyertelmu_negativ,0,val,A tüdőgyulladás diagnosztikájában a képalkotó eljárások szerepe nőtt.
+189,egyertelmu_negativ,0,test,Gépi tanulási modellt fejlesztettünk a magas vérnyomás korai felismerésére.
+190,egyertelmu_negativ,0,test,Gépi tanulási modellt fejlesztettünk a 2-es típusú cukorbetegség korai felismerésére.
+191,egyertelmu_negativ,0,test,Gépi tanulási modellt fejlesztettünk a tüdőgyulladás korai felismerésére.
+192,egyertelmu_negativ,0,val,A rendszeres testmozgás javította a reumatoid artritisz betegek terhelhetőségét.
+193,egyertelmu_negativ,0,val,A rendszeres testmozgás javította a depresszió betegek terhelhetőségét.
+194,egyertelmu_negativ,0,val,A rendszeres testmozgás javította a pitvarfibrilláció betegek terhelhetőségét.
+195,egyertelmu_negativ,0,test,Áttekintettük a epilepszia genetikai hátterére vonatkozó irodalmat.
+196,egyertelmu_negativ,0,test,Áttekintettük a tüdőgyulladás genetikai hátterére vonatkozó irodalmat.
+197,egyertelmu_negativ,0,test,Áttekintettük a tüdődaganat genetikai hátterére vonatkozó irodalmat.
+198,egyertelmu_negativ,0,val,A telemedicinás gondozás csökkentette a 2-es típusú cukorbetegség miatti vizitek számát.
+199,egyertelmu_negativ,0,val,A telemedicinás gondozás csökkentette a 2-es típusú cukorbetegség miatti vizitek számát.
+200,egyertelmu_negativ,0,val,A telemedicinás gondozás csökkentette a depresszió miatti vizitek számát.
+201,egyertelmu_negativ,0,test,A diétás tanácsadás hatását vizsgáltuk epilepszia esetén.
+202,egyertelmu_negativ,0,test,A diétás tanácsadás hatását vizsgáltuk 2-es típusú cukorbetegség esetén.
+203,egyertelmu_negativ,0,test,A diétás tanácsadás hatását vizsgáltuk epilepszia esetén.
+204,egyertelmu_negativ,0,val,A 2-es típusú cukorbetegség miatti halálozás az utóbbi évtizedben mérséklődött.
+205,egyertelmu_negativ,0,val,A magas vérnyomás miatti halálozás az utóbbi évtizedben mérséklődött.
+206,egyertelmu_negativ,0,val,A epilepszia miatti halálozás az utóbbi évtizedben mérséklődött.
+207,egyertelmu_negativ,0,test,Az ápolók képzése javította a reumatoid artritisz betegek ellátásának dokumentációját.
+208,egyertelmu_negativ,0,test,Az ápolók képzése javította a pitvarfibrilláció betegek ellátásának dokumentációját.
+209,egyertelmu_negativ,0,test,Az ápolók képzése javította a magas vérnyomás betegek ellátásának dokumentációját.

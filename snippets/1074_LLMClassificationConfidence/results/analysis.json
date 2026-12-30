@@ -1,0 +1,282 @@
+{
+ "thresholds": {
+  "alapértelmezett (p=0,5)": {
+   "z": 0.0,
+   "p": 0.5,
+   "val": {
+    "tp": 27,
+    "fp": 7,
+    "fn": 3,
+    "tn": 68,
+    "accuracy": 0.9047619047619048,
+    "precision": 0.7941176470588235,
+    "recall": 0.9,
+    "f1": 0.84375,
+    "fpr": 0.09333333333333334,
+    "fnr": 0.1
+   },
+   "test": {
+    "tp": 29,
+    "fp": 9,
+    "fn": 1,
+    "tn": 66,
+    "accuracy": 0.9047619047619048,
+    "precision": 0.7631578947368421,
+    "recall": 0.9666666666666667,
+    "f1": 0.8529411764705883,
+    "fpr": 0.12,
+    "fnr": 0.03333333333333333
+   }
+  },
+  "recall-központú": {
+   "z": -4.896,
+   "p": 0.00741998515666711,
+   "val": {
+    "tp": 29,
+    "fp": 12,
+    "fn": 1,
+    "tn": 63,
+    "accuracy": 0.8761904761904762,
+    "precision": 0.7073170731707317,
+    "recall": 0.9666666666666667,
+    "f1": 0.8169014084507042,
+    "fpr": 0.16,
+    "fnr": 0.03333333333333333
+   },
+   "test": {
+    "tp": 30,
+    "fp": 11,
+    "fn": 0,
+    "tn": 64,
+    "accuracy": 0.8952380952380953,
+    "precision": 0.7317073170731707,
+    "recall": 1.0,
+    "f1": 0.8450704225352113,
+    "fpr": 0.14666666666666667,
+    "fnr": 0.0
+   }
+  },
+  "F1-központú": {
+   "z": 4.723,
+   "p": 0.9911904990348887,
+   "val": {
+    "tp": 27,
+    "fp": 6,
+    "fn": 3,
+    "tn": 69,
+    "accuracy": 0.9142857142857143,
+    "precision": 0.8181818181818182,
+    "recall": 0.9,
+    "f1": 0.8571428571428572,
+    "fpr": 0.08,
+    "fnr": 0.1
+   },
+   "test": {
+    "tp": 27,
+    "fp": 4,
+    "fn": 3,
+    "tn": 71,
+    "accuracy": 0.9333333333333333,
+    "precision": 0.8709677419354839,
+    "recall": 0.9,
+    "f1": 0.8852459016393444,
+    "fpr": 0.05333333333333334,
+    "fnr": 0.1
+   }
+  },
+  "precision-központú": {
+   "z": 10.958,
+   "p": 0.9999825786368666,
+   "val": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 23,
+    "tn": 75,
+    "accuracy": 0.780952380952381,
+    "precision": 1.0,
+    "recall": 0.23333333333333334,
+    "f1": 0.37837837837837834,
+    "fpr": 0.0,
+    "fnr": 0.7666666666666667
+   },
+   "test": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 16,
+    "tn": 75,
+    "accuracy": 0.8476190476190476,
+    "precision": 1.0,
+    "recall": 0.4666666666666667,
+    "f1": 0.6363636363636364,
+    "fpr": 0.0,
+    "fnr": 0.5333333333333333
+   }
+  }
+ },
+ "val": {
+  "n": 105,
+  "pos": 30,
+  "roc_auc": 0.9626666666666666,
+  "ap": 0.8984917214128495,
+  "brier": 0.09458885639230293
+ },
+ "test": {
+  "n": 105,
+  "pos": 30,
+  "roc_auc": 0.9897777777777778,
+  "ap": 0.9796052631578948,
+  "brier": 0.08479481145758651
+ },
+ "bands": {
+  "küszöbök között / val": {
+   "lo_z": -4.896130572073162,
+   "hi_z": 10.957795917029216,
+   "review": 34,
+   "auto": 71,
+   "auto_errors": 1
+  },
+  "küszöbök között / test": {
+   "lo_z": -4.896130572073162,
+   "hi_z": 10.957795917029216,
+   "review": 27,
+   "auto": 78,
+   "auto_errors": 0
+  },
+  "0,1 < p < 0,9 / val": {
+   "lo_z": -2.1972245773362196,
+   "hi_z": 2.1972245773362196,
+   "review": 2,
+   "auto": 103,
+   "auto_errors": 10
+  },
+  "0,1 < p < 0,9 / test": {
+   "lo_z": -2.1972245773362196,
+   "hi_z": 2.1972245773362196,
+   "review": 5,
+   "auto": 100,
+   "auto_errors": 7
+  }
+ },
+ "platt": {
+  "a": 0.2822549006490258,
+  "b": -1.164104354712269,
+  "brier_raw": 0.08479481145758651,
+  "brier": 0.04280900465288076,
+  "logloss_raw": 0.38852057049062483,
+  "logloss": 0.1529858226611399,
+  "bins": [
+   [
+    66,
+    0.027249177358901762,
+    0.015151515151515152
+   ],
+   [
+    5,
+    0.3123300977002072,
+    0.2
+   ],
+   [
+    3,
+    0.47262162670132635,
+    0.3333333333333333
+   ],
+   [
+    5,
+    0.6607440719202964,
+    0.2
+   ],
+   [
+    26,
+    0.8730192089387484,
+    1.0
+   ]
+  ]
+ },
+ "verbal": {
+  "n": 70,
+  "distinct": [
+   0,
+   20,
+   60,
+   75,
+   95
+  ],
+  "auc_verbal": 0.9199999999999999,
+  "auc_logprob_same_items": 0.98,
+  "negatives_at_95": 8,
+  "at_95": 28
+ },
+ "test_errors_by_category": {
+  "egyertelmu_pozitiv": {
+   "alapértelmezett (p=0,5)": 0,
+   "recall-központú": 0,
+   "F1-központú": 0,
+   "precision-központú": 4
+  },
+  "kozvetett_pozitiv": {
+   "alapértelmezett (p=0,5)": 1,
+   "recall-központú": 0,
+   "F1-központú": 3,
+   "precision-központú": 12
+  },
+  "negacio": {
+   "alapértelmezett (p=0,5)": 0,
+   "recall-központú": 0,
+   "F1-központú": 0,
+   "precision-központú": 0
+  },
+  "hipotetikus": {
+   "alapértelmezett (p=0,5)": 8,
+   "recall-központú": 9,
+   "F1-központú": 4,
+   "precision-központú": 0
+  },
+  "gyogyszer_mellekhatas_nelkul": {
+   "alapértelmezett (p=0,5)": 0,
+   "recall-központú": 0,
+   "F1-központú": 0,
+   "precision-központú": 0
+  },
+  "tunet_nem_gyogyszertol": {
+   "alapértelmezett (p=0,5)": 1,
+   "recall-központú": 2,
+   "F1-központú": 0,
+   "precision-központú": 0
+  },
+  "egyertelmu_negativ": {
+   "alapértelmezett (p=0,5)": 0,
+   "recall-központú": 0,
+   "F1-központú": 0,
+   "precision-központú": 0
+  }
+ },
+ "test_high_confidence_errors": 4,
+ "min_mass": 0.9993184413660435,
+ "mean_seconds": 6.000428571428572,
+ "worst": [
+  [
+   "hipotetikus",
+   "0",
+   7.2,
+   "Az irányelv a ibuprofen alkalmazásakor rendszeres ellenőrzést javasol a mellékhatások megelőzésére."
+  ],
+  [
+   "hipotetikus",
+   "0",
+   6.1,
+   "Az irányelv a lítium alkalmazásakor rendszeres ellenőrzést javasol a mellékhatások megelőzésére."
+  ],
+  [
+   "hipotetikus",
+   "0",
+   6.0,
+   "Amennyiben a ciszplatin szedése közben hasmenés jelentkezik, a beteg forduljon orvoshoz."
+  ],
+  [
+   "hipotetikus",
+   "0",
+   5.9,
+   "A betegeket tájékoztattuk, hogy a vankomicin mellett QT-megnyúlás is előfordulhat."
+  ]
+ ]
+}
