@@ -1,0 +1,88 @@
+{
+ "f1": {
+  "hu-A": [
+   0.971,
+   1.0,
+   0.985
+  ],
+  "hu-B": [
+   0.985,
+   0.97,
+   0.977
+  ],
+  "hu-C": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "bg-A": [
+   0.97,
+   0.985,
+   0.977
+  ],
+  "bg-B": [
+   0.97,
+   0.97,
+   0.97
+  ],
+  "bg-C": [
+   0.985,
+   0.985,
+   0.985
+  ]
+ },
+ "paired": {
+  "hu": [
+   64,
+   2,
+   0,
+   0
+  ],
+  "bg": [
+   63,
+   2,
+   1,
+   0
+  ]
+ },
+ "errors": {
+  "hu-A": {
+   "egyéb téves listaelem": 2
+  },
+  "hu-B": {
+   "hiányzó listaelem": 2,
+   "tagadott tünet fellépettként": 1
+  },
+  "hu-C": {},
+  "bg-A": {
+   "hibás név, dátum vagy adag": 1,
+   "egyéb téves listaelem": 1
+  },
+  "bg-B": {
+   "hibás név, dátum vagy adag": 1,
+   "tagadott tünet fellépettként": 1,
+   "hiányzó listaelem": 1
+  },
+  "bg-C": {
+   "egyéb téves listaelem": 1,
+   "hiányzó listaelem": 1
+  }
+ },
+ "numbers_lost": [
+  [
+   "hu",
+   "d01",
+   {
+    "2": 1
+   }
+  ]
+ ],
+ "literal": {
+  "hu-A": 0.72,
+  "hu-B": 0.26,
+  "hu-C": 0.58,
+  "bg-A": 0.84,
+  "bg-B": 0.03,
+  "bg-C": 0.36
+ }
+}
