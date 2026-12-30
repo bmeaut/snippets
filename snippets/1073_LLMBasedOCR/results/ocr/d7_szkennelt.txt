@@ -1,0 +1,7 @@
+﻿Karbantartási jegyzőkönyv (minta)
+A 3. számú szellözögép éves felülvizsgálata megtörtént. A szíjfeszesség a gyán tartornányon
+belül van, a csapágyak zajszintje nem változott.
+A szűröbetétet cseréltük. A nyomáskúlönbség csere elött 240 Pa, csere után 95 Pa volt.
+Megáltapitott hiba: a kondenzvíz-etvezetö csö részben eldugult. A tisztítás a helyszínen
+megtörtént, a következő ellenőrzés hat hónap múlva esedékes.
+Megjegyzés: a vezérföszekrény kulcsa a portán vehető át.

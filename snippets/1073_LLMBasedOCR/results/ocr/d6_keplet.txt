@@ -1,0 +1,8 @@
+﻿Logisztikus regresszió röviden
+A modell a pozitív osztály valószínűségét a szigmoid függvénnyel adja meg:
+p(y=l I x) = 1 / (1 + + b)))
+A tanítás során a negatív log-likelihood értékét minimalizáljuk:
+L(w) = -El [yrlog + (1 - Pi) ] + XIIw112
+A gradiens egyszerü alakú:
+ôL/ôw = Ei (Pi — + 2Äw
+Itt Ä 0 a regularizáció erőssége, a lépésköz pedig n z 0,01. Ha 101-1 < E, az iteráció leáll.

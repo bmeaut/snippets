@@ -1,0 +1,23 @@
+Félévi laborfoglaltság
+Az alábbi táblázat a három mérőlabor kihasználtságát mutatja a tavaszi félévben.
+Labor
+Jelfeldolgozás
+Beágyazott rendszerek
+Hálózatok
+Összesen
+Férőhely
+16
+12
+20
+48
+Csoportok
+7
+9
+4
+20
+Kihasználtság
+87,5%
+91,7%
+62,0%
+79,4%
+A hálózati labor alacsony értékét a februári felújítás magyarázza.

@@ -1,0 +1,7 @@
+﻿Akkumulátorok öregedése
+A lítiumionos cellák kapacitása a töltési ciklusok számával csökken. A csökkenés üteme erősen
+függ a hőmérséklettől.
+1. ábra. Kapacitásvesztés 25 fokon (kék) és 45 fokon (narancs), 1000 cikluson át.
+Magasabb hőmérsékleten az elektrolit bomlása gyorsul, ezért a járművek hőkezelő rendszere a
+cellák élettartamát is meghatározza.
+A gyorstöltés hatása kisebb, ha a cella előzőleg 20 és 30 fok közé melegedett.

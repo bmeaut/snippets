@@ -1,0 +1,9 @@
+Karbantartási jegyzőkönyv (minta)
+
+A 3. számú szellőzőgép éves felülvizsgálata megtörtént. A szűffeszesség a gyári tartományon belül van, a csapágyak zajszintje nem változott.
+
+A szűrőbetétet cseréltük. A nyomáskülönbség csere előtt 240 Pa, csere után 95 Pa volt.
+
+Megállapított hiba: a kondenzvíz-elvezető cső részben eldugult. A tisztítás a helyszínen megtörtént, a következő ellenőrzés hat hónap múlva esedékes.
+
+Megjegyzés: a vezérőszekrény kulcsa a portán vehető át.

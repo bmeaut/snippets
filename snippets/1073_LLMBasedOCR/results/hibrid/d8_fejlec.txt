@@ -1,0 +1,13 @@
+Belső szabályzat • SZ-2024/07 • 2. változat
+4. A kutatási adatok megőrzése
+A projekt során keletkezett nyers adatokat a lezárástól számított tíz évig kell megőrizni. A
+feldolgozott adatokra ugyanez a határidő vonatkozik.
+4.1. Tárolás
+Az adatokat két, fizikailag elkülönített helyen kell tárolni. A hordozható eszközön tárolt példány
+nem minősül biztonsági másolatnak.
+4.2. Hozzáférés
+Személyes adatot tartalmazó állományhoz kizárólag a témavezető által kijelölt munkatársak
+férhetnek hozzá. A hozzáféréseket naplózni kell.
+4.3. Törlés
+A megőrzési idő lejártakor a törlésről jegyzőkönyv készül, amelyet az intézet titkársága iktat.
+Szintetikus tesztdokumentum • 3. oldal / 12

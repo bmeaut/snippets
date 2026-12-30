@@ -1,0 +1,12 @@
+A hulladékhő hasznosítása adatközpontokban
+Az adatközpontok a felvett villamos energia túlnyomó részét hővé alakítják. Ezt a hőt többnyire a
+környezetbe engedik, pedig egy közeli lakónegyed fűtésére is alkalmas lehet.
+A hasznosítás legfőbb akadálya az alacsony hőmérsékletszint. A léghűtéses rendszerekből
+kilépő levegő ritkán melegebb 35 foknál, ezért hőszivattyú nélkül a távhőhálózatba nem
+táplálható be.
+A folyadékhűtés ezen javít: a visszatérő közeg 45 és 60 fok közötti, így a hőszivattyú kisebb
+hőmérséklet­különbséget hidal át, és kevesebb áramot fogyaszt.
+Gazdasági feltételek
+A beruházás akkor térül meg, ha a hőfelhasználó legfeljebb néhány kilométerre van, és az év
+nagy részében igényli a hőt. Uszodák és kórházak ezért kedvezőbb partnerek, mint a csak télen
+fűtött épületek.
