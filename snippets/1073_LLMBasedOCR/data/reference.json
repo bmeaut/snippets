@@ -1,0 +1,285 @@
+{
+ "d1_egyszeru": {
+  "blocks": [
+   {
+    "type": "h1",
+    "text": "A hulladékhő hasznosítása adatközpontokban"
+   },
+   {
+    "type": "p",
+    "text": "Az adatközpontok a felvett villamos energia túlnyomó részét hővé alakítják. Ezt a hőt többnyire a környezetbe engedik, pedig egy közeli lakónegyed fűtésére is alkalmas lehet."
+   },
+   {
+    "type": "p",
+    "text": "A hasznosítás legfőbb akadálya az alacsony hőmérsékletszint. A léghűtéses rendszerekből kilépő levegő ritkán melegebb 35 foknál, ezért hőszivattyú nélkül a távhőhálózatba nem táplálható be."
+   },
+   {
+    "type": "p",
+    "text": "A folyadékhűtés ezen javít: a visszatérő közeg 45 és 60 fok közötti, így a hőszivattyú kisebb hőmérséklet-különbséget hidal át, és kevesebb áramot fogyaszt."
+   },
+   {
+    "type": "h2",
+    "text": "Gazdasági feltételek"
+   },
+   {
+    "type": "p",
+    "text": "A beruházás akkor térül meg, ha a hőfelhasználó legfeljebb néhány kilométerre van, és az év nagy részében igényli a hőt. Uszodák és kórházak ezért kedvezőbb partnerek, mint a csak télen fűtött épületek."
+   }
+  ],
+  "table": null
+ },
+ "d2_kethasabos": {
+  "blocks": [
+   {
+    "type": "h1",
+    "text": "Talajnedvesség becslése olcsó szenzorhálózattal"
+   },
+   {
+    "type": "h2",
+    "text": "1. Bevezetés"
+   },
+   {
+    "type": "p",
+    "text": "Az öntözés időzítése a gazdálkodók egyik legnehezebb döntése. A túl korai öntözés vizet pazarol, a túl késői terméskiesést okoz."
+   },
+   {
+    "type": "p",
+    "text": "Vizsgálatunkban kapacitív szenzorokat telepítettünk egy kukoricatábla tizenkét pontjára, két mélységben. A mérés tízpercenként történt."
+   },
+   {
+    "type": "h2",
+    "text": "2. Módszer"
+   },
+   {
+    "type": "p",
+    "text": "A nyers jelet talajmintákkal kalibráltuk. A kalibrációt minden talajtípusra külön végeztük el, mert az agyagtartalom erősen befolyásolja a kapacitást."
+   },
+   {
+    "type": "h2",
+    "text": "3. Eredmények"
+   },
+   {
+    "type": "p",
+    "text": "A kalibrált szenzorok átlagos eltérése a laboratóriumi méréstől 2,8 térfogatszázalék volt. Kalibráció nélkül ez az érték 7,4 százalék."
+   },
+   {
+    "type": "p",
+    "text": "A legnagyobb hibát a tábla mélyebben fekvő részén tapasztaltuk, ahol eső után napokig pangott a víz."
+   },
+   {
+    "type": "h2",
+    "text": "4. Következtetés"
+   },
+   {
+    "type": "p",
+    "text": "Az olcsó szenzor öntözési jelzésre alkalmas, ha helyben kalibrálják. Tudományos pontosságú vízmérleghez további referencia szükséges."
+   }
+  ],
+  "table": null
+ },
+ "d3_tablazat": {
+  "blocks": [
+   {
+    "type": "h1",
+    "text": "Félévi laborfoglaltság"
+   },
+   {
+    "type": "p",
+    "text": "Az alábbi táblázat a három mérőlabor kihasználtságát mutatja a tavaszi félévben."
+   },
+   {
+    "type": "p",
+    "text": "A hálózati labor alacsony értékét a februári felújítás magyarázza."
+   }
+  ],
+  "table": [
+   [
+    "Labor",
+    "Férőhely",
+    "Csoportok",
+    "Kihasználtság"
+   ],
+   [
+    "Jelfeldolgozás",
+    "16",
+    "7",
+    "87,5%"
+   ],
+   [
+    "Beágyazott rendszerek",
+    "12",
+    "9",
+    "91,7%"
+   ],
+   [
+    "Hálózatok",
+    "20",
+    "4",
+    "62,0%"
+   ],
+   [
+    "Összesen",
+    "48",
+    "20",
+    "79,4%"
+   ]
+  ]
+ },
+ "d4_abra": {
+  "blocks": [
+   {
+    "type": "h1",
+    "text": "Akkumulátorok öregedése"
+   },
+   {
+    "type": "p",
+    "text": "A lítiumionos cellák kapacitása a töltési ciklusok számával csökken. A csökkenés üteme erősen függ a hőmérséklettől."
+   },
+   {
+    "type": "p",
+    "text": "1. ábra. Kapacitásvesztés 25 fokon (kék) és 45 fokon (narancs), 1000 cikluson át."
+   },
+   {
+    "type": "p",
+    "text": "Magasabb hőmérsékleten az elektrolit bomlása gyorsul, ezért a járművek hőkezelő rendszere a cellák élettartamát is meghatározza."
+   },
+   {
+    "type": "p",
+    "text": "A gyorstöltés hatása kisebb, ha a cella előzőleg 20 és 30 fok közé melegedett."
+   }
+  ],
+  "table": null
+ },
+ "d5_ekezet": {
+  "blocks": [
+   {
+    "type": "h1",
+    "text": "Árvíztűrő tükörfúrógép: ékezetpróba"
+   },
+   {
+    "type": "p",
+    "text": "Az őszi esőzések után a völgyben fekvő községek útjai járhatatlanná váltak. A tűzoltók és önkéntesek éjjel-nappal dolgoztak a gátak megerősítésén."
+   },
+   {
+    "type": "p",
+    "text": "Győző bácsi szerint ilyen magas vízállást utoljára ötven éve látott. A szőlősgazdák pincéiből szivattyúzták a vizet, a hűtőházak működését áramszünet bénította meg."
+   },
+   {
+    "type": "p",
+    "text": "ÁRVÍZVÉDELMI KÖZLEMÉNY: a Kőröshegyi út lezárva, a Sűrű-dűlő felől kerülhető. Ügyelet: hétfőtől péntekig, fél nyolctól négyig."
+   },
+   {
+    "type": "p",
+    "text": "Hasonló szavak, eltérő jelentés: kor, kór, kör, kőr; örült és őrült; hát, hat, hát."
+   }
+  ],
+  "table": null
+ },
+ "d6_keplet": {
+  "blocks": [
+   {
+    "type": "h1",
+    "text": "Logisztikus regresszió röviden"
+   },
+   {
+    "type": "p",
+    "text": "A modell a pozitív osztály valószínűségét a szigmoid függvénnyel adja meg:"
+   },
+   {
+    "type": "m",
+    "text": "p(y=1 | x) = 1 / (1 + e^(−(wᵀx + b)))"
+   },
+   {
+    "type": "p",
+    "text": "A tanítás során a negatív log-likelihood értékét minimalizáljuk:"
+   },
+   {
+    "type": "m",
+    "text": "L(w) = −Σᵢ [ yᵢ·log pᵢ + (1 − yᵢ)·log(1 − pᵢ) ] + λ‖w‖²"
+   },
+   {
+    "type": "p",
+    "text": "A gradiens egyszerű alakú:"
+   },
+   {
+    "type": "m",
+    "text": "∂L/∂w = Σᵢ (pᵢ − yᵢ)·xᵢ + 2λw"
+   },
+   {
+    "type": "p",
+    "text": "Itt λ ≥ 0 a regularizáció erőssége, a lépésköz pedig η ≈ 0,01. Ha |∇L| < ε, az iteráció leáll."
+   }
+  ],
+  "table": null
+ },
+ "d7_szkennelt": {
+  "blocks": [
+   {
+    "type": "h1",
+    "text": "Karbantartási jegyzőkönyv (minta)"
+   },
+   {
+    "type": "p",
+    "text": "A 3. számú szellőzőgép éves felülvizsgálata megtörtént. A szíjfeszesség a gyári tartományon belül van, a csapágyak zajszintje nem változott."
+   },
+   {
+    "type": "p",
+    "text": "A szűrőbetétet cseréltük. A nyomáskülönbség csere előtt 240 Pa, csere után 95 Pa volt."
+   },
+   {
+    "type": "p",
+    "text": "Megállapított hiba: a kondenzvíz-elvezető cső részben eldugult. A tisztítás a helyszínen megtörtént, a következő ellenőrzés hat hónap múlva esedékes."
+   },
+   {
+    "type": "p",
+    "text": "Megjegyzés: a vezérlőszekrény kulcsa a portán vehető át."
+   }
+  ],
+  "table": null
+ },
+ "d8_fejlec": {
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Belső szabályzat · SZ-2024/07 · 2. változat"
+   },
+   {
+    "type": "h1",
+    "text": "4. A kutatási adatok megőrzése"
+   },
+   {
+    "type": "p",
+    "text": "A projekt során keletkezett nyers adatokat a lezárástól számított tíz évig kell megőrizni. A feldolgozott adatokra ugyanez a határidő vonatkozik."
+   },
+   {
+    "type": "h2",
+    "text": "4.1. Tárolás"
+   },
+   {
+    "type": "p",
+    "text": "Az adatokat két, fizikailag elkülönített helyen kell tárolni. A hordozható eszközön tárolt példány nem minősül biztonsági másolatnak."
+   },
+   {
+    "type": "h2",
+    "text": "4.2. Hozzáférés"
+   },
+   {
+    "type": "p",
+    "text": "Személyes adatot tartalmazó állományhoz kizárólag a témavezető által kijelölt munkatársak férhetnek hozzá. A hozzáféréseket naplózni kell."
+   },
+   {
+    "type": "h2",
+    "text": "4.3. Törlés"
+   },
+   {
+    "type": "p",
+    "text": "A megőrzési idő lejártakor a törlésről jegyzőkönyv készül, amelyet az intézet titkársága iktat."
+   },
+   {
+    "type": "p",
+    "text": "Szintetikus tesztdokumentum · 3. oldal / 12"
+   }
+  ],
+  "table": null
+ }
+}

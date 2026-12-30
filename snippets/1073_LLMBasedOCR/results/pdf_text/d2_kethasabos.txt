@@ -1,0 +1,25 @@
+Talajnedvesség becslése olcsó szenzorhálózattal
+1. Bevezetés
+Az öntözés időzítése a gazdálkodók egyik
+legnehezebb döntése. A túl korai öntözés vizet
+pazarol, a túl késői terméskiesést okoz.
+Vizsgálatunkban kapacitív szenzorokat
+telepítettünk egy kukoricatábla tizenkét
+pontjára, két mélységben. A mérés
+tízpercenként történt.
+2. Módszer
+A nyers jelet talajmintákkal kalibráltuk. A
+kalibrációt minden talajtípusra külön végeztük
+el, mert az agyagtartalom erősen befolyásolja a
+kapacitást.
+3. Eredmények
+A kalibrált szenzorok átlagos eltérése a
+laboratóriumi méréstől 2,8 térfogatszázalék volt.
+Kalibráció nélkül ez az érték 7,4 százalék.
+A legnagyobb hibát a tábla mélyebben fekvő
+részén tapasztaltuk, ahol eső után napokig
+pangott a víz.
+4. Következtetés
+Az olcsó szenzor öntözési jelzésre alkalmas, ha
+helyben kalibrálják. Tudományos pontosságú
+vízmérleghez további referencia szükséges.
