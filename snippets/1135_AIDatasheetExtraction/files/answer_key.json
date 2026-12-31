@@ -1,0 +1,203 @@
+{
+ "key": {
+  "AS-IMU6": {
+   "f1": [
+    1.71,
+    3.6
+   ],
+   "f2": 1.15,
+   "f3": [
+    2,
+    4,
+    8,
+    16
+   ],
+   "f4": 80,
+   "f5": [
+    125,
+    250,
+    500,
+    1000,
+    2000
+   ],
+   "f6": 4.2,
+   "f7": "NOT STATED",
+   "f8": 1,
+   "f9": 6400,
+   "f10": [
+    -40,
+    105
+   ],
+   "f11": [
+    "SPI",
+    "I2C",
+    "I3C"
+   ],
+   "f12": [
+    2.5,
+    3.0,
+    0.86
+   ],
+   "f13": "NOT STATED",
+   "f14": 6144,
+   "f15": 6400
+  },
+  "BRX-3": {
+   "f1": [
+    2.4,
+    3.6
+   ],
+   "f2": 0.925,
+   "f3": [
+    2,
+    4,
+    8,
+    16
+   ],
+   "f4": "NOT STATED",
+   "f5": [
+    125,
+    250,
+    500,
+    1000,
+    2000
+   ],
+   "f6": 7,
+   "f7": 3,
+   "f8": 3,
+   "f9": 3200,
+   "f10": [
+    -40,
+    85
+   ],
+   "f11": [
+    "SPI",
+    "I2C"
+   ],
+   "f12": [
+    3.0,
+    3.0,
+    0.95
+   ],
+   "f13": 10000,
+   "f14": "NOT STATED",
+   "f15": 1600
+  },
+  "CVD-6X": {
+   "f1": [
+    1.71,
+    3.6
+   ],
+   "f2": 0.9,
+   "f3": [
+    4,
+    8,
+    16,
+    32
+   ],
+   "f4": 75,
+   "f5": [
+    250,
+    500,
+    1000,
+    2000,
+    4000
+   ],
+   "f6": 4,
+   "f7": 3.6,
+   "f8": "NOT STATED",
+   "f9": 8000,
+   "f10": "NOT STATED",
+   "f11": [
+    "SPI",
+    "I2C",
+    "I3C"
+   ],
+   "f12": [
+    2.5,
+    3.0,
+    0.76
+   ],
+   "f13": 20000,
+   "f14": 2048,
+   "f15": 8000
+  },
+  "DX-IMU20": {
+   "f1": [
+    1.62,
+    3.6
+   ],
+   "f2": 1.4,
+   "f3": [
+    2,
+    4,
+    8,
+    16
+   ],
+   "f4": 100,
+   "f5": [
+    125,
+    250,
+    500,
+    1000,
+    2000
+   ],
+   "f6": 6.875,
+   "f7": 2.5,
+   "f8": 1,
+   "f9": 6400,
+   "f10": [
+    -40,
+    85
+   ],
+   "f11": [
+    "SPI",
+    "I2C"
+   ],
+   "f12": "NOT STATED",
+   "f13": "NOT STATED",
+   "f14": 1024,
+   "f15": 6400
+  }
+ },
+ "traps": {
+  "AS-IMU6": {
+   "f2": "mode (front page shows normal-mode current)",
+   "f6": "unit (\u00b0/s \u2192 mdps)",
+   "f7": "missing (temperature drift given instead)",
+   "f10": "footnote + ordering code",
+   "f13": "missing",
+   "f14": "KB \u2192 bytes"
+  },
+  "BRX-3": {
+   "f1": "VDD vs VDDIO",
+   "f2": "unit (\u00b5A \u2192 mA)",
+   "f4": "missing ('low-noise' in features)",
+   "f14": "missing (FIFO mentioned without size)",
+   "f15": "accel vs gyro ODR"
+  },
+  "CVD-6X": {
+   "f2": "footnote only",
+   "f4": "unit (mg \u2192 \u00b5g)",
+   "f7": "unit (\u00b0/s \u2192 \u00b0/h)",
+   "f8": "missing (temperature coefficient given instead)",
+   "f9": "unit (kHz \u2192 Hz)",
+   "f10": "missing (storage temperature given instead)",
+   "f14": "KB \u2192 bytes",
+   "f15": "unit (kHz \u2192 Hz)"
+  },
+  "DX-IMU20": {
+   "f6": "unit (rad/s \u2192 mdps)",
+   "f7": "footnote only",
+   "f12": "missing (only '14-lead LGA')",
+   "f13": "missing",
+   "f14": "KB \u2192 bytes"
+  }
+ },
+ "codes": {
+  "AS-IMU6": "AS-IMU6-I",
+  "BRX-3": "BRX-3",
+  "CVD-6X": "CVD-6X",
+  "DX-IMU20": "DX-IMU20"
+ }
+}

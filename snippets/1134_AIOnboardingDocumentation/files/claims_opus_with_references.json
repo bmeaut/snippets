@@ -1,0 +1,2172 @@
+[
+ {
+  "id": 1,
+  "section": "Introduction",
+  "claim": "The YAML values are those of the parameter file that the launch files load (explore_params.yaml).",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/launch/explore.launch.py:17,19-20,31-35,44",
+  "note": "explore.launch.py loads config/explore_params.yaml by default via params_file.",
+  "citation": "missing"
+ },
+ {
+  "id": 2,
+  "section": "1. What the system does",
+  "claim": "DACE stands for Decentralized Auction-based Coordinated Exploration.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "README.md:1",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 3,
+  "section": "1. What the system does",
+  "claim": "DACE lets a team of ground robots explore an unknown building together without a central coordinator.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "README.md:3-4",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 4,
+  "section": "1. What the system does",
+  "claim": "Each robot builds its own map.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "README.md:4,16; src/diffrobot_decentralized/launch/diffrobot_simulation.launch.py:127-134",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 5,
+  "section": "1. What the system does",
+  "claim": "Each robot scores the frontiers (boundaries between known free and unknown space).",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "README.md:4-5; src/multi_diffrobot_exploration/src/frontier_selection.cpp:350-388",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 6,
+  "section": "1. What the system does",
+  "claim": "Each robot takes part in short auction rounds.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "README.md:5",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 7,
+  "section": "1. What the system does",
+  "claim": "Every robot applies the same rules to the same bids, so all robots reach the same result without an auctioneer.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "README.md:5-7",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 8,
+  "section": "1. What the system does",
+  "claim": "The README says the system was tested in simulation and on two real robots.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "README.md:9",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 9,
+  "section": "1. What the system does",
+  "claim": "Stack: Ubuntu 24.04.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "README.md:32",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 10,
+  "section": "1. What the system does",
+  "claim": "Stack: ROS 2 Kilted with Nav2.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "README.md:33; .devcontainer/Dockerfile:50",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 11,
+  "section": "1. What the system does",
+  "claim": "Stack: Gazebo Ionic.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "README.md:34",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 12,
+  "section": "1. What the system does",
+  "claim": "Stack: Zenoh middleware rmw_zenoh_cpp.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "README.md:35",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 13,
+  "section": "1. What the system does",
+  "claim": "A development container is in .devcontainer.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "README.md:37; .devcontainer/Dockerfile, .devcontainer/devcontainer.json",
+  "note": ".devcontainer/Dockerfile:50 only sets ROS_DISTRO=kilted, but the file itself is the container.",
+  "citation": "ok"
+ },
+ {
+  "id": 14,
+  "section": "2. Packages",
+  "claim": "multi_diffrobot_exploration is a C++ package.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/CMakeLists.txt:1-2,28-46; src/multi_diffrobot_exploration/package.xml:18",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 15,
+  "section": "2. Packages",
+  "claim": "multi_diffrobot_exploration has six nodes: frontier_detection, frontier_selection, frontier_auction, frontier_goal_sender, exploration_boundary_publisher and max_range_scan_filter.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/CMakeLists.txt:28-46,54-62",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 16,
+  "section": "2. Packages",
+  "claim": "The package has header-only logic for round scheduling, claims, the Burgard baseline, simulated message loss and goal-failure strikes in include/.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/auction_rounds.hpp, claim_coordination.hpp, burgard_assignment.hpp, message_loss.hpp, message_loss_ros.hpp, blacklist_strikes.hpp",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 17,
+  "section": "2. Packages",
+  "claim": "Parameters are in config/explore_params.yaml.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml; src/multi_diffrobot_exploration/launch/explore.launch.py:17",
+  "note": "",
+  "citation": "missing"
+ },
+ {
+  "id": 18,
+  "section": "2. Packages",
+  "claim": "The launch file is launch/explore.launch.py.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/launch/explore.launch.py",
+  "note": "Only launch file of the package.",
+  "citation": "missing"
+ },
+ {
+  "id": 19,
+  "section": "2. Packages",
+  "claim": "diffrobot_interfaces defines nine messages.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/diffrobot_interfaces/CMakeLists.txt:14-25",
+  "note": "ExplorationMetrics, FrontierData, AuctionData, AuctionClock, FrontierBid, ActiveFrontier, PeerHeartbeat, BurgardBid, FrontierCosts.",
+  "citation": "ok"
+ },
+ {
+  "id": 20,
+  "section": "2. Packages",
+  "claim": "The messages include FrontierData, AuctionData, FrontierBid, ActiveFrontier, PeerHeartbeat, BurgardBid and FrontierCosts.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/diffrobot_interfaces/CMakeLists.txt:15-23",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 21,
+  "section": "2. Packages",
+  "claim": "diffrobot_description contains the robot model (xacro/URDF) and meshes.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/diffrobot_description/urdf/diffrobot.xacro, turtlebot3_waffle.urdf; src/diffrobot_description/meshes/hokuyo.dae",
+  "note": "Meshes are in meshes/, not urdf/; the urdf/ reference covers only the model.",
+  "citation": "ok"
+ },
+ {
+  "id": 22,
+  "section": "2. Packages",
+  "claim": "diffrobot_decentralized contains the simulation launch files.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/diffrobot_decentralized/launch/",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 23,
+  "section": "2. Packages",
+  "claim": "diffrobot_decentralized contains four Gazebo worlds.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/diffrobot_decentralized/worlds/world3_multi_room_complex.sdf, world4_hospital_ward.sdf, world5_university_floor.sdf, world6_warehouse.sdf",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 24,
+  "section": "2. Packages",
+  "claim": "diffrobot_decentralized contains the Nav2 parameters and the ros_gz_bridge configuration.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/diffrobot_decentralized/config/nav2_params.yaml, ros_gz_bridge_config.yaml",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 25,
+  "section": "2. Packages",
+  "claim": "exploration_eval is a Python package with console scripts sdf_to_gt, check_map_alignment, metrics_logger, run_batch, analyze and gen_world.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/exploration_eval/setup.py:33-42",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 26,
+  "section": "2. Packages",
+  "claim": "exploration_eval holds the experiment files and the world ground truth.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/exploration_eval/experiments/*.yaml; src/exploration_eval/worlds/*/world.yaml, worlds/*/gt/",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 27,
+  "section": "2. Packages",
+  "claim": "slam_toolbox is a modified copy of slam_toolbox (version 2.9.0, LGPL) with decentralized multi-robot mapping.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "README.md:28,104-106; src/slam_toolbox/package.xml:5,11",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 28,
+  "section": "2. Packages",
+  "claim": "Each simulated robot runs decentralized_multirobot_slam_toolbox_node.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/slam_toolbox/launch/online_async_decentralized_multirobot_launch.py:51-65; src/diffrobot_decentralized/launch/diffrobot_simulation.launch.py:127-134",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 29,
+  "section": "2. Packages",
+  "claim": "The robots exchange LocalizedLaserScan messages and /peer_pose.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/slam_toolbox/src/slam_toolbox_decentralized_multirobot.cpp:86-111",
+  "note": "peer_pose_topic default '/peer_pose'.",
+  "citation": "ok"
+ },
+ {
+  "id": 30,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "explore.launch.py starts the four exploration nodes in the robot's namespace (e.g. robot1).",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/launch/explore.launch.py:26-30,37-79",
+  "note": "Line 22 is the tf remapping, the namespace is set per node in 37-79.",
+  "citation": "ok"
+ },
+ {
+  "id": 31,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "A robot's ID is its namespace without the leading '/'.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:154-155; src/diffrobot_interfaces/msg/PeerHeartbeat.msg:6",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 32,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Topic names starting with '/' are shared by all robots.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_selection.cpp:118-123; src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:74-78",
+  "note": "Absolute topic names ignore the node namespace; code comments call them shared topics.",
+  "citation": "missing"
+ },
+ {
+  "id": 33,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Data flow: Nav2 global costmap reaches frontier_detection on global_costmap/costmap (+ _updates).",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_detection.cpp:45,75,79,83; src/multi_diffrobot_exploration/config/explore_params.yaml:6",
+  "note": "",
+  "citation": "missing"
+ },
+ {
+  "id": 34,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Data flow: frontier_detection sends centroids (FrontierData) to frontier_selection.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_detection.cpp:82; src/multi_diffrobot_exploration/src/frontier_selection.cpp:114-116",
+  "note": "",
+  "citation": "missing"
+ },
+ {
+  "id": 35,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Data flow: frontier_selection calls Nav2 compute_path_to_pose with planner \"FrontierScorer\".",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_selection.cpp:127,287",
+  "note": "",
+  "citation": "missing"
+ },
+ {
+  "id": 36,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Data flow: frontier_selection sends auction_data (AuctionData) to frontier_auction.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_selection.cpp:117; src/multi_diffrobot_exploration/src/frontier_auction.cpp:131-132",
+  "note": "",
+  "citation": "missing"
+ },
+ {
+  "id": 37,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Data flow: frontier_auction publishes and subscribes /frontier_bids (FrontierBid) and /peer_heartbeat (PeerHeartbeat).",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:134-136,162-164",
+  "note": "",
+  "citation": "missing"
+ },
+ {
+  "id": 38,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Data flow: frontier_auction sends best_frontier (PoseStamped) to frontier_goal_sender.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:133; src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:71-73",
+  "note": "",
+  "citation": "missing"
+ },
+ {
+  "id": 39,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Data flow: frontier_goal_sender sends goals to Nav2 navigate_to_pose.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:69-70",
+  "note": "",
+  "citation": "missing"
+ },
+ {
+  "id": 40,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Data flow: frontier_goal_sender publishes /active_frontier (ActiveFrontier) to detection, selection and auction.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:78-79; src/multi_diffrobot_exploration/src/frontier_detection.cpp:139-144; src/multi_diffrobot_exploration/src/frontier_selection.cpp:121-126; src/multi_diffrobot_exploration/src/frontier_auction.cpp:145-146",
+  "note": "Shared /active_frontier only with multi_robot_aware true (YAML); otherwise namespaced active_frontier.",
+  "citation": "missing"
+ },
+ {
+  "id": 41,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Data flow: frontier_goal_sender publishes frontier_blacklist (PolygonStamped) to frontier_auction.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:83; src/multi_diffrobot_exploration/src/frontier_auction.cpp:137-138",
+  "note": "",
+  "citation": "missing"
+ },
+ {
+  "id": 42,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "frontier_detection reads the global costmap and its _updates topic.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_detection.cpp:75-83",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 43,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "frontier_detection reads /active_frontier.",
+  "type": "name",
+  "verdict": "PARTLY",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_detection.cpp:136-144",
+  "note": "Only when multi_robot_aware is true; otherwise it subscribes to the namespaced active_frontier (own claim only). It also optionally reads /exploration_boundary.",
+  "citation": "ok"
+ },
+ {
+  "id": 44,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "frontier_detection publishes centroids.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_detection.cpp:82",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 45,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "If no full costmap arrives within costmap_request_delay (3.0 s), frontier_detection requests one from Nav2's get_costmap service.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_detection.cpp:88-107,265-317",
+  "note": "Retries every costmap_request_delay until a costmap is in the buffer; service global_costmap/get_costmap.",
+  "citation": "ok"
+ },
+ {
+  "id": 46,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Each cycle, frontier_detection finds frontier cells, clusters them and drops clusters below min_frontier_size.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_detection.cpp:366-465,467-678",
+  "note": "In global mode only the dirty region is rescanned and clustering runs only when cells changed (393-458).",
+  "citation": "ok"
+ },
+ {
+  "id": 47,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "frontier_detection drops centroids near lethal cells.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_detection.cpp:775-780",
+  "note": "Radius robot_clearance_radius.",
+  "citation": "ok"
+ },
+ {
+  "id": 48,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "frontier_detection drops centroids with low information gain.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_detection.cpp:783-796",
+  "note": "Threshold min_info_gain_cells.",
+  "citation": "ok"
+ },
+ {
+  "id": 49,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Information gain is the count of unknown cells that rays from the centroid reach.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_detection.cpp:916-957",
+  "note": "Rays limited by info_gain_ray_range, lethal cells and max_free_lead_cells.",
+  "citation": "ok"
+ },
+ {
+  "id": 50,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Only frontiers confirmed over several cycles are published.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_detection.cpp:834-914,959-986",
+  "note": "Confirmed after min_observations_to_confirm (2) observations.",
+  "citation": "ok"
+ },
+ {
+  "id": 51,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "frontier_detection starts in local mode, scanning a window around the robot.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_detection.cpp:395-420,1151",
+  "note": "Square window of side local_processing_range.",
+  "citation": "ok"
+ },
+ {
+  "id": 52,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "It switches to a global scan when no unclaimed frontier is left in the local window.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_detection.cpp:1039-1049,1069-1078",
+  "note": "'Available' also excludes frontiers deep in a yielded claim's area.",
+  "citation": "ok"
+ },
+ {
+  "id": 53,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "It switches back to local mode when an available frontier is within half of local_processing_range.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_detection.cpp:1051-1066",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 54,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "frontier_selection reads centroids, the costmap, and /active_frontier when coordinating.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_selection.cpp:106-126",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 55,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "For centroids closer than compute_path_range, frontier_selection asks Nav2 for a path with planner FrontierScorer.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_selection.cpp:255-268,280-308; src/diffrobot_decentralized/config/nav2_params.yaml:335,354",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 56,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Farther centroids and failed path requests get correction_factor x straight-line distance.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_selection.cpp:258-265,296-335",
+  "note": "Also used when the action server is down 3 times (234-251).",
+  "citation": "ok"
+ },
+ {
+  "id": 57,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Score = utility^info_gain_weight x exp(-distance_weight x cost) x 1e6.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_selection.cpp:387",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 58,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Utility is information gain in m^2.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_selection.cpp:451-457",
+  "note": "info_gain cells x resolution^2.",
+  "citation": "ok"
+ },
+ {
+  "id": 59,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Frontiers in a yielded claim's area get claim_penalty_m x weight added to the cost.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_selection.cpp:371-383",
+  "note": "Not in Burgard modes.",
+  "citation": "ok"
+ },
+ {
+  "id": 60,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "The robot's own target score is multiplied by hysteresis_factor.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_selection.cpp:396-409",
+  "note": "Not in Burgard modes.",
+  "citation": "ok"
+ },
+ {
+  "id": 61,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "frontier_selection publishes the sorted frontiers and scores on auction_data.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_selection.cpp:411-429,472-481",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 62,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "In Burgard modes frontier_selection also publishes frontier_costs.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_selection.cpp:98-102,435-450",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 63,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "frontier_auction uses /frontier_bids, /peer_heartbeat, /active_frontier, frontier_blacklist and the costmap.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:131-164",
+  "note": "It also subscribes auction_data and the costmap _updates topic.",
+  "citation": "ok"
+ },
+ {
+  "id": 64,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "frontier_auction publishes best_frontier.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:133",
+  "note": "Also publishes local_blacklist markers.",
+  "citation": "ok"
+ },
+ {
+  "id": 65,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Burgard modes add frontier_costs and /burgard_bids to frontier_auction.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:190-197",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 66,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "frontier_goal_sender sends each best_frontier to Nav2 navigate_to_pose.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:69-73,183-218",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 67,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "frontier_goal_sender skips duplicate and blacklisted goals.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:128-138,461-471,558-569",
+  "note": "Duplicate = within 0.1 m of the current goal.",
+  "citation": "ok"
+ },
+ {
+  "id": 68,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Once Nav2 accepts a goal, frontier_goal_sender claims the target on /active_frontier every active_frontier_broadcast_period.",
+  "type": "behaviour",
+  "verdict": "PARTLY",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:78-80,154,333-337,356-370",
+  "note": "It publishes the claim immediately on acceptance, but the periodic tick republishes active_frontier_, which is set when the goal is sent (line 154), i.e. possibly before acceptance. Topic is namespaced active_frontier when multi_robot_aware is false.",
+  "citation": "ok"
+ },
+ {
+  "id": 69,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "An empty frame ID releases the claim.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:339-354,392; src/multi_diffrobot_exploration/include/claim_coordination.hpp:409-416",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 70,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Aborted goals go on frontier_blacklist.",
+  "type": "behaviour",
+  "verdict": "PARTLY",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:394-438",
+  "note": "Aborts with error_code 0 are treated as preemption and not blacklisted (400-403); TF-error aborts are blacklisted only after max_consecutive_tf_failures in a row (408-415).",
+  "citation": "ok"
+ },
+ {
+  "id": 71,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "An empty-frame best_frontier ends exploration.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:193-206",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 72,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "At the end of exploration the goal sender releases its claim.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:201-202",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 73,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "At the end, if return_to_init is set, the goal sender drives home.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:208-213,224-244",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 74,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "max_range_scan_filter turns scan into scan_filtered by capping beams with no return.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/max_range_scan_filter.cpp:12-14,33-47",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 75,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "The simulation sets the scan filter cap to 3.0 m.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/diffrobot_decentralized/launch/multi_diffrobot_simulation.launch.py:100-112",
+  "note": "clear_range_cap 3.0 (code default 6.0).",
+  "citation": "ok"
+ },
+ {
+  "id": 76,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "The global costmap uses scan_filtered only to clear cells.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/diffrobot_decentralized/config/nav2_params.yaml:252,269-273",
+  "note": "clearing: true, marking: false.",
+  "citation": "ok"
+ },
+ {
+  "id": 77,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "exploration_boundary_publisher publishes a rectangle on /exploration_boundary, from parameters or two RViz clicks.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/exploration_boundary_publisher.cpp:13-61,65-90",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 78,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "Detection uses /exploration_boundary only when use_bounding_rectangle is true.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_detection.cpp:113-124",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 79,
+  "section": "3. Nodes, topics and data flow",
+  "claim": "No launch file starts exploration_boundary_publisher.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/CMakeLists.txt:42-43,59",
+  "note": "Not referenced in any *.py launch file.",
+  "citation": "missing"
+ },
+ {
+  "id": 80,
+  "section": "4.1 Rounds without a clock node",
+  "claim": "Each robot computes the round from the shared clock as round = floor(t / round_period).",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/auction_rounds.hpp:6-10,59-65",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 81,
+  "section": "4.1 Rounds without a clock node",
+  "claim": "Bidding happens in the first bid_window seconds of a round.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/auction_rounds.hpp:12-14,66",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 82,
+  "section": "4.1 Rounds without a clock node",
+  "claim": "Evaluation is due at bid_window + round_guard.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/auction_rounds.hpp:67,242-248",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 83,
+  "section": "4.1 Rounds without a clock node",
+  "claim": "The scheduler tick and the heartbeats run on the node clock, which is sim time in simulation.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:165-172; src/multi_diffrobot_exploration/config/explore_params.yaml:5",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 84,
+  "section": "4.1 Rounds without a clock node",
+  "claim": "The node refuses to start unless bid_window + round_guard < round_period.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:122-127",
+  "note": "Also requires round_period > 0, bid_window > 0 and round_guard >= 0.",
+  "citation": "ok"
+ },
+ {
+  "id": 85,
+  "section": "4.2 One round, step by step",
+  "claim": "At a new round the robot drops old bids.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:345-357",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 86,
+  "section": "4.2 One round, step by step",
+  "claim": "After empty_rounds_to_finish rounds without frontiers, the robot finishes.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:359-374",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 87,
+  "section": "4.2 One round, step by step",
+  "claim": "If the robot participates, its from_round has come and the bid window is open, it bids.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/auction_rounds.hpp:221-228",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 88,
+  "section": "4.2 One round, step by step",
+  "claim": "If the robot missed the bid window, it abstains.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/auction_rounds.hpp:229-232",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 89,
+  "section": "4.2 One round, step by step",
+  "claim": "The robot bids on its best frontier that is not on the global blacklist, the local blacklist or the deferred list.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:258-277,464",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 90,
+  "section": "4.2 One round, step by step",
+  "claim": "The robot publishes a FrontierBid with robot ID, centroid, score, round ID and position on /frontier_bids.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:453-487; src/diffrobot_interfaces/msg/FrontierBid.msg:1-5",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 91,
+  "section": "4.2 One round, step by step",
+  "claim": "The bid is republished every 200 ms.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:152,488-504",
+  "note": "Republished for the rest of the round while active.",
+  "citation": "ok"
+ },
+ {
+  "id": 92,
+  "section": "4.2 One round, step by step",
+  "claim": "With nothing to bid on, the robot abstains and announces this in its heartbeat (abstain_round), so peers stop waiting for it.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:381-406; src/multi_diffrobot_exploration/include/auction_rounds.hpp:133-148",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 93,
+  "section": "4.2 One round, step by step",
+  "claim": "The round closes early when every expected bidder has bid or abstained, otherwise at the deadline.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/auction_rounds.hpp:235-249",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 94,
+  "section": "4.2 One round, step by step",
+  "claim": "Evaluation is skipped until bids have been missing missed_rounds_threshold times; after that the robot evaluates with partial bids.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:529-544",
+  "note": "Counter counts consecutive rounds with missing bids (reset on a complete round).",
+  "citation": "ok"
+ },
+ {
+  "id": 95,
+  "section": "4.2 One round, step by step",
+  "claim": "Bids whose centroids are within same_centroid_checking_tolerance cells in x and y form one group.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:568-591,780-788",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 96,
+  "section": "4.2 One round, step by step",
+  "claim": "The highest score wins a group.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:790-805",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 97,
+  "section": "4.2 One round, step by step",
+  "claim": "On a tie, the higher robot_id wins.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:806-809",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 98,
+  "section": "4.2 One round, step by step",
+  "claim": "A robot that bid alone wins automatically.",
+  "type": "behaviour",
+  "verdict": "PARTLY",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:630-643",
+  "note": "The rule applies to a group of size 1 (only bid on that frontier; others may bid elsewhere in the round), and even then proximity suppression (634-639) and claim deferral (640) can stop it.",
+  "citation": "ok"
+ },
+ {
+  "id": 99,
+  "section": "4.2 One round, step by step",
+  "claim": "Losers blacklist the winner's frontier locally.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:844-855",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 100,
+  "section": "4.2 One round, step by step",
+  "claim": "Winners of other groups are blacklisted too.",
+  "type": "behaviour",
+  "verdict": "PARTLY",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:603-629",
+  "note": "Only if that winner is not suppressed by proximity (618-627); otherwise the frontier is left open.",
+  "citation": "ok"
+ },
+ {
+  "id": 101,
+  "section": "4.2 One round, step by step",
+  "claim": "Proximity suppression: a winner stays put if another robot is clearly closer: within robot_proximity_tolerance, closer by proximity_closer_ratio / proximity_min_gap, and with line of sight on the costmap.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:654-778",
+  "note": "Other robot must be a bidder outside the winner's group; its position comes from its bid.",
+  "citation": "ok"
+ },
+ {
+  "id": 102,
+  "section": "4.2 One round, step by step",
+  "claim": "The proximity check is skipped after max_consecutive_suppressions rounds in a row.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:658-666",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 103,
+  "section": "4.2 One round, step by step",
+  "claim": "Claim deferral: a winner sits out if its frontier lies within claim_conflict_radius (geodesic) of another winner with priority.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:1043-1083",
+  "note": "Falls back to Euclidean distance when the start is not known free space (src/multi_diffrobot_exploration/include/claim_coordination.hpp:185-188).",
+  "citation": "ok"
+ },
+ {
+  "id": 104,
+  "section": "4.2 One round, step by step",
+  "claim": "Deferral priority goes first to a robot continuing its target, then to the higher score, then to the higher robot_id.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:1013-1033",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 105,
+  "section": "4.2 One round, step by step",
+  "claim": "The deferred frontier is skipped for deferral_hold_sec.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:1076,1087-1104",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 106,
+  "section": "4.2 One round, step by step",
+  "claim": "Deferral has a safety valve after max_consecutive_deferrals.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:1059-1074",
+  "note": "Only deferrals to a winner without a claim count.",
+  "citation": "ok"
+ },
+ {
+  "id": 107,
+  "section": "4.2 One round, step by step",
+  "claim": "The winner publishes best_frontier, and its goal sender claims it.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:279-284; src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:333-337",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 108,
+  "section": "4.3 Claims",
+  "claim": "Every node tracks all claims.",
+  "type": "behaviour",
+  "verdict": "PARTLY",
+  "evidence": "src/multi_diffrobot_exploration/include/claim_coordination.hpp:4,388-394; src/multi_diffrobot_exploration/src/frontier_detection.cpp:173,992; src/multi_diffrobot_exploration/src/frontier_selection.cpp:85-88,490; src/multi_diffrobot_exploration/src/frontier_auction.cpp:156-159,1228",
+  "note": "Only frontier_detection, frontier_selection and frontier_auction track claims; frontier_goal_sender and the helper nodes do not. With multi_robot_aware false they see only their own claim.",
+  "citation": "ok"
+ },
+ {
+  "id": 109,
+  "section": "4.3 Claims",
+  "claim": "A claim expires after claim_timeout without a refresh.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/claim_coordination.hpp:442-451",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 110,
+  "section": "4.3 Claims",
+  "claim": "A released claim lingers for claim_linger_sec.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/claim_coordination.hpp:409-416,448",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 111,
+  "section": "4.3 Claims",
+  "claim": "Each claim covers a region grown through free cells.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/claim_coordination.hpp:10-14,182-200",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 112,
+  "section": "4.3 Claims",
+  "claim": "The claim region also grows through unknown cells at claim_unknown_cost.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/claim_coordination.hpp:164-169",
+  "note": "0 = unknown blocks; YAML 2.0.",
+  "citation": "ok"
+ },
+ {
+  "id": 113,
+  "section": "4.3 Claims",
+  "claim": "The claim region stops at doorways.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/claim_coordination.hpp:12,160-162; src/multi_diffrobot_exploration/config/explore_params.yaml:17-18",
+  "note": "When claim_stop_at_doorways is true (YAML true).",
+  "citation": "ok"
+ },
+ {
+  "id": 114,
+  "section": "4.3 Claims",
+  "claim": "When two claims are in the same area, the older one keeps it.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/claim_coordination.hpp:16-19,470-479,561-575",
+  "note": "Seniority may be inherited.",
+  "citation": "ok"
+ },
+ {
+  "id": 115,
+  "section": "4.3 Claims",
+  "claim": "If two claims were made within claim_priority_epsilon of each other, the higher robot_id keeps the area.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/claim_coordination.hpp:477-478",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 116,
+  "section": "4.3 Claims",
+  "claim": "The other robot applies the penalty, which is 1 inside claim_inner_radius and fades to 0 at claim_outer_radius.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/claim_coordination.hpp:172-180,568-575",
+  "note": "Linear fade.",
+  "citation": "ok"
+ },
+ {
+  "id": 117,
+  "section": "4.3 Claims",
+  "claim": "In the auction node, other robots' claims become local blacklist entries.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:1222-1277",
+  "note": "Not in Burgard modes (1229-1237).",
+  "citation": "ok"
+ },
+ {
+  "id": 118,
+  "section": "4.3 Claims",
+  "claim": "A local blacklist entry expires after 3 x active_frontier_broadcast_period without a refresh, or after auction_blacklist_timeout.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:1193-1208",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 119,
+  "section": "4.4 Joining, leaving and failing",
+  "claim": "A robot becomes ready when its first auction_data arrives.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:225-236",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 120,
+  "section": "4.4 Joining, leaving and failing",
+  "claim": "Once expected_robots robots are ready, or startup_grace_sec has passed, it sets from_round = current + 1 + join_delay_rounds.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/auction_rounds.hpp:191-201",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 121,
+  "section": "4.4 Joining, leaving and failing",
+  "claim": "The robot announces from_round in its heartbeat.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:300-305,408-419",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 122,
+  "section": "4.4 Joining, leaving and failing",
+  "claim": "Peers expect its bids only from that round on.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/auction_rounds.hpp:156-166; src/diffrobot_interfaces/msg/PeerHeartbeat.msg:8-9",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 123,
+  "section": "4.4 Joining, leaving and failing",
+  "claim": "With no frontiers left, the auction publishes an empty best_frontier.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:360-368",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 124,
+  "section": "4.4 Joining, leaving and failing",
+  "claim": "It immediately sends a heartbeat with participating = false.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:369-371; src/multi_diffrobot_exploration/include/auction_rounds.hpp:112-124",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 125,
+  "section": "4.4 Joining, leaving and failing",
+  "claim": "The goal sender then releases the claim and returns home.",
+  "type": "behaviour",
+  "verdict": "PARTLY",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:193-214",
+  "note": "It returns home only if return_to_init is true (YAML true, code default false).",
+  "citation": "ok"
+ },
+ {
+  "id": 126,
+  "section": "4.4 Joining, leaving and failing",
+  "claim": "Peers drop a robot whose heartbeat has been silent for heartbeat_timeout.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/auction_rounds.hpp:183-189; src/multi_diffrobot_exploration/src/frontier_auction.cpp:296-299",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 127,
+  "section": "4.4 Joining, leaving and failing",
+  "claim": "A failed robot's claims expire after claim_timeout.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/claim_coordination.hpp:444-451",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 128,
+  "section": "4.5 Alternative methods",
+  "claim": "coordination_method burgard or burgard_ig keeps the rounds and heartbeats but replaces bidding with a greedy assignment every robot computes from all BurgardBids.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:174-203,869-1008; src/multi_diffrobot_exploration/include/burgard_assignment.hpp:1-43",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 129,
+  "section": "4.5 Alternative methods",
+  "claim": "Both Burgard modes need multi_robot_aware: true.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:185",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 130,
+  "section": "4.5 Alternative methods",
+  "claim": "With multi_robot_aware: false, each robot just sends its own best frontier.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:238-256",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 131,
+  "section": "4.5 Alternative methods",
+  "claim": "With multi_robot_aware: false, the robot's claims stay in its namespace.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:74-79",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 132,
+  "section": "5. Key parameters",
+  "claim": "Tolerances in cells are multiplied by map_resolution (0.05).",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:668,785-786; src/multi_diffrobot_exploration/config/explore_params.yaml:3",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 133,
+  "section": "5. Key parameters",
+  "claim": "multi_robot_aware YAML value is true.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:4",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 134,
+  "section": "5. Key parameters",
+  "claim": "multi_robot_aware code default is false.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:41 (also src/multi_diffrobot_exploration/src/frontier_detection.cpp:139, src/multi_diffrobot_exploration/src/frontier_selection.cpp:121, src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:32)",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 135,
+  "section": "5. Key parameters",
+  "claim": "coordination_method YAML value is \"claims\" (options claims/burgard/burgard_ig), same as code default.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:24; src/multi_diffrobot_exploration/src/frontier_auction.cpp:176,182",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 136,
+  "section": "5. Key parameters",
+  "claim": "same_centroid_checking_tolerance YAML value is 15.0 cells.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:7",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 137,
+  "section": "5. Key parameters",
+  "claim": "same_centroid_checking_tolerance code default is 30.0.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:46; src/multi_diffrobot_exploration/src/frontier_selection.cpp:48",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 138,
+  "section": "5. Key parameters",
+  "claim": "active_frontier_broadcast_period YAML value is 1.0 s, same as code default.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:8; src/multi_diffrobot_exploration/src/frontier_auction.cpp:62; src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:40",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 139,
+  "section": "5. Key parameters",
+  "claim": "claim_timeout / claim_linger_sec YAML values are 3.0 / 3.0 s, same as code defaults.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:11,19; src/multi_diffrobot_exploration/src/frontier_auction.cpp:80,86",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 140,
+  "section": "5. Key parameters",
+  "claim": "claim_inner_radius / claim_outer_radius YAML values are 2.0 / 5.0 m, same as code defaults.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:14-15; src/multi_diffrobot_exploration/src/frontier_selection.cpp:61-62",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 141,
+  "section": "5. Key parameters",
+  "claim": "claim_unknown_cost YAML value is 2.0.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:22",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 142,
+  "section": "5. Key parameters",
+  "claim": "claim_unknown_cost code default is 0.0.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_selection.cpp:69 (also src/multi_diffrobot_exploration/src/frontier_detection.cpp:160, src/multi_diffrobot_exploration/src/frontier_auction.cpp:87)",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 143,
+  "section": "5. Key parameters",
+  "claim": "local_processing_range (detection) YAML value is 7.5 m.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:35",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 144,
+  "section": "5. Key parameters",
+  "claim": "local_processing_range code default is 20.0.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_detection.cpp:47",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 145,
+  "section": "5. Key parameters",
+  "claim": "min_info_gain_cells (detection) YAML value is 40.0, same as code default.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:51; src/multi_diffrobot_exploration/src/frontier_detection.cpp:196",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 146,
+  "section": "5. Key parameters",
+  "claim": "compute_path_range (selection) YAML value is 5.0 m.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:56",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 147,
+  "section": "5. Key parameters",
+  "claim": "compute_path_range code default is 15.0.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_selection.cpp:42",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 148,
+  "section": "5. Key parameters",
+  "claim": "distance_weight (selection) YAML value is 1.0.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:59",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 149,
+  "section": "5. Key parameters",
+  "claim": "distance_weight code default is 2.5.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_selection.cpp:39",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 150,
+  "section": "5. Key parameters",
+  "claim": "hysteresis_factor (selection) YAML value is 1.5.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:60",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 151,
+  "section": "5. Key parameters",
+  "claim": "hysteresis_factor code default is 1.2.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_selection.cpp:51",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 152,
+  "section": "5. Key parameters",
+  "claim": "claim_penalty_m (selection) YAML value is 4.0 m, same as code default.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:61; src/multi_diffrobot_exploration/src/frontier_selection.cpp:57",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 153,
+  "section": "5. Key parameters",
+  "claim": "round_period / bid_window / round_guard YAML values are 2.0 / 0.8 / 0.2 s, same as code defaults.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:78-80; src/multi_diffrobot_exploration/src/frontier_auction.cpp:102-104",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 154,
+  "section": "5. Key parameters",
+  "claim": "heartbeat_period / heartbeat_timeout YAML values are 0.5 / 3.0 s, same as code defaults.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:82-83; src/multi_diffrobot_exploration/src/frontier_auction.cpp:106-107",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 155,
+  "section": "5. Key parameters",
+  "claim": "expected_robots / startup_grace_sec YAML values are 0 / 10.0 s, same as code defaults.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:84-85; src/multi_diffrobot_exploration/src/frontier_auction.cpp:108-109",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 156,
+  "section": "5. Key parameters",
+  "claim": "missed_rounds_threshold YAML value is 2, same as code default.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:65; src/multi_diffrobot_exploration/src/frontier_auction.cpp:43",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 157,
+  "section": "5. Key parameters",
+  "claim": "empty_rounds_to_finish YAML value is 2, same as code default.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:86; src/multi_diffrobot_exploration/src/frontier_auction.cpp:110",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 158,
+  "section": "5. Key parameters",
+  "claim": "robot_proximity_tolerance YAML value is 30.0 cells.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:68",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 159,
+  "section": "5. Key parameters",
+  "claim": "robot_proximity_tolerance code default is 20.0.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:48",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 160,
+  "section": "5. Key parameters",
+  "claim": "los_blocking_threshold YAML value is 99.0.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:69",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 161,
+  "section": "5. Key parameters",
+  "claim": "los_blocking_threshold code default is 75.0.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:50",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 162,
+  "section": "5. Key parameters",
+  "claim": "blacklist_timeout_sec (goal sender) YAML value is 30.0 s.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:96",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 163,
+  "section": "5. Key parameters",
+  "claim": "blacklist_timeout_sec code default is 15.0.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:33",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 164,
+  "section": "5. Key parameters",
+  "claim": "return_to_init (goal sender) YAML value is true.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:97",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 165,
+  "section": "5. Key parameters",
+  "claim": "return_to_init code default is false.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:34",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 166,
+  "section": "5. Key parameters",
+  "claim": "msg_drop_prob and disconnect_* (simulated message loss) are off in the YAML.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/config/explore_params.yaml:25-29; src/multi_diffrobot_exploration/include/message_loss_ros.hpp:18-22",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 167,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "./setup.sh runs rosdep install.",
+  "type": "procedure",
+  "verdict": "CORRECT",
+  "evidence": "setup.sh:4-6; README.md:42",
+  "note": "Also runs apt-get update and rosdep update.",
+  "citation": "ok"
+ },
+ {
+  "id": 168,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "./build.sh runs colcon build with Debug build type, --merge-install and --symlink-install.",
+  "type": "procedure",
+  "verdict": "CORRECT",
+  "evidence": "build.sh:5-8",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 169,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "After building: source install/setup.bash and export RMW_IMPLEMENTATION=rmw_zenoh_cpp.",
+  "type": "procedure",
+  "verdict": "CORRECT",
+  "evidence": "README.md:44-45",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 170,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "./test.sh runs colcon test.",
+  "type": "procedure",
+  "verdict": "CORRECT",
+  "evidence": "test.sh:4-6",
+  "note": "colcon test --merge-install, then colcon test-result --verbose.",
+  "citation": "ok"
+ },
+ {
+  "id": 171,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "The C++ tests cover burgard_assignment, message_loss and blacklist_strikes.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/CMakeLists.txt:64-72",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 172,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "Simulation, one terminal per line: rmw_zenohd router, multi_diffrobot_simulation.launch.py, explore.launch.py namespace:=robot1, explore.launch.py namespace:=robot2.",
+  "type": "procedure",
+  "verdict": "CORRECT",
+  "evidence": "README.md:50-58",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 173,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "By default the simulation loads world3.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/diffrobot_decentralized/launch/multi_diffrobot_simulation.launch.py:146-150",
+  "note": "world3_multi_room_complex.sdf.",
+  "citation": "ok"
+ },
+ {
+  "id": 174,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "By default robot1 starts at (-2.25, 0) and robot2 at (-2.25, 1).",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/diffrobot_decentralized/launch/multi_diffrobot_simulation.launch.py:185-186",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 175,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "Per robot the simulation starts the spawn and the bridge.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/diffrobot_decentralized/launch/diffrobot_simulation.launch.py:161-173,210; src/diffrobot_decentralized/launch/spawn.launch.py:49-84",
+  "note": "Cited lines 113-143 of diffrobot_simulation.launch.py do not contain the spawn include; the bridge is in spawn.launch.py.",
+  "citation": "wrong"
+ },
+ {
+  "id": 176,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "Per robot the simulation starts robot_state_publisher, SLAM and Nav2.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/diffrobot_decentralized/launch/diffrobot_simulation.launch.py:113-143,214-216",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 177,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "Per robot the simulation starts a static global_odom -> odom transform from the start pose.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/diffrobot_decentralized/launch/multi_diffrobot_simulation.launch.py:81-98",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 178,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "Useful simulation arguments: robots:=, world:=, headless:=True use_rviz:=False.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "README.md:62-79; src/diffrobot_decentralized/launch/multi_diffrobot_simulation.launch.py:146-213",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 179,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "params_file:= selects the exploration parameter file.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/launch/explore.launch.py:31-35; README.md:77-79",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 180,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "Ground truth comes from sdf_to_gt.",
+  "type": "procedure",
+  "verdict": "CORRECT",
+  "evidence": "src/exploration_eval/README.md:6-38",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 181,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "gen_world generates whole worlds.",
+  "type": "procedure",
+  "verdict": "CORRECT",
+  "evidence": "src/exploration_eval/README.md:40-62",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 182,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "Usage: ros2 run exploration_eval run_batch <name|file> [--dry-run].",
+  "type": "procedure",
+  "verdict": "CORRECT",
+  "evidence": "src/exploration_eval/exploration_eval/run_batch.py:3; src/exploration_eval/README.md:129",
+  "note": "The cited README lines 134-158 and world3_cmp_r3.yaml do not show the command syntax.",
+  "citation": "wrong"
+ },
+ {
+  "id": 183,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "run_batch runs one simulation per combination of world, robot count, seed and method.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/exploration_eval/README.md:134-135; src/exploration_eval/experiments/world3_cmp_r3.yaml:2-9",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 184,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "Methods can override parameters.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/exploration_eval/README.md:155-158; src/exploration_eval/experiments/world3_cmp_r3.yaml:8-9",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 185,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "Each run gets a fresh Zenoh router.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/exploration_eval/exploration_eval/run_batch.py:14-18,92",
+  "note": "Default (router: restart); with router: external an existing router is used.",
+  "citation": "ok"
+ },
+ {
+  "id": 186,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "Each run starts the headless simulation.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/exploration_eval/exploration_eval/run_batch.py:105-106",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 187,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "Each run starts the metrics logger.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/exploration_eval/exploration_eval/run_batch.py:107-108",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 188,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "All robots' exploration is started together.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/exploration_eval/exploration_eval/run_batch.py:5-6; src/exploration_eval/README.md:140",
+  "note": "Cited lines 14-18,103-114 only show the explore command, not the simultaneous start.",
+  "citation": "wrong"
+ },
+ {
+  "id": 189,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "A run ends when all robots are finished and home, or on a timeout or failure.",
+  "type": "behaviour",
+  "verdict": "PARTLY",
+  "evidence": "src/exploration_eval/exploration_eval/run_batch.py:475-500; src/exploration_eval/README.md:141-142",
+  "note": "Also ends home_cap_s after all robots finished without being home (finished_no_home) and on a frozen clock (stalled). Cited lines do not describe the end condition.",
+  "citation": "wrong"
+ },
+ {
+  "id": 190,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "Results go to ~/exploration_runs.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/exploration_eval/exploration_eval/run_batch.py:74",
+  "note": "Default out_root; a batch subfolder is used.",
+  "citation": "ok"
+ },
+ {
+  "id": 191,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "A method can inject a robot crash with failure: {robot, after_s}.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/exploration_eval/exploration_eval/run_batch.py:20-31,600-613",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 192,
+  "section": "6. Build, simulate, evaluate",
+  "claim": "ros2 run exploration_eval analyze <batch folder(s)> writes its report to <first batch>/analysis/.",
+  "type": "procedure",
+  "verdict": "CORRECT",
+  "evidence": "src/exploration_eval/README.md:162-167,180",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 193,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "Many code defaults differ from the YAML.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "See section 5 rows, e.g. src/multi_diffrobot_exploration/src/frontier_auction.cpp:41,46,48,50; src/multi_diffrobot_exploration/src/frontier_selection.cpp:39,42,51",
+  "note": "",
+  "citation": "missing"
+ },
+ {
+  "id": 194,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "A node started without the YAML runs uncoordinated.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:41",
+  "note": "multi_robot_aware defaults to false.",
+  "citation": "ok"
+ },
+ {
+  "id": 195,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "Start poses must be the real start positions.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "README.md:72-73",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 196,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "Robot names must match namespace:=.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "README.md:62-64",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 197,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "diffrobot_simulation.launch.py builds an exploration include but never adds it.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/diffrobot_decentralized/launch/diffrobot_simulation.launch.py:186-217",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 198,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "Rounds line up only if the clocks do.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:427-428; src/multi_diffrobot_exploration/include/auction_rounds.hpp:6-7",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 199,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "The auction warns when a peer's clock offset exceeds round_guard.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:427-435",
+  "note": "Offset includes message latency.",
+  "citation": "ok"
+ },
+ {
+  "id": 200,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "Some timers run on wall time while rounds run on sim time.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_detection.cpp:84-86; src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:80,85; src/multi_diffrobot_exploration/src/frontier_auction.cpp:140,152,165-172",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 201,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "map and base_footprint frames are hard-coded.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_selection.cpp:163; src/multi_diffrobot_exploration/src/frontier_detection.cpp:383; src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:97",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 202,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "Robot IDs are compared as strings in tie breaks.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_auction.cpp:808; src/multi_diffrobot_exploration/include/claim_coordination.hpp:478",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 203,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "Nav2 does not always send the full global costmap.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/diffrobot_decentralized/config/nav2_params.yaml:286; src/multi_diffrobot_exploration/src/frontier_detection.cpp:88-92",
+  "note": "always_send_full_costmap: false.",
+  "citation": "ok"
+ },
+ {
+  "id": 204,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "This is why detection has a costmap fallback.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_detection.cpp:88-107",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 205,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "Selection skips new centroids while earlier path requests are still running.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_selection.cpp:192-196",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 206,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "The goal sender's blacklist check uses a hard-coded 5-cell tolerance.",
+  "type": "number",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/src/frontier_goal_sender.cpp:461-468",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 207,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "AuctionClock.msg remains.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/diffrobot_interfaces/CMakeLists.txt:18; src/diffrobot_interfaces/msg/AuctionClock.msg",
+  "note": "Cited lines (multi_diffrobot_exploration/CMakeLists.txt:39-40, PeerHeartbeat.msg:1-3) do not show the message is still generated.",
+  "citation": "wrong"
+ },
+ {
+  "id": 208,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "The auction_clock node is commented out.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/CMakeLists.txt:39-40",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 209,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "Heartbeats replace the auction clock.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/diffrobot_interfaces/msg/PeerHeartbeat.msg:1-3",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 210,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "Simulated loss leaves SLAM traffic untouched.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/include/message_loss.hpp:4-8",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 211,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "The logger's default coordination traffic group omits /burgard_bids.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/exploration_eval/exploration_eval/metrics_logger.py:49-54",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 212,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "run_batch stops every running rmw_zenohd, including one started by hand.",
+  "type": "behaviour",
+  "verdict": "PARTLY",
+  "evidence": "src/exploration_eval/exploration_eval/run_batch.py:14-18,92",
+  "note": "Only with router: restart (the default); with router: external it only checks that a router is listening.",
+  "citation": "ok"
+ },
+ {
+  "id": 213,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "run_batch refuses to start while a CHAIN_STOPPED file exists.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/exploration_eval/exploration_eval/run_batch.py:43-45,120,446",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 214,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "The evaluation README mentions world3_smoke.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/exploration_eval/README.md:129-130",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 215,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "No world3_smoke experiment file exists.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/exploration_eval/experiments/ (no world3_smoke.yaml)",
+  "note": "",
+  "citation": "ok"
+ },
+ {
+  "id": 216,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "auction_rounds.hpp has no unit test.",
+  "type": "behaviour",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/CMakeLists.txt:64-72; src/multi_diffrobot_exploration/test/",
+  "note": "Header says it can be unit-tested (26-27) but no test exists.",
+  "citation": "ok"
+ },
+ {
+  "id": 217,
+  "section": "7. Known limitations and pitfalls",
+  "claim": "Several package.xml files still say TODO.",
+  "type": "name",
+  "verdict": "CORRECT",
+  "evidence": "src/multi_diffrobot_exploration/package.xml:6,8; src/diffrobot_interfaces/package.xml:6-8; src/diffrobot_decentralized/package.xml:6-8; src/exploration_eval/package.xml:7-8",
+  "note": "",
+  "citation": "ok"
+ }
+]

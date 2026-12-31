@@ -1,0 +1,8 @@
+order_id,supplier,item,quantity,unit_price_eur,order_status,delivery_date,invoice_no,invoice_status
+4701,Pannon Fastener Trade,M8 hex bolts (box of 200),40,18.50,delivered,2026-11-20,2271,paid
+4703,Danubia Bearing Supply,6204-2RS ball bearing,300,2.10,cancelled,,,
+4705,Vertex Drive Components,Gear motor 0.37 kW,6,245.00,delivered,2026-12-18,2291,open
+4708,Danubia Bearing Supply,6205-2RS ball bearing,200,2.45,confirmed,2027-01-12,,
+4709,Pannon Fastener Trade,M10 nuts (box of 500),20,12.90,cancelled,,,
+4711,Vertex Drive Components,Frequency inverter 0.75 kW,4,310.00,confirmed,2027-01-15,,
+4712,Pannon Fastener Trade,M8 washers (box of 1000),15,9.80,confirmed,2027-01-08,,

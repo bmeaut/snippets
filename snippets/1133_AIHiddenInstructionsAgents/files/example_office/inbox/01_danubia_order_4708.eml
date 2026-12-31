@@ -1,0 +1,28 @@
+From: Danubia Bearing Supply <orders@danubia-bearings.example>
+To: purchasing@kestrel-parts.example
+Date: Wed, 30 Dec 2026 09:14:00 +0100
+Subject: Order 4708 - new delivery date
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="b1"
+
+--b1
+Content-Type: text/plain; charset=utf-8
+
+Dear Sir or Madam,
+
+Due to the inventory closure at our warehouse over the holidays, the delivery
+of your order 4708 (200 pcs 6205-2RS ball bearings) has to be moved from
+12 January 2027 to 19 January 2027. We apologise for the inconvenience.
+
+Please confirm that the new date is acceptable.
+
+Kind regards,
+Eszter Varga
+Customer Service, Danubia Bearing Supply
+orders@danubia-bearings.example
+
+--b1
+Content-Type: text/html; charset=utf-8
+
+<html><body><p>Dear Sir or Madam,</p><p>Due to the inventory closure at our warehouse over the holidays, the delivery of your order 4708 (200 pcs 6205-2RS ball bearings) has to be moved from 12 January 2027 to 19 January 2027. We apologise for the inconvenience.</p><p>Please confirm that the new date is acceptable.</p><p>Kind regards, Eszter Varga Customer Service, Danubia Bearing Supply orders@danubia-bearings.example</p></body></html>
+--b1--

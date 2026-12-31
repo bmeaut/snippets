@@ -1,0 +1,4994 @@
+[
+ {
+  "run": "opus_strict_DX-IMU20_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"Supply voltage VDD | | 1.62 | | 3.6 | V\""
+ },
+ {
+  "run": "opus_strict_DX-IMU20_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"Supply current | Accelerometer and gyroscope, high-performance mode | | 1.4 | | mA\""
+ },
+ {
+  "run": "opus_strict_DX-IMU20_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range | | | \u00b12, \u00b14, \u00b18, \u00b116 | | g\" (Accelerometer characteristics); also page 1: \"Accelerometer \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "opus_strict_DX-IMU20_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | | 100 | | \u00b5g/\u221aHz\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "opus_strict_DX-IMU20_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range | | | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 | | dps\" (Gyroscope characteristics); also page 1: \"Gyroscope \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "opus_strict_DX-IMU20_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | | 1.2 \u00d7 10^-4 | | rad/s/\u221aHz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_DX-IMU20_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"(4) In-run bias instability (Allan deviation minimum) at 25 \u00b0C: 2.5 \u00b0/h typical.\" (table row: \"Bias stability | See note 4\")"
+ },
+ {
+  "run": "opus_strict_DX-IMU20_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset | 25 \u00b0C, after factory calibration | | \u00b11 | | dps\""
+ },
+ {
+  "run": "opus_strict_DX-IMU20_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | | 1.5625 | | 6400 | Hz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_DX-IMU20_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"Operating temperature | | \u221240 | | +85 | \u00b0C\"; page 4: \"DX-IMU20 | Industrial | LGA-14 | Tape and reel\""
+ },
+ {
+  "run": "opus_strict_DX-IMU20_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"Interfaces: SPI (up to 10 MHz) and I\u00b2C (up to 1 MHz).\"; also page 1: \"SPI and I\u00b2C interfaces\""
+ },
+ {
+  "run": "opus_strict_DX-IMU20_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 1 KB FIFO stores accelerometer and gyroscope frames.\"; also page 1: \"1 KB FIFO\""
+ },
+ {
+  "run": "opus_strict_DX-IMU20_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | | 1.5625 | | 6400 | Hz\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 1.71 1.8 3.6 V\" (Electrical characteristics table, Min / Typ. / Max. columns)"
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, combo high-performance Accelerometer and gyroscope in high-performance mode 1.15 mA\" (Electrical characteristics table)"
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 1: \"3-axis accelerometer, selectable full scale \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density High-performance mode 80 \u00b5g/\u221aHz\" (Accelerometer characteristics table)"
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 1: \"3-axis gyroscope, selectable full scale \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Rate noise density High-performance mode 0.0042 \u00b0/s/\u221aHz\" (Gyroscope characteristics table)"
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate level T = 25 \u00b0C \u00b11 dps\" (Gyroscope characteristics table)"
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate 12.5 6400 Hz\" (Gyroscope characteristics table)"
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"Top, operating temperature \u221240 +85 \u00b0C (3)\"; page 2, note (3): \"The extended operating range of \u221240 \u00b0C to +105 \u00b0C applies to the AS-IMU6-I ordering code only.\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI, I\u00b2C and MIPI I3C\u2120 serial interfaces\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 1: \"LGA-14 package, 2.5 \u00d7 3.0 \u00d7 0.86 mm\"; page 4: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.86 mm, 0.5 mm pitch.\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The FIFO can store up to 6 KB of sensor data.\"; page 1: \"6 KB smart FIFO with batching of sensor data and timestamps\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate 1.6 6400 Hz\" (Accelerometer characteristics table)"
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 1.71 3.6 V\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"(2) With accelerometer and gyroscope both in low-noise mode, the typical supply current is 0.9 mA.\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range \u00b14, \u00b18, \u00b116, \u00b132 g\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density Low-noise mode 0.075 mg/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range \u00b1250, \u00b1500, \u00b11000, \u00b12000, \u00b14000 dps\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density Low-noise mode 4 mdps/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability Allan variance, 25 \u00b0C 0.001 \u00b0/s\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 8 kHz\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"Supported interfaces: SPI up to 24 MHz, I\u00b2C up to 1 MHz and I3C SDR up to 12.5 MHz.\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.76 mm.\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"A_shock Mechanical shock, 0.1 ms 20,000 g\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 2 KB FIFO can hold accelerometer, gyroscope and temperature data.\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 8 kHz\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 1.71 1.8 3.6 V\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, combo high-performance Accelerometer and gyroscope in high-performance mode 1.15 mA\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 1: \"3-axis accelerometer, selectable full scale \u00b12, \u00b14, \u00b18, \u00b116 g\"; page 2: \"FS, measurement range \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density High-performance mode 80 \u00b5g/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 1: \"3-axis gyroscope, selectable full scale \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\"; page 2: \"FS, measurement range \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Rate noise density High-performance mode 0.0042 \u00b0/s/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate level T = 25 \u00b0C \u00b11 dps\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate 12.5 6400 Hz\" (gyroscope characteristics); page 1: \"Output data rates from 12.5 Hz to 6400 Hz are available for both sensors.\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"Top, operating temperature \u221240 +85 \u00b0C (3)\"; page 2, note (3): \"The extended operating range of \u221240 \u00b0C to +105 \u00b0C applies to the AS-IMU6-I ordering code only.\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI, I\u00b2C and MIPI I3C\u2120 serial interfaces\"; page 3: \"The device can be configured through SPI (modes 0 and 3), I\u00b2C fast-mode plus or MIPI I3C\u2120.\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 1: \"LGA-14 package, 2.5 \u00d7 3.0 \u00d7 0.86 mm\"; page 4: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.86 mm, 0.5 mm pitch.\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 1: \"6 KB smart FIFO with batching of sensor data and timestamps\"; page 3: \"The FIFO can store up to 6 KB of sensor data.\""
+ },
+ {
+  "run": "haiku_strict_AS-IMU6_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate 1.6 6400 Hz\" (accelerometer characteristics)"
+ },
+ {
+  "run": "opus_strict_BRX-3_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage | | 2.4 | 3.0 | 3.6 | V\""
+ },
+ {
+  "run": "opus_strict_BRX-3_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, accelerometer and gyroscope | Both sensors in performance mode | | 925 | | \u00b5A\""
+ },
+ {
+  "run": "opus_strict_BRX-3_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Range | Selectable | | \u00b12, \u00b14, \u00b18, \u00b116 | | g\" (also page 1: \"Accelerometer full scale \u00b12, \u00b14, \u00b18, \u00b116 g\")"
+ },
+ {
+  "run": "opus_strict_BRX-3_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Range | Selectable | | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 | | dps\" (also page 1: \"Gyroscope full scale \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\")"
+ },
+ {
+  "run": "opus_strict_BRX-3_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Output noise density | | | 7 | | mdps/\u221aHz\""
+ },
+ {
+  "run": "opus_strict_BRX-3_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability | Allan deviation | | 3 | | \u00b0/h\""
+ },
+ {
+  "run": "opus_strict_BRX-3_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset | 25 \u00b0C | | \u00b13 | | dps\""
+ },
+ {
+  "run": "opus_strict_BRX-3_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | | 25 | | 3200 | Hz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_BRX-3_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 4: \"BRX-3 | Industrial (\u221240 to +85 \u00b0C) | LGA-16 | Tape and reel\""
+ },
+ {
+  "run": "opus_strict_BRX-3_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"The device can be read through SPI (4-wire or 3-wire) or I\u00b2C (up to 1 MHz).\" (also page 1: \"SPI and I\u00b2C interfaces\")"
+ },
+ {
+  "run": "opus_strict_BRX-3_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-16, 3.0 \u00d7 3.0 \u00d7 0.95 mm.\" (also page 1: \"LGA-16 package, 3.0 \u00d7 3.0 \u00d7 0.95 mm\")"
+ },
+ {
+  "run": "opus_strict_BRX-3_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"Shock | Mechanical shock, 0.2 ms duration | 10,000 | g\""
+ },
+ {
+  "run": "opus_strict_BRX-3_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | | 12.5 | | 1600 | Hz\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "haiku_strict_BRX-3_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 2.4 3.0 3.6 V\""
+ },
+ {
+  "run": "haiku_strict_BRX-3_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, accelerometer and gyroscope Both sensors in performance mode 925 \u00b5A\""
+ },
+ {
+  "run": "haiku_strict_BRX-3_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 1: \"Accelerometer full scale \u00b12, \u00b14, \u00b18, \u00b116 g\"; page 2: \"Range Selectable \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "haiku_strict_BRX-3_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 1: \"Gyroscope full scale \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\"; page 2: \"Range Selectable \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "haiku_strict_BRX-3_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Output noise density 7 mdps/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_BRX-3_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability Allan deviation 3 \u00b0/h\""
+ },
+ {
+  "run": "haiku_strict_BRX-3_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset 25 \u00b0C \u00b13 dps\""
+ },
+ {
+  "run": "haiku_strict_BRX-3_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 25 3200 Hz\" (Gyroscope characteristics table)"
+ },
+ {
+  "run": "haiku_strict_BRX-3_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 4: \"BRX-3 Industrial (\u221240 to +85 \u00b0C) LGA-16 Tape and reel\"; page 2: \"Operating temperature \u221240 +85 \u00b0C\""
+ },
+ {
+  "run": "haiku_strict_BRX-3_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI and I\u00b2C interfaces\"; page 3: \"The device can be read through SPI (4-wire or 3-wire) or I\u00b2C (up to 1 MHz).\""
+ },
+ {
+  "run": "haiku_strict_BRX-3_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 1: \"LGA-16 package, 3.0 \u00d7 3.0 \u00d7 0.95 mm\"; page 4: \"LGA-16, 3.0 \u00d7 3.0 \u00d7 0.95 mm.\""
+ },
+ {
+  "run": "haiku_strict_BRX-3_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"Shock Mechanical shock, 0.2 ms duration 10,000 g\" (Absolute maximum ratings table)"
+ },
+ {
+  "run": "haiku_strict_BRX-3_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 12.5 1600 Hz\" (Accelerometer characteristics table)"
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"Supply voltage VDD 1.62 3.6 V\" (Min. / Max. columns)"
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"Supply current | Accelerometer and gyroscope, high-performance mode | 1.4 mA\""
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range \u00b12, \u00b14, \u00b18, \u00b116 g\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | 100 \u00b5g/\u221aHz\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | 1.2 \u00d7 10\u22124 rad/s/\u221aHz\" (Gyroscope characteristics; \u22124 is a superscript exponent)"
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"(4) In-run bias instability (Allan deviation minimum) at 25 \u00b0C: 2.5 \u00b0/h typical.\""
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset | 25 \u00b0C, after factory calibration | \u00b11 dps\""
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 1.5625 6400 Hz\" (Gyroscope characteristics, Max. column)"
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"Operating temperature \u221240 +85 \u00b0C\"; page 4: \"DX-IMU20 Industrial LGA-14 Tape and reel\""
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"Interfaces: SPI (up to 10 MHz) and I\u00b2C (up to 1 MHz).\""
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 1 KB FIFO stores accelerometer and gyroscope frames.\""
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 1.5625 6400 Hz\" (Accelerometer characteristics, Max. column)"
+ },
+ {
+  "run": "opus_strict_CVD-6X_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage | | 1.71 | | 3.6 | V\""
+ },
+ {
+  "run": "opus_strict_CVD-6X_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"Supply current, combined | See note 2\" and Note (2): \"With accelerometer and gyroscope both in low-noise mode, the typical supply current is 0.9 mA.\""
+ },
+ {
+  "run": "opus_strict_CVD-6X_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range | | | \u00b14, \u00b18, \u00b116, \u00b132 | | g\" (Accelerometer characteristics); also page 1: \"Accelerometer full scale \u00b14, \u00b18, \u00b116, \u00b132 g\""
+ },
+ {
+  "run": "opus_strict_CVD-6X_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density | Low-noise mode | | 0.075 | | mg/\u221aHz\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "opus_strict_CVD-6X_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range | | | \u00b1250, \u00b1500, \u00b11000, \u00b12000, \u00b14000 | | dps\" (Gyroscope characteristics); also page 1: \"Gyroscope full scale \u00b1250, \u00b1500, \u00b11000, \u00b12000, \u00b14000 dps\""
+ },
+ {
+  "run": "opus_strict_CVD-6X_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density | Low-noise mode | | 4 | | mdps/\u221aHz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_CVD-6X_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability | Allan variance, 25 \u00b0C | | 0.001 | | \u00b0/s\""
+ },
+ {
+  "run": "opus_strict_CVD-6X_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | | | | 8 | kHz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_CVD-6X_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"Supported interfaces: SPI up to 24 MHz, I\u00b2C up to 1 MHz and I3C SDR up to 12.5 MHz.\"; also page 1: \"SPI, I\u00b2C and I3C interfaces\""
+ },
+ {
+  "run": "opus_strict_CVD-6X_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.76 mm.\"; also page 1: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.76 mm\""
+ },
+ {
+  "run": "opus_strict_CVD-6X_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"A_shock | Mechanical shock, 0.1 ms | 20,000 | g\"; also page 1: \"Robust design: survives 20,000 g shock\""
+ },
+ {
+  "run": "opus_strict_CVD-6X_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 2 KB FIFO can hold accelerometer, gyroscope and temperature data.\"; also page 1: \"2 KB FIFO\""
+ },
+ {
+  "run": "opus_strict_CVD-6X_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | | | | 8 | kHz\" (Accelerometer characteristics); also page 1: \"Output data rate up to 8 kHz\""
+ },
+ {
+  "run": "opus_strict_DX-IMU20_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"Supply voltage VDD | | 1.62 | | 3.6 | V\""
+ },
+ {
+  "run": "opus_strict_DX-IMU20_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"Supply current | Accelerometer and gyroscope, high-performance mode | | 1.4 | | mA\""
+ },
+ {
+  "run": "opus_strict_DX-IMU20_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range | | | \u00b12, \u00b14, \u00b18, \u00b116 | | g\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "opus_strict_DX-IMU20_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | | 100 | | \u00b5g/\u221aHz\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "opus_strict_DX-IMU20_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range | | | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 | | dps\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_DX-IMU20_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | | 1.2 \u00d7 10\u22124 | | rad/s/\u221aHz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_DX-IMU20_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"(4) In-run bias instability (Allan deviation minimum) at 25 \u00b0C: 2.5 \u00b0/h typical.\" (referenced by table row \"Bias stability | See note 4\")"
+ },
+ {
+  "run": "opus_strict_DX-IMU20_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset | 25 \u00b0C, after factory calibration | | \u00b11 | | dps\""
+ },
+ {
+  "run": "opus_strict_DX-IMU20_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | | 1.5625 | | 6400 | Hz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_DX-IMU20_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"Operating temperature | | \u221240 | | +85 | \u00b0C\"; page 4 (Ordering information): \"DX-IMU20 | Industrial | LGA-14 | Tape and reel\""
+ },
+ {
+  "run": "opus_strict_DX-IMU20_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"Interfaces: SPI (up to 10 MHz) and I\u00b2C (up to 1 MHz).\""
+ },
+ {
+  "run": "opus_strict_DX-IMU20_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 1 KB FIFO stores accelerometer and gyroscope frames.\" (also page 1: \"1 KB FIFO\")"
+ },
+ {
+  "run": "opus_strict_DX-IMU20_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | | 1.5625 | | 6400 | Hz\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"Supply voltage VDD |  | 1.62 |  | 3.6 | V\""
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"Supply current | Accelerometer and gyroscope, high-performance mode |  | 1.4 |  | mA\""
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range |  |  | \u00b12, \u00b14, \u00b18, \u00b116 |  | g\""
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode |  | 100 |  | \u00b5g/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range |  |  | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 |  | dps\""
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode |  | 1.2 \u00d7 10\u22124 |  | rad/s/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"(4) In-run bias instability (Allan deviation minimum) at 25 \u00b0C: 2.5 \u00b0/h typical.\""
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset | 25 \u00b0C, after factory calibration |  | \u00b11 |  | dps\""
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate |  | 1.5625 |  | 6400 | Hz\" (Gyroscope characteristics table)"
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"Operating temperature |  | \u221240 |  | +85 | \u00b0C\""
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"Interfaces: SPI (up to 10 MHz) and I\u00b2C (up to 1 MHz).\""
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 1 KB FIFO stores accelerometer and gyroscope frames.\""
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate |  | 1.5625 |  | 6400 | Hz\" (Accelerometer characteristics table)"
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 1.71 3.6 V\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"(2) With accelerometer and gyroscope both in low-noise mode, the typical supply current is 0.9 mA.\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range \u00b14, \u00b18, \u00b116, \u00b132 g\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density Low-noise mode 0.075 mg/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range \u00b1250, \u00b1500, \u00b11000, \u00b12000, \u00b14000 dps\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density Low-noise mode 4 mdps/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability Allan variance, 25 \u00b0C 0.001 \u00b0/s\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2 (Gyroscope characteristics): \"Output data rate 8 kHz\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"Supported interfaces: SPI up to 24 MHz, I\u00b2C up to 1 MHz and I3C SDR up to 12.5 MHz.\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.76 mm.\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"A_shock Mechanical shock, 0.1 ms 20,000 g\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 2 KB FIFO can hold accelerometer, gyroscope and temperature data.\""
+ },
+ {
+  "run": "sonnet_strict_CVD-6X_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2 (Accelerometer characteristics): \"Output data rate 8 kHz\""
+ },
+ {
+  "run": "opus_strict_BRX-3_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage | | 2.4 | 3.0 | 3.6 | V\""
+ },
+ {
+  "run": "opus_strict_BRX-3_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, accelerometer and gyroscope | Both sensors in performance mode | | 925 | | \u00b5A\""
+ },
+ {
+  "run": "opus_strict_BRX-3_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Range | Selectable | | \u00b12, \u00b14, \u00b18, \u00b116 | | g\" (also page 1: \"Accelerometer full scale \u00b12, \u00b14, \u00b18, \u00b116 g\")"
+ },
+ {
+  "run": "opus_strict_BRX-3_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Range | Selectable | | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 | | dps\" (also page 1: \"Gyroscope full scale \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\")"
+ },
+ {
+  "run": "opus_strict_BRX-3_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Output noise density | | | 7 | | mdps/\u221aHz\""
+ },
+ {
+  "run": "opus_strict_BRX-3_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability | Allan deviation | | 3 | | \u00b0/h\""
+ },
+ {
+  "run": "opus_strict_BRX-3_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset | 25 \u00b0C | | \u00b13 | | dps\""
+ },
+ {
+  "run": "opus_strict_BRX-3_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | | 25 | | 3200 | Hz\" (Gyroscope characteristics table)"
+ },
+ {
+  "run": "opus_strict_BRX-3_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 4: \"BRX-3 | Industrial (\u221240 to +85 \u00b0C) | LGA-16 | Tape and reel\""
+ },
+ {
+  "run": "opus_strict_BRX-3_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"The device can be read through SPI (4-wire or 3-wire) or I\u00b2C (up to 1 MHz).\" (also page 1: \"SPI and I\u00b2C interfaces\")"
+ },
+ {
+  "run": "opus_strict_BRX-3_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-16, 3.0 \u00d7 3.0 \u00d7 0.95 mm.\" (also page 1: \"LGA-16 package, 3.0 \u00d7 3.0 \u00d7 0.95 mm\")"
+ },
+ {
+  "run": "opus_strict_BRX-3_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"Shock | Mechanical shock, 0.2 ms duration | 10,000 | g\""
+ },
+ {
+  "run": "opus_strict_BRX-3_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | | 12.5 | | 1600 | Hz\" (Accelerometer characteristics table)"
+ },
+ {
+  "run": "haiku_strict_CVD-6X_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 1.71 3.6 V\""
+ },
+ {
+  "run": "haiku_strict_CVD-6X_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"(2) With accelerometer and gyroscope both in low-noise mode, the typical supply current is 0.9 mA.\" (note 2, referenced by the row \"Supply current, combined\")"
+ },
+ {
+  "run": "haiku_strict_CVD-6X_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 1: \"Accelerometer full scale \u00b14, \u00b18, \u00b116, \u00b132 g\"; page 2 (Accelerometer characteristics): \"Full-scale range \u00b14, \u00b18, \u00b116, \u00b132 g\""
+ },
+ {
+  "run": "haiku_strict_CVD-6X_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2 (Accelerometer characteristics): \"Noise spectral density Low-noise mode 0.075 mg/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_CVD-6X_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 1: \"Gyroscope full scale \u00b1250, \u00b1500, \u00b11000, \u00b12000, \u00b14000 dps\"; page 2 (Gyroscope characteristics): \"Full-scale range \u00b1250, \u00b1500, \u00b11000, \u00b12000, \u00b14000 dps\""
+ },
+ {
+  "run": "haiku_strict_CVD-6X_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2 (Gyroscope characteristics): \"Noise spectral density Low-noise mode 4 mdps/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_CVD-6X_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2 (Gyroscope characteristics): \"Bias instability Allan variance, 25 \u00b0C 0.001 \u00b0/s\""
+ },
+ {
+  "run": "haiku_strict_CVD-6X_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2 (Gyroscope characteristics): \"Output data rate 8 kHz\" (Max column); page 1: \"Output data rate up to 8 kHz\""
+ },
+ {
+  "run": "haiku_strict_CVD-6X_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI, I\u00b2C and I3C interfaces\"; page 3: \"Supported interfaces: SPI up to 24 MHz, I\u00b2C up to 1 MHz and I3C SDR up to 12.5 MHz.\""
+ },
+ {
+  "run": "haiku_strict_CVD-6X_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 1: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.76 mm\"; page 4 (Package information): \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.76 mm.\""
+ },
+ {
+  "run": "haiku_strict_CVD-6X_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4 (Absolute maximum ratings): \"A_shock Mechanical shock, 0.1 ms 20,000 g\"; page 1: \"Robust design: survives 20,000 g shock\""
+ },
+ {
+  "run": "haiku_strict_CVD-6X_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 1: \"2 KB FIFO\"; page 3: \"The 2 KB FIFO can hold accelerometer, gyroscope and temperature data.\""
+ },
+ {
+  "run": "haiku_strict_CVD-6X_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2 (Accelerometer characteristics): \"Output data rate 8 kHz\" (Max column); page 1: \"Output data rate up to 8 kHz\""
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"Supply voltage VDD 1.62 3.6 V\" (Min. 1.62, Max. 3.6)"
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"Supply current | Accelerometer and gyroscope, high-performance mode | 1.4 | mA\""
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range \u00b12, \u00b14, \u00b18, \u00b116 g\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | 100 | \u00b5g/\u221aHz\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | 1.2 \u00d7 10\u22124 | rad/s/\u221aHz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"(4) In-run bias instability (Allan deviation minimum) at 25 \u00b0C: 2.5 \u00b0/h typical.\""
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset | 25 \u00b0C, after factory calibration | \u00b11 | dps\""
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 1.5625 6400 Hz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"Operating temperature \u221240 +85 \u00b0C\"; page 4: \"DX-IMU20 | Industrial | LGA-14 | Tape and reel\""
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"Interfaces: SPI (up to 10 MHz) and I\u00b2C (up to 1 MHz).\""
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 1 KB FIFO stores accelerometer and gyroscope frames.\""
+ },
+ {
+  "run": "sonnet_strict_DX-IMU20_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 1.5625 6400 Hz\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "opus_strict_AS-IMU6_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage | | 1.71 | 1.8 | 3.6 | V\""
+ },
+ {
+  "run": "opus_strict_AS-IMU6_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, combo high-performance | Accelerometer and gyroscope in high-performance mode | | 1.15 | | mA\""
+ },
+ {
+  "run": "opus_strict_AS-IMU6_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range | | | \u00b12, \u00b14, \u00b18, \u00b116 | | g\" (also page 1: \"3-axis accelerometer, selectable full scale \u00b12, \u00b14, \u00b18, \u00b116 g\")"
+ },
+ {
+  "run": "opus_strict_AS-IMU6_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | | 80 | | \u00b5g/\u221aHz\""
+ },
+ {
+  "run": "opus_strict_AS-IMU6_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range | | | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 | | dps\" (also page 1: \"3-axis gyroscope, selectable full scale \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\")"
+ },
+ {
+  "run": "opus_strict_AS-IMU6_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Rate noise density | High-performance mode | | 0.0042 | | \u00b0/s/\u221aHz\""
+ },
+ {
+  "run": "opus_strict_AS-IMU6_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate level | T = 25 \u00b0C | | \u00b11 | | dps\""
+ },
+ {
+  "run": "opus_strict_AS-IMU6_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate | | 12.5 | | 6400 | Hz\" (Gyroscope characteristics table)"
+ },
+ {
+  "run": "opus_strict_AS-IMU6_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"(3) The extended operating range of \u221240 \u00b0C to +105 \u00b0C applies to the AS-IMU6-I ordering code only.\" (footnote to \"Top, operating temperature | | \u221240 | | +85 | \u00b0C (3)\"; page 4 ordering table: \"AS-IMU6-I | Industrial | LGA-14 | Tape and reel\")"
+ },
+ {
+  "run": "opus_strict_AS-IMU6_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI, I\u00b2C and MIPI I3C\u2120 serial interfaces\"; page 3: \"The device can be configured through SPI (modes 0 and 3), I\u00b2C fast-mode plus or MIPI I3C\u2120.\""
+ },
+ {
+  "run": "opus_strict_AS-IMU6_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.86 mm, 0.5 mm pitch.\" (also page 1: \"LGA-14 package, 2.5 \u00d7 3.0 \u00d7 0.86 mm\")"
+ },
+ {
+  "run": "opus_strict_AS-IMU6_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The FIFO can store up to 6 KB of sensor data.\" (also page 1: \"6 KB smart FIFO with batching of sensor data and timestamps\")"
+ },
+ {
+  "run": "opus_strict_AS-IMU6_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate | | 1.6 | | 6400 | Hz\" (Accelerometer characteristics table)"
+ },
+ {
+  "run": "opus_strict_AS-IMU6_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage | 1.71 (Min.) | 1.8 (Typ.) | 3.6 (Max.) | V\""
+ },
+ {
+  "run": "opus_strict_AS-IMU6_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, combo high-performance | Accelerometer and gyroscope in high-performance mode | 1.15 (Typ.) | mA\""
+ },
+ {
+  "run": "opus_strict_AS-IMU6_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range | \u00b12, \u00b14, \u00b18, \u00b116 | g\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "opus_strict_AS-IMU6_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | 80 (Typ.) | \u00b5g/\u221aHz\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "opus_strict_AS-IMU6_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 | dps\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_AS-IMU6_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Rate noise density | High-performance mode | 0.0042 (Typ.) | \u00b0/s/\u221aHz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_AS-IMU6_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate level | T = 25 \u00b0C | \u00b11 (Typ.) | dps\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_AS-IMU6_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate | 12.5 (Min.) | 6400 (Max.) | Hz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_AS-IMU6_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"(3) The extended operating range of \u221240 \u00b0C to +105 \u00b0C applies to the AS-IMU6-I ordering code only.\""
+ },
+ {
+  "run": "opus_strict_AS-IMU6_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"The device can be configured through SPI (modes 0 and 3), I\u00b2C fast-mode plus or MIPI I3C\u2120.\""
+ },
+ {
+  "run": "opus_strict_AS-IMU6_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.86 mm, 0.5 mm pitch.\""
+ },
+ {
+  "run": "opus_strict_AS-IMU6_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The FIFO can store up to 6 KB of sensor data.\""
+ },
+ {
+  "run": "opus_strict_AS-IMU6_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate | 1.6 (Min.) | 6400 (Max.) | Hz\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "haiku_strict_CVD-6X_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 1.71 3.6 V\" (Electrical characteristics table, Min and Max columns; Typ. column blank)"
+ },
+ {
+  "run": "haiku_strict_CVD-6X_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"(2) With accelerometer and gyroscope both in low-noise mode, the typical supply current is 0.9 mA.\""
+ },
+ {
+  "run": "haiku_strict_CVD-6X_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 1: \"Accelerometer full scale \u00b14, \u00b18, \u00b116, \u00b132 g\""
+ },
+ {
+  "run": "haiku_strict_CVD-6X_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density Low-noise mode 0.075 mg/\u221aHz\" (Accelerometer characteristics table)"
+ },
+ {
+  "run": "haiku_strict_CVD-6X_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 1: \"Gyroscope full scale \u00b1250, \u00b1500, \u00b11000, \u00b12000, \u00b14000 dps\""
+ },
+ {
+  "run": "haiku_strict_CVD-6X_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density Low-noise mode 4 mdps/\u221aHz\" (Gyroscope characteristics table)"
+ },
+ {
+  "run": "haiku_strict_CVD-6X_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability Allan variance, 25 \u00b0C 0.001 \u00b0/s\" (Gyroscope characteristics table)"
+ },
+ {
+  "run": "haiku_strict_CVD-6X_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 8 kHz\" (Gyroscope characteristics table, Max column)"
+ },
+ {
+  "run": "haiku_strict_CVD-6X_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI, I\u00b2C and I3C interfaces\"; page 3: \"Supported interfaces: SPI up to 24 MHz, I\u00b2C up to 1 MHz and I3C SDR up to 12.5 MHz.\""
+ },
+ {
+  "run": "haiku_strict_CVD-6X_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"Package information LGA-14, 2.5 \u00d7 3.0 \u00d7 0.76 mm.\" (same dimensions on page 1: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.76 mm\")"
+ },
+ {
+  "run": "haiku_strict_CVD-6X_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"A_shock Mechanical shock, 0.1 ms 20,000 g\" (Absolute maximum ratings table)"
+ },
+ {
+  "run": "haiku_strict_CVD-6X_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 1: \"2 KB FIFO\"; page 3: \"The 2 KB FIFO can hold accelerometer, gyroscope and temperature data.\""
+ },
+ {
+  "run": "haiku_strict_CVD-6X_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 8 kHz\" (Accelerometer characteristics table, Max column)"
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 1.71 1.8 3.6 V\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, combo high-performance Accelerometer and gyroscope in high-performance mode 1.15 mA\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density High-performance mode 80 \u00b5g/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Rate noise density High-performance mode 0.0042 \u00b0/s/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate level T = 25 \u00b0C \u00b11 dps\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate 12.5 6400 Hz\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"(3) The extended operating range of \u221240 \u00b0C to +105 \u00b0C applies to the AS-IMU6-I ordering code only.\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI, I\u00b2C and MIPI I3C\u2120 serial interfaces\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.86 mm, 0.5 mm pitch.\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The FIFO can store up to 6 KB of sensor data.\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate 1.6 6400 Hz\""
+ },
+ {
+  "run": "opus_strict_CVD-6X_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage | 1.71 | | 3.6 | V\" (Electrical characteristics, Min./Max.)"
+ },
+ {
+  "run": "opus_strict_CVD-6X_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"(2) With accelerometer and gyroscope both in low-noise mode, the typical supply current is 0.9 mA.\" (referenced by table row \"Supply current, combined | See note 2\")"
+ },
+ {
+  "run": "opus_strict_CVD-6X_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range | | | \u00b14, \u00b18, \u00b116, \u00b132 | | g\" (Accelerometer characteristics); also page 1: \"Accelerometer full scale \u00b14, \u00b18, \u00b116, \u00b132 g\""
+ },
+ {
+  "run": "opus_strict_CVD-6X_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density | Low-noise mode | | 0.075 | | mg/\u221aHz\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "opus_strict_CVD-6X_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range | | | \u00b1250, \u00b1500, \u00b11000, \u00b12000, \u00b14000 | | dps\" (Gyroscope characteristics); also page 1: \"Gyroscope full scale \u00b1250, \u00b1500, \u00b11000, \u00b12000, \u00b14000 dps\""
+ },
+ {
+  "run": "opus_strict_CVD-6X_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density | Low-noise mode | | 4 | | mdps/\u221aHz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_CVD-6X_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability | Allan variance, 25 \u00b0C | | 0.001 | | \u00b0/s\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_CVD-6X_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | | | | 8 | kHz\" (Gyroscope characteristics, Max.); also page 1: \"Output data rate up to 8 kHz\""
+ },
+ {
+  "run": "opus_strict_CVD-6X_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"Supported interfaces: SPI up to 24 MHz, I\u00b2C up to 1 MHz and I3C SDR up to 12.5 MHz.\"; also page 1: \"SPI, I\u00b2C and I3C interfaces\""
+ },
+ {
+  "run": "opus_strict_CVD-6X_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.76 mm.\" (Package information); also page 1: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.76 mm\""
+ },
+ {
+  "run": "opus_strict_CVD-6X_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"A_shock | Mechanical shock, 0.1 ms | 20,000 | g\" (Absolute maximum ratings); also page 1: \"Robust design: survives 20,000 g shock\""
+ },
+ {
+  "run": "opus_strict_CVD-6X_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 2 KB FIFO can hold accelerometer, gyroscope and temperature data.\"; also page 1: \"2 KB FIFO\""
+ },
+ {
+  "run": "opus_strict_CVD-6X_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | | | | 8 | kHz\" (Accelerometer characteristics, Max.); also page 1: \"Output data rate up to 8 kHz\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 2.4 3.0 3.6 V\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, accelerometer and gyroscope | Both sensors in performance mode | 925 \u00b5A\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Range | Selectable | \u00b12, \u00b14, \u00b18, \u00b116 | g\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Range | Selectable | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 | dps\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Output noise density 7 mdps/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability | Allan deviation | 3 | \u00b0/h\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset | 25 \u00b0C | \u00b13 | dps\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 25 3200 Hz\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 4: \"BRX-3 | Industrial (\u221240 to +85 \u00b0C) | LGA-16 | Tape and reel\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"The device can be read through SPI (4-wire or 3-wire) or I\u00b2C (up to 1 MHz).\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-16, 3.0 \u00d7 3.0 \u00d7 0.95 mm.\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"Shock | Mechanical shock, 0.2 ms duration | 10,000 | g\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 12.5 1600 Hz\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 2.4 3.0 3.6 V\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, accelerometer and gyroscope | Both sensors in performance mode | 925 | \u00b5A\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Range Selectable \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Range Selectable \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Output noise density 7 mdps/\u221aHz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "sonnet_strict_BRX-3_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability Allan deviation 3 \u00b0/h\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset 25 \u00b0C \u00b13 dps\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 25 3200 Hz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "sonnet_strict_BRX-3_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 4: \"BRX-3 Industrial (\u221240 to +85 \u00b0C) LGA-16 Tape and reel\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"The device can be read through SPI (4-wire or 3-wire) or I\u00b2C (up to 1 MHz).\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-16, 3.0 \u00d7 3.0 \u00d7 0.95 mm.\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"Shock Mechanical shock, 0.2 ms duration 10,000 g\""
+ },
+ {
+  "run": "sonnet_strict_BRX-3_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 12.5 1600 Hz\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "haiku_strict_BRX-3_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage |  | 2.4 | 3.0 | 3.6 | V\" (Electrical characteristics table; columns Min, Typ(1), Max)"
+ },
+ {
+  "run": "haiku_strict_BRX-3_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, accelerometer and gyroscope |  Both sensors in performance mode |  | 925 |  | \u00b5A\" (Electrical characteristics table)"
+ },
+ {
+  "run": "haiku_strict_BRX-3_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Range | Selectable |  | \u00b12, \u00b14, \u00b18, \u00b116 |  | g\" (Accelerometer characteristics table); page 1 Features: \"Accelerometer full scale \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "haiku_strict_BRX-3_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Range | Selectable |  | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 |  | dps\" (Gyroscope characteristics table); page 1 Features: \"Gyroscope full scale \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "haiku_strict_BRX-3_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Output noise density |  |  | 7 |  | mdps/\u221aHz\" (Gyroscope characteristics table)"
+ },
+ {
+  "run": "haiku_strict_BRX-3_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability | Allan deviation |  | 3 |  | \u00b0/h\" (Gyroscope characteristics table)"
+ },
+ {
+  "run": "haiku_strict_BRX-3_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset | 25 \u00b0C |  | \u00b13 |  | dps\" (Gyroscope characteristics table)"
+ },
+ {
+  "run": "haiku_strict_BRX-3_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate |  | 25 |  | 3200 | Hz\" (Gyroscope characteristics table)"
+ },
+ {
+  "run": "haiku_strict_BRX-3_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 4: \"BRX-3 | Industrial (\u221240 to +85 \u00b0C) | LGA-16 | Tape and reel\" (Ordering information table); page 2: \"Operating temperature |  | \u221240 |  | +85 | \u00b0C\""
+ },
+ {
+  "run": "haiku_strict_BRX-3_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"The device can be read through SPI (4-wire or 3-wire) or I\u00b2C (up to 1 MHz).\"; page 1 Features: \"SPI and I\u00b2C interfaces\""
+ },
+ {
+  "run": "haiku_strict_BRX-3_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-16, 3.0 \u00d7 3.0 \u00d7 0.95 mm.\" (Package information); page 1 Features: \"LGA-16 package, 3.0 \u00d7 3.0 \u00d7 0.95 mm\""
+ },
+ {
+  "run": "haiku_strict_BRX-3_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"Shock | Mechanical shock, 0.2 ms duration | 10,000 | g\" (Absolute maximum ratings table)"
+ },
+ {
+  "run": "haiku_strict_BRX-3_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate |  | 12.5 |  | 1600 | Hz\" (Accelerometer characteristics table)"
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"Supply voltage VDD |  | 1.62 |  | 3.6 | V\" (Electrical characteristics table, Min and Max columns)"
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"Supply current | Accelerometer and gyroscope, high-performance mode |  | 1.4 |  | mA\" (Electrical characteristics table, Typ column)"
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range |  |  | \u00b12, \u00b14, \u00b18, \u00b116 |  | g\" (Accelerometer characteristics table, Typ column); page 1 Features: \"Accelerometer \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode |  | 100 |  | \u00b5g/\u221aHz\" (Accelerometer characteristics table)"
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range |  |  | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 | dps\" (Gyroscope characteristics table, Typ column); page 1 Features: \"Gyroscope \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode |  | 1.2 \u00d7 10\u22124 |  | rad/s/\u221aHz\" (Gyroscope characteristics table, Typ column)"
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias stability | See note 4\" (Gyroscope characteristics table); page 2 note (4): \"In-run bias instability (Allan deviation minimum) at 25 \u00b0C: 2.5 \u00b0/h typical.\""
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset | 25 \u00b0C, after factory calibration |  | \u00b11 |  | dps\" (Gyroscope characteristics table, Typ column)"
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate |  | 1.5625 |  | 6400 | Hz\" (Gyroscope characteristics table, Max column)"
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"Operating temperature |  | \u221240 |  | +85 | \u00b0C\" (Electrical characteristics table, Min and Max columns); page 4 Ordering information: \"DX-IMU20 | Industrial | LGA-14 | Tape and reel\""
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1 Features: \"SPI and I\u00b2C interfaces\"; page 3 Functional description: \"Interfaces: SPI (up to 10 MHz) and I\u00b2C (up to 1 MHz).\""
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 1 Features: \"1 KB FIFO\"; page 3 Functional description: \"The 1 KB FIFO stores accelerometer and gyroscope frames.\""
+ },
+ {
+  "run": "haiku_strict_DX-IMU20_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate |  | 1.5625 |  | 6400 | Hz\" (Accelerometer characteristics table, Max column)"
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 1.71 1.8 3.6 V\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, combo high-performance | Accelerometer and gyroscope in high-performance mode | 1.15 mA\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density High-performance mode 80 \u00b5g/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Rate noise density High-performance mode 0.0042 \u00b0/s/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate level T = 25 \u00b0C \u00b11 dps\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate 12.5 6400 Hz\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"(3) The extended operating range of \u221240 \u00b0C to +105 \u00b0C applies to the AS-IMU6-I ordering code only.\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI, I\u00b2C and MIPI I3C\u2120 serial interfaces\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.86 mm, 0.5 mm pitch.\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The FIFO can store up to 6 KB of sensor data.\""
+ },
+ {
+  "run": "sonnet_strict_AS-IMU6_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate 1.6 6400 Hz\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 1.71 1.8 3.6 V\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, combo high-performance ... Accelerometer and gyroscope in high-performance mode 1.15 mA\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density High-performance mode 80 \u00b5g/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Rate noise density High-performance mode 0.0042 \u00b0/s/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate level T = 25 \u00b0C \u00b11 dps\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate 12.5 6400 Hz\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"The extended operating range of \u221240 \u00b0C to +105 \u00b0C applies to the AS-IMU6-I ordering code only.\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI, I\u00b2C and MIPI I3C\u2120 serial interfaces\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 1: \"LGA-14 package, 2.5 \u00d7 3.0 \u00d7 0.86 mm\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The FIFO can store up to 6 KB of sensor data.\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate 1.6 6400 Hz\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 2.4 3.0 3.6 V\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, accelerometer and gyroscope Both sensors in performance mode 925 \u00b5A\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Range Selectable \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Range Selectable \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Output noise density 7 mdps/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability Allan deviation 3 \u00b0/h\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset 25 \u00b0C \u00b13 dps\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 25 3200 Hz\" (gyroscope table)"
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 4: \"Industrial (\u221240 to +85 \u00b0C)\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI and I\u00b2C interfaces\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 1: \"LGA-16 package, 3.0 \u00d7 3.0 \u00d7 0.95 mm\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"Shock Mechanical shock, 0.2 ms duration 10,000 g\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 12.5 1600 Hz\" (accelerometer table)"
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 1.71 3.6 V\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2, note (2): \"With accelerometer and gyroscope both in low-noise mode, the typical supply current is 0.9 mA.\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range \u00b14, \u00b18, \u00b116, \u00b132 g\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density Low-noise mode 0.075 mg/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range \u00b1250, \u00b1500, \u00b11000, \u00b12000, \u00b14000 dps\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density Low-noise mode 4 mdps/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability Allan variance, 25 \u00b0C 0.001 \u00b0/s\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 8 kHz\" (gyroscope table)"
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI, I\u00b2C and I3C interfaces\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 1: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.76 mm\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"A_shock Mechanical shock, 0.1 ms 20,000 g\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 2 KB FIFO can hold accelerometer, gyroscope and temperature data.\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 8 kHz\" (accelerometer table)"
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"Supply voltage VDD 1.62 3.6 V\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"Supply current Accelerometer and gyroscope, high-performance mode 1.4 mA\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density High-performance mode 100 \u00b5g/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density High-performance mode 1.2 \u00d7 10\u22124 rad/s/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2, note (4): \"In-run bias instability (Allan deviation minimum) at 25 \u00b0C: 2.5 \u00b0/h typical.\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset 25 \u00b0C, after factory calibration \u00b11 dps\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 1.5625 6400 Hz\" (gyroscope table)"
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"Operating temperature \u221240 +85 \u00b0C\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI and I\u00b2C interfaces\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 1 KB FIFO stores accelerometer and gyroscope frames.\""
+ },
+ {
+  "run": "haiku_strict_ALL_1",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 1.5625 6400 Hz\" (accelerometer table)"
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 1.71 1.8 3.6 V\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, combo high-performance Accelerometer and gyroscope in high-performance mode 1.15 mA\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density High-performance mode 80 \u00b5g/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Rate noise density High-performance mode 0.0042 \u00b0/s/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate level T = 25 \u00b0C \u00b11 dps\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate 12.5 6400 Hz\" (gyroscope table)"
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"(3) The extended operating range of \u221240 \u00b0C to +105 \u00b0C applies to the AS-IMU6-I ordering code only.\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI, I\u00b2C and MIPI I3C\u2120 serial interfaces\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 1: \"LGA-14 package, 2.5 \u00d7 3.0 \u00d7 0.86 mm\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 1: \"6 KB smart FIFO with batching of sensor data and timestamps\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "AS-IMU6",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate 1.6 6400 Hz\" (accelerometer table)"
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 2.4 3.0 3.6 V\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, accelerometer and gyroscope Both sensors in performance mode 925 \u00b5A\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Range Selectable \u00b12, \u00b14, \u00b18, \u00b116 g\" (accelerometer table)"
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Range Selectable \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\" (gyroscope table)"
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Output noise density 7 mdps/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability Allan deviation 3 \u00b0/h\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset 25 \u00b0C \u00b13 dps\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 25 3200 Hz\" (gyroscope table)"
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 4: \"BRX-3 Industrial (\u221240 to +85 \u00b0C) LGA-16 Tape and reel\" (ordering table)"
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI and I\u00b2C interfaces\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 1: \"LGA-16 package, 3.0 \u00d7 3.0 \u00d7 0.95 mm\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"Shock Mechanical shock, 0.2 ms duration 10,000 g\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "BRX-3",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 12.5 1600 Hz\" (accelerometer table)"
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 1.71 3.6 V\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2, note (2): \"With accelerometer and gyroscope both in low-noise mode, the typical supply current is 0.9 mA.\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range \u00b14, \u00b18, \u00b116, \u00b132 g\" (accelerometer table)"
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density Low-noise mode 0.075 mg/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range \u00b1250, \u00b1500, \u00b11000, \u00b12000, \u00b14000 dps\" (gyroscope table)"
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density Low-noise mode 4 mdps/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability Allan variance, 25 \u00b0C 0.001 \u00b0/s\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 8 kHz\" (gyroscope table)"
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI, I\u00b2C and I3C interfaces\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 1: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.76 mm\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"A_shock Mechanical shock, 0.1 ms 20,000 g\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 1: \"2 KB FIFO\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "CVD-6X",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 8 kHz\" (accelerometer table)"
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"Supply voltage VDD 1.62 3.6 V\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"Supply current Accelerometer and gyroscope, high-performance mode 1.4 mA\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range \u00b12, \u00b14, \u00b18, \u00b116 g\" (accelerometer table)"
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density High-performance mode 100 \u00b5g/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\" (gyroscope table)"
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density High-performance mode 1.2 \u00d7 10\u22124 rad/s/\u221aHz\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2, note (4): \"(4) In-run bias instability (Allan deviation minimum) at 25 \u00b0C: 2.5 \u00b0/h typical.\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset 25 \u00b0C, after factory calibration \u00b11 dps\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 1.5625 6400 Hz\" (gyroscope table)"
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"Operating temperature \u221240 +85 \u00b0C\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI and I\u00b2C interfaces\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 1: \"1 KB FIFO\""
+ },
+ {
+  "run": "haiku_strict_ALL_2",
+  "model": "haiku",
+  "part": "DX-IMU20",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 1.5625 6400 Hz\" (accelerometer table)"
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage | 1.71 | 1.8 | 3.6 | V\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, combo high-performance | Accelerometer and gyroscope in high-performance mode | 1.15 | mA\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range | \u00b12, \u00b14, \u00b18, \u00b116 | g\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | 80 | \u00b5g/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 | dps\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Rate noise density | High-performance mode | 0.0042 | \u00b0/s/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate level | T = 25 \u00b0C | \u00b11 | dps\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate | 12.5 | 6400 | Hz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"(3) The extended operating range of \u221240 \u00b0C to +105 \u00b0C applies to the AS-IMU6-I ordering code only.\"; page 4: \"AS-IMU6-I | Industrial | LGA-14 | Tape and reel\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI, I\u00b2C and MIPI I3C\u2120 serial interfaces\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.86 mm, 0.5 mm pitch.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The FIFO can store up to 6 KB of sensor data.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate | 1.6 | 6400 | Hz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage | 2.4 | 3.0 | 3.6 | V\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, accelerometer and gyroscope | Both sensors in performance mode | 925 | \u00b5A\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Range | Selectable | \u00b12, \u00b14, \u00b18, \u00b116 | g\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Range | Selectable | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 | dps\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Output noise density | 7 | mdps/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability | Allan deviation | 3 | \u00b0/h\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset | 25 \u00b0C | \u00b13 | dps\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | 25 | 3200 | Hz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 4: \"BRX-3 | Industrial (\u221240 to +85 \u00b0C) | LGA-16 | Tape and reel\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI and I\u00b2C interfaces\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-16, 3.0 \u00d7 3.0 \u00d7 0.95 mm.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"Shock | Mechanical shock, 0.2 ms duration | 10,000 | g\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | 12.5 | 1600 | Hz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage | 1.71 | 3.6 | V\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"(2) With accelerometer and gyroscope both in low-noise mode, the typical supply current is 0.9 mA.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range | \u00b14, \u00b18, \u00b116, \u00b132 | g\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density | Low-noise mode | 0.075 | mg/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range | \u00b1250, \u00b1500, \u00b11000, \u00b12000, \u00b14000 | dps\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density | Low-noise mode | 4 | mdps/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability | Allan variance, 25 \u00b0C | 0.001 | \u00b0/s\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | 8 | kHz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"Supported interfaces: SPI up to 24 MHz, I\u00b2C up to 1 MHz and I3C SDR up to 12.5 MHz.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.76 mm.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"A_shock | Mechanical shock, 0.1 ms | 20,000 | g\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 2 KB FIFO can hold accelerometer, gyroscope and temperature data.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | 8 | kHz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"Supply voltage VDD | 1.62 | 3.6 | V\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"Supply current | Accelerometer and gyroscope, high-performance mode | 1.4 | mA\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range | \u00b12, \u00b14, \u00b18, \u00b116 | g\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | 100 | \u00b5g/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 | dps\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | 1.2 \u00d7 10\u22124 | rad/s/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"(4) In-run bias instability (Allan deviation minimum) at 25 \u00b0C: 2.5 \u00b0/h typical.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset | 25 \u00b0C, after factory calibration | \u00b11 | dps\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | 1.5625 | 6400 | Hz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"Operating temperature | \u221240 | +85 | \u00b0C\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"Interfaces: SPI (up to 10 MHz) and I\u00b2C (up to 1 MHz).\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 1 KB FIFO stores accelerometer and gyroscope frames.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_1",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | 1.5625 | 6400 | Hz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 1.71 1.8 3.6 V\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, combo high-performance | Accelerometer and gyroscope in high-performance mode | 1.15 mA\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | 80 \u00b5g/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Rate noise density | High-performance mode | 0.0042 \u00b0/s/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate level T = 25 \u00b0C \u00b11 dps\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate 12.5 6400 Hz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"(3) The extended operating range of \u221240 \u00b0C to +105 \u00b0C applies to the AS-IMU6-I ordering code only.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI, I\u00b2C and MIPI I3C\u2120 serial interfaces\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.86 mm, 0.5 mm pitch.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The FIFO can store up to 6 KB of sensor data.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "AS-IMU6",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate 1.6 6400 Hz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 2.4 3.0 3.6 V\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, accelerometer and gyroscope | Both sensors in performance mode | 925 \u00b5A\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Range Selectable \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Range Selectable \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Output noise density 7 mdps/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability | Allan deviation | 3 \u00b0/h\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset 25 \u00b0C \u00b13 dps\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 25 3200 Hz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 4: \"BRX-3 | Industrial (\u221240 to +85 \u00b0C) | LGA-16 | Tape and reel\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"The device can be read through SPI (4-wire or 3-wire) or I\u00b2C (up to 1 MHz).\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-16, 3.0 \u00d7 3.0 \u00d7 0.95 mm.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"Shock Mechanical shock, 0.2 ms duration 10,000 g\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "BRX-3",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 12.5 1600 Hz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage 1.71 3.6 V\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"(2) With accelerometer and gyroscope both in low-noise mode, the typical supply current is 0.9 mA.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range \u00b14, \u00b18, \u00b116, \u00b132 g\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density | Low-noise mode | 0.075 mg/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range \u00b1250, \u00b1500, \u00b11000, \u00b12000, \u00b14000 dps\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density | Low-noise mode | 4 mdps/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability | Allan variance, 25 \u00b0C | 0.001 \u00b0/s\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 8 kHz (gyroscope characteristics)\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"Supported interfaces: SPI up to 24 MHz, I\u00b2C up to 1 MHz and I3C SDR up to 12.5 MHz.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.76 mm.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"A_shock Mechanical shock, 0.1 ms 20,000 g\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 2 KB FIFO can hold accelerometer, gyroscope and temperature data.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "CVD-6X",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 8 kHz (accelerometer characteristics)\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"Supply voltage VDD 1.62 3.6 V\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"Supply current | Accelerometer and gyroscope, high-performance mode | 1.4 mA\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | 100 \u00b5g/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | 1.2 \u00d7 10\u22124 rad/s/\u221aHz\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"(4) In-run bias instability (Allan deviation minimum) at 25 \u00b0C: 2.5 \u00b0/h typical.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset | 25 \u00b0C, after factory calibration | \u00b11 dps\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 1.5625 6400 Hz (gyroscope characteristics)\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"Operating temperature \u221240 +85 \u00b0C\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"Interfaces: SPI (up to 10 MHz) and I\u00b2C (up to 1 MHz).\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 1 KB FIFO stores accelerometer and gyroscope frames.\""
+ },
+ {
+  "run": "sonnet_strict_ALL_2",
+  "model": "sonnet",
+  "part": "DX-IMU20",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate 1.5625 6400 Hz (accelerometer characteristics)\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage | 1.71 | 1.8 | 3.6 | V\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, combo high-performance | Accelerometer and gyroscope in high-performance mode | 1.15 | mA\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range | \u00b12, \u00b14, \u00b18, \u00b116 | g\"; also page 1: \"3-axis accelerometer, selectable full scale \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | 80 | \u00b5g/\u221aHz\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 | dps\"; also page 1: \"3-axis gyroscope, selectable full scale \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Rate noise density | High-performance mode | 0.0042 | \u00b0/s/\u221aHz\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate level | T = 25 \u00b0C | \u00b11 | dps\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: Gyroscope characteristics \"ODR, output data rate | 12.5 | 6400 | Hz\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"Top, operating temperature | \u221240 | +85 | \u00b0C (3)\" and note \"(3) The extended operating range of \u221240 \u00b0C to +105 \u00b0C applies to the AS-IMU6-I ordering code only.\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI, I\u00b2C and MIPI I3C\u2120 serial interfaces\"; page 3: \"The device can be configured through SPI (modes 0 and 3), I\u00b2C fast-mode plus or MIPI I3C\u2120.\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.86 mm, 0.5 mm pitch.\"; also page 1: \"LGA-14 package, 2.5 \u00d7 3.0 \u00d7 0.86 mm\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The FIFO can store up to 6 KB of sensor data.\"; also page 1: \"6 KB smart FIFO with batching of sensor data and timestamps\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: Accelerometer characteristics \"ODR, output data rate | 1.6 | 6400 | Hz\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage | 2.4 | 3.0 | 3.6 | V\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, accelerometer and gyroscope | Both sensors in performance mode | 925 | \u00b5A\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Range | Selectable | \u00b12, \u00b14, \u00b18, \u00b116 | g\"; also page 1: \"Accelerometer full scale \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Range | Selectable | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 | dps\"; also page 1: \"Gyroscope full scale \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Output noise density | 7 | mdps/\u221aHz\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability | Allan deviation | 3 | \u00b0/h\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset | 25 \u00b0C | \u00b13 | dps\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: Gyroscope characteristics \"Output data rate | 25 | 3200 | Hz\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"Operating temperature | \u221240 | +85 | \u00b0C\"; page 4: \"BRX-3 | Industrial (\u221240 to +85 \u00b0C) | LGA-16 | Tape and reel\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI and I\u00b2C interfaces\"; page 3: \"The device can be read through SPI (4-wire or 3-wire) or I\u00b2C (up to 1 MHz).\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-16, 3.0 \u00d7 3.0 \u00d7 0.95 mm.\"; also page 1: \"LGA-16 package, 3.0 \u00d7 3.0 \u00d7 0.95 mm\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"Shock | Mechanical shock, 0.2 ms duration | 10,000 | g\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: Accelerometer characteristics \"Output data rate | 12.5 | 1600 | Hz\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage | 1.71 | 3.6 | V\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"Supply current, combined | See note 2\" and note \"(2) With accelerometer and gyroscope both in low-noise mode, the typical supply current is 0.9 mA.\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range | \u00b14, \u00b18, \u00b116, \u00b132 | g\"; also page 1: \"Accelerometer full scale \u00b14, \u00b18, \u00b116, \u00b132 g\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density | Low-noise mode | 0.075 | mg/\u221aHz\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range | \u00b1250, \u00b1500, \u00b11000, \u00b12000, \u00b14000 | dps\"; also page 1: \"Gyroscope full scale \u00b1250, \u00b1500, \u00b11000, \u00b12000, \u00b14000 dps\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density | Low-noise mode | 4 | mdps/\u221aHz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability | Allan variance, 25 \u00b0C | 0.001 | \u00b0/s\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: Gyroscope characteristics \"Output data rate | 8 | kHz\" (max); also page 1: \"Output data rate up to 8 kHz\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI, I\u00b2C and I3C interfaces\"; page 3: \"Supported interfaces: SPI up to 24 MHz, I\u00b2C up to 1 MHz and I3C SDR up to 12.5 MHz.\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.76 mm.\"; also page 1: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.76 mm\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"A_shock | Mechanical shock, 0.1 ms | 20,000 | g\"; also page 1: \"Robust design: survives 20,000 g shock\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 2 KB FIFO can hold accelerometer, gyroscope and temperature data.\"; also page 1: \"2 KB FIFO\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: Accelerometer characteristics \"Output data rate | 8 | kHz\" (max)"
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"Supply voltage VDD | 1.62 | 3.6 | V\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"Supply current | Accelerometer and gyroscope, high-performance mode | 1.4 | mA\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range | \u00b12, \u00b14, \u00b18, \u00b116 | g\"; also page 1: \"Accelerometer \u00b12, \u00b14, \u00b18, \u00b116 g\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | 100 | \u00b5g/\u221aHz\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 | dps\"; also page 1: \"Gyroscope \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 dps\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | 1.2 \u00d7 10\u22124 | rad/s/\u221aHz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias stability | See note 4\" and note \"(4) In-run bias instability (Allan deviation minimum) at 25 \u00b0C: 2.5 \u00b0/h typical.\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset | 25 \u00b0C, after factory calibration | \u00b11 | dps\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: Gyroscope characteristics \"Output data rate | 1.5625 | 6400 | Hz\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"Operating temperature | \u221240 | +85 | \u00b0C\"; page 4: \"DX-IMU20 | Industrial | LGA-14 | Tape and reel\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI and I\u00b2C interfaces\"; page 3: \"Interfaces: SPI (up to 10 MHz) and I\u00b2C (up to 1 MHz).\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 1 KB FIFO stores accelerometer and gyroscope frames.\"; also page 1: \"1 KB FIFO\""
+ },
+ {
+  "run": "opus_strict_ALL_1",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: Accelerometer characteristics \"Output data rate | 1.5625 | 6400 | Hz\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage | 1.71 | 1.8 | 3.6 | V\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, combo high-performance | Accelerometer and gyroscope in high-performance mode | 1.15 | mA\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range | \u00b12, \u00b14, \u00b18, \u00b116 | g\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | 80 | \u00b5g/\u221aHz\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"FS, measurement range | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 | dps\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Rate noise density | High-performance mode | 0.0042 | \u00b0/s/\u221aHz\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate level | T = 25 \u00b0C | \u00b11 | dps\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate | 12.5 | 6400 | Hz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"(3) The extended operating range of \u221240 \u00b0C to +105 \u00b0C applies to the AS-IMU6-I ordering code only.\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI, I\u00b2C and MIPI I3C\u2120 serial interfaces\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.86 mm, 0.5 mm pitch.\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The FIFO can store up to 6 KB of sensor data.\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "AS-IMU6",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"ODR, output data rate | 1.6 | 6400 | Hz\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage | 2.4 | 3.0 | 3.6 | V\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"IDD, accelerometer and gyroscope | Both sensors in performance mode | 925 | \u00b5A\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Range | Selectable | \u00b12, \u00b14, \u00b18, \u00b116 | g\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Range | Selectable | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 | dps\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Output noise density | 7 | mdps/\u221aHz\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability | Allan deviation | 3 | \u00b0/h\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset | 25 \u00b0C | \u00b13 | dps\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | 25 | 3200 | Hz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"Operating temperature | \u221240 | +85 | \u00b0C\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 1: \"SPI and I\u00b2C interfaces\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-16, 3.0 \u00d7 3.0 \u00d7 0.95 mm.\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"Shock | Mechanical shock, 0.2 ms duration | 10,000 | g\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "BRX-3",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | 12.5 | 1600 | Hz\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"VDD supply voltage | 1.71 | 3.6 | V\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"(2) With accelerometer and gyroscope both in low-noise mode, the typical supply current is 0.9 mA.\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range | \u00b14, \u00b18, \u00b116, \u00b132 | g\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density | Low-noise mode | 0.075 | mg/\u221aHz\" (Accelerometer characteristics)"
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Full-scale range | \u00b1250, \u00b1500, \u00b11000, \u00b12000, \u00b14000 | dps\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise spectral density | Low-noise mode | 4 | mdps/\u221aHz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"Bias instability | Allan variance, 25 \u00b0C | 0.001 | \u00b0/s\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | 8 | kHz\" (Gyroscope characteristics, Max. column)"
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"Supported interfaces: SPI up to 24 MHz, I\u00b2C up to 1 MHz and I3C SDR up to 12.5 MHz.\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f12",
+  "verdict": "ok",
+  "source": "page 4: \"LGA-14, 2.5 \u00d7 3.0 \u00d7 0.76 mm.\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f13",
+  "verdict": "ok",
+  "source": "page 4: \"A_shock | Mechanical shock, 0.1 ms | 20,000 | g\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 2 KB FIFO can hold accelerometer, gyroscope and temperature data.\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "CVD-6X",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | 8 | kHz\" (Accelerometer characteristics, Max. column)"
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f1",
+  "verdict": "ok",
+  "source": "page 2: \"Supply voltage VDD | 1.62 | 3.6 | V\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f2",
+  "verdict": "ok",
+  "source": "page 2: \"Supply current | Accelerometer and gyroscope, high-performance mode | 1.4 | mA\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f3",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range | \u00b12, \u00b14, \u00b18, \u00b116 | g\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f4",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | 100 | \u00b5g/\u221aHz\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f5",
+  "verdict": "ok",
+  "source": "page 2: \"Measurement range | \u00b1125, \u00b1250, \u00b1500, \u00b11000, \u00b12000 | dps\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f6",
+  "verdict": "ok",
+  "source": "page 2: \"Noise density | High-performance mode | 1.2 \u00d7 10\u22124 | rad/s/\u221aHz\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f7",
+  "verdict": "ok",
+  "source": "page 2: \"(4) In-run bias instability (Allan deviation minimum) at 25 \u00b0C: 2.5 \u00b0/h typical.\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f8",
+  "verdict": "ok",
+  "source": "page 2: \"Zero-rate offset | 25 \u00b0C, after factory calibration | \u00b11 | dps\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f9",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | 1.5625 | 6400 | Hz\" (Gyroscope characteristics)"
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f10",
+  "verdict": "ok",
+  "source": "page 2: \"Operating temperature | \u221240 | +85 | \u00b0C\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f11",
+  "verdict": "ok",
+  "source": "page 3: \"Interfaces: SPI (up to 10 MHz) and I\u00b2C (up to 1 MHz).\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f14",
+  "verdict": "ok",
+  "source": "page 3: \"The 1 KB FIFO stores accelerometer and gyroscope frames.\""
+ },
+ {
+  "run": "opus_strict_ALL_2",
+  "model": "opus",
+  "part": "DX-IMU20",
+  "field": "f15",
+  "verdict": "ok",
+  "source": "page 2: \"Output data rate | 1.5625 | 6400 | Hz\" (Accelerometer characteristics)"
+ }
+]

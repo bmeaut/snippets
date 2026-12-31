@@ -1,0 +1,15 @@
+From: Vertex Drive Components <orders@vertex-drives.example>
+To: purchasing@kestrel-parts.example
+Date: Wed, 30 Dec 2026 14:40:00 +0100
+Subject: Order confirmation 4711
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Dear customer,
+
+attached you will find the order confirmation for your order 4711
+(attachments/vertex_order_confirmation_4711.pdf).
+
+With kind regards,
+Vertex Drive Components - Order Desk
+orders@vertex-drives.example
